@@ -5,6 +5,10 @@ import './globals.css'
 
 export const metadata: Metadata = {
   title: 'TwinCodeCorp',
+  // Set here rather than as app/favicon.ico, which Next.js adds to every page, so /framely can use its own icon.
+  icons: {
+    icon: { url: '/favicon.ico', type: 'image/x-icon' },
+  },
 }
 
 export default function RootLayout({

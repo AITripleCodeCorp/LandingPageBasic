@@ -36,7 +36,8 @@ export function middleware(request: NextRequest) {
     return NextResponse.redirect(url, 301)
   }
 
-  const route = FRAMELSY_ROUTES[pathname]
+  // Browsers and crawlers fetch /favicon.ico directly; on framelsy.com it must be the Framely icon too.
+  const route = pathname === "/favicon.ico" ? "/framely/icon.png" : FRAMELSY_ROUTES[pathname]
   if (route) {
     const url = request.nextUrl.clone()
     url.pathname = route
@@ -48,5 +49,5 @@ export function middleware(request: NextRequest) {
 
 export const config = {
   // Page paths only: static files such as /framely/icon.png and the TikTok verification file are served as is.
-  matcher: ["/", "/privacy-policy", "/terms-of-service", "/framely", "/framely/privacy", "/framely/terms"],
+  matcher: ["/", "/favicon.ico", "/privacy-policy","/terms-of-service", "/framely", "/framely/privacy", "/framely/terms"],
 }
