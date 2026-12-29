@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drewalt, wiaty, altany i tarasy z drewna, Tarnów</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Słońce, deszcz czy śnieg: pod dachem z drewna siedzisz dalej. Wiaty, altany i zadaszenia z Tarnowa.">
+  <meta name="theme-color" content="#8fd3f4">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="stylesheet" href="/fonts/outfit.css">
+  <link rel="stylesheet" href="../../src/firma.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <main id="tresc">
+    <section class="pogoda" data-pogoda="slonce">
+      <canvas data-scena role="img" aria-label="Rysunek drewnianej wiaty ze stołem i ławkami"></canvas>
+      <div class="napis"><p>Drewalt, wiaty, altany i&nbsp;zadaszenia, Tarnów</p><h1 data-tytul aria-live="polite">Słońce? Siedzisz w&nbsp;cieniu.</h1></div>
+      <div class="guziki" role="group" aria-label="Pogoda">
+        <button type="button" data-zmien="slonce" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"/><path d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M4.9 19.1l1.7-1.7M17.4 6.6l1.7-1.7"/></svg>Słońce</button>
+        <button type="button" data-zmien="deszcz" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 14.5a4.3 4.3 0 0 1-.3-8.6A5.6 5.6 0 0 1 17.4 7a3.8 3.8 0 0 1 .1 7.5zM8 18l-1 3M12.5 18l-1 3M17 18l-1 3"/></svg>Deszcz</button>
+        <button type="button" data-zmien="snieg" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M3.4 7l17.2 10M20.6 7L3.4 17M9.4 3.8L12 6.4l2.6-2.6M9.4 20.2l2.6-2.6 2.6 2.6"/></svg>Śnieg</button>
+      </div>
+    </section>
+    <section class="robimy"><h2>Postawimy Ci dach w&nbsp;ogrodzie</h2><div><ul data-uslugi></ul><p>Jesteśmy młodym i&nbsp;doświadczonym zespołem stolarzy. Pracujemy na indywidualne życzenie klienta.</p></div></section>
+    <section class="kontakt" id="kontakt"><h2>Zadzwoń przy każdej pogodzie</h2><div data-kontakt></div></section>
+  </main>
+  <footer class="stopka" data-stopka></footer>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

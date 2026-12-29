@@ -40,6 +40,9 @@ Bez zdjęć i nagrań. Skrzypce i drewno to własne rysunki SVG, dźwięk strun 
 ## Kwiatowa Alejka
 Bez zdjęć. Kwiaty, alejka i sklep to własne rysunki SVG, nie prace ani wygląd kwiaciarni. Fonty Figtree, Shrikhand i Gloock: Google Fonts, licencja OFL.
 
+## Drewalt
+Bez zdjęć. Konstrukcje to własne modele 3D, a obrazki w `img/drewalt` są z nich wygenerowane, to nie realizacje firmy. Fonty Red Hat Display, Overpass i Outfit: Google Fonts, licencja OFL.
+
 ## Piękna i Bestia
 Bez zdjęć. Psy, grzebień i drobiazgi to własne rysunki SVG. Font Rubik: Google Fonts, licencja OFL.
 

@@ -75,6 +75,10 @@ main { padding: 0 var(--bok) 64px; }
 .a1 { --t: #0d4a37; --th: #125b44; --c: #ffffff; --c2: #dcebe2; --f: Figtree, sans-serif; } .a1 h2, .a1 .nr { font-weight: 700; }
 .a2 { --t: #43190f; --th: #552418; --c: #ffc52e; --c2: #fff0d6; --f: Shrikhand, serif; } .a2 p { font-family: 'Bricolage Grotesque', sans-serif; }
 .a3 { --t: #c3123c; --th: #ab0e33; --c: #ffe3e0; --c2: #ffe3e0; --f: Gloock, serif; }
+.d0 { --t: #f1dfc3; --th: #ebd5b3; --c: #84330a; --c2: #6a4a33; --f: 'Bricolage Grotesque', sans-serif; }
+.d1 { --t: #1f45d8; --th: #1a3bbd; --c: #ffc766; --c2: #ffffff; --f: 'Red Hat Display', sans-serif; } .d1 h2, .d1 .nr { font-weight: 800; }
+.d2 { --t: #c3d99a; --th: #b6cf89; --c: #1d2b22; --c2: #2f4236; --f: Overpass, sans-serif; } .d2 h2, .d2 .nr { font-weight: 800; }
+.d3 { --t: #5d7484; --th: #516777; --c: #ffffff; --c2: #ffffff; --f: Outfit, sans-serif; } .d3 h2, .d3 .nr { font-weight: 600; }
 @media (max-width: 1200px) { .kafelki { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 1000px) {
   .salony a, .salon { grid-template-columns: 1fr; grid-template-rows: none; }

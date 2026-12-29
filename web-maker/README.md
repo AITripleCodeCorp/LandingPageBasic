@@ -14,6 +14,7 @@ z wyborem wersji wyglądu, bez linków do innych salonów.
 | `/demo-nieoficjalne-CosSlodkiego` | Coś Słodkiego, Tarnów (prawdziwa firma) | `1-ogolna`, `2-uloz-tort`, `3-kalendarz-slubny`, `4-sto-kilometrow` |
 | `/demo-nieoficjalne-LutnictwoGancarek` | Pracownia Lutnicza Justyna Gancarek, Gromnik (prawdziwa firma) | `1-ogolna`, `2-rozebrane-skrzypce`, `3-czas-drewna`, `4-cztery-struny` |
 | `/demo-nieoficjalne-KwiatowaAlejka` | Kwiatowa Alejka, Tarnów (prawdziwa firma) | `1-ogolna`, `2-alejka`, `3-od-1974`, `4-co-chcesz-powiedziec` |
+| `/demo-nieoficjalne-Drewalt` | Drewalt, Tarnów (prawdziwa firma) | `1-ogolna`, `2-belka-po-belce`, `3-plan-dzialki`, `4-kazda-pogoda` |
 | `/demo-nieoficjalne-Listowie` | Listowie (zmyślony gabinet) | `1-ogolna`, `2-prosta`, `3-profesjonalna`, `4-premium-3d` |
 
 ## Jak to działa
@@ -99,6 +100,13 @@ Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.
 - `2-alejka`: perspektywę liczy `main.js` na canvasie, miejsca tablic są w `TABLICE` (w metrach)
 - `3-od-1974`: rok porównania jest w `TERAZ`, nazwy rocznic w `GODY`
 - `4-co-chcesz-powiedziec`: słowa, kolory i początek maila są w `SLOWA`, strona niczego sama nie wysyła
+
+## Drewalt
+
+- Dane: `src/firmy/drewalt.js`, konstrukcje i rysowanie w WebGL2: `src/firmy/drewalt-bryly.js` (jednostka to metr)
+- `2-belka-po-belce`: każda belka ma `kolej`, czyli numer etapu, w którym się pojawia
+- `3-plan-dzialki`: wymiary i miejsca startowe są w `RZECZY`, 100 jednostek to metr
+- `4-kazda-pogoda`: kolory i światło są w `POGODA`, krople omijają dach dzięki mapie cienia
 
 ## Fizjo-Warsztat
 
