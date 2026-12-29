@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kwiatowa Alejka, kwiaciarnia w Tarnowie</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Romańscy przy kwiatach w Tarnowie od 1974 roku. Bukiety na ślub, na rocznicę i na pożegnanie.">
+  <meta name="theme-color" content="#43190f">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="stylesheet" href="/fonts/shrikhand.css">
+  <link rel="stylesheet" href="/fonts/figtree.css">
+  <link rel="stylesheet" href="../../src/firma.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <main id="tresc">
+    <section class="rok">
+      <div class="lewa">
+        <p class="kto">Kwiatowa Alejka, kwiaciarnia rodziny Romańskich w&nbsp;Tarnowie</p>
+        <h1>Jesteśmy <span>przy kwiatach</span> <span>od 1974</span></h1>
+        <div class="suwak"><label for="rok">W&nbsp;którym roku był Wasz ślub?</label><output for="rok" data-rok></output><input type="range" id="rok" min="1974" max="2026" value="1974"></div>
+        <p class="gody" role="status" data-gody></p>
+      </div>
+      <svg class="kwiat" viewBox="-500 -500 1000 1000" aria-hidden="true" data-kwiat></svg>
+    </section>
+    <section class="pokolenia"><h2>Trzy pokolenia, jedna rodzina</h2><p>Znają nas na tarnowskim rynku kwiaciarskim od 1974&nbsp;roku. Ta sama rodzina ułoży Ci bukiet ślubny, kosz na rocznicę i&nbsp;wieniec pogrzebowy.</p></section>
+    <section class="uslugi" data-uslugi></section>
+    <section class="kontakt" id="kontakt"><h2>Zamów kwiaty</h2><div data-kontakt></div></section>
+  </main>
+  <footer class="stopka" data-stopka></footer>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

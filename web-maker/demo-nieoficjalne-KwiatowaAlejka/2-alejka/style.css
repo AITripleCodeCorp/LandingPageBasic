@@ -1,0 +1,11 @@
+:root { --tlo: #fff6cf; --tusz: #0b3427; --akcent: #e2224c; --promien: 8px; }
+body { font-family: Figtree, sans-serif; } h1, h2 { font-weight: 700; line-height: 1.02; letter-spacing: -.035em; }
+.droga { height: 620svh; } .kadr { position: sticky; top: 0; height: 100svh; overflow: hidden; background: #fff6cf; } canvas { display: block; width: 100%; height: 100%; }
+
+/* Emaliowana tablica jak z nazwą ulicy */
+.tablica { position: absolute; left: 50%; top: 47%; width: min(600px, 100vw - 40px); padding: 30px 36px 34px; border: 3px solid #fff; border-radius: 12px; background: #0d4a37; box-shadow: 0 0 0 9px #0d4a37; color: #fff; text-align: center; transform: translate(-50%, -50%); }
+.tablica h1 { font-size: clamp(44px, 5vw, 72px); margin: 4px 0 8px; } .tablica h2 { margin-bottom: 12px; font-size: clamp(36px, 3.8vw, 54px); } .tablica p { font-size: 20px; line-height: 1.45; }
+.koniec { display: flex; align-items: center; gap: 24px; width: min(520px, 100vw - 40px); padding: 20px 28px; background: #c91a41; box-shadow: 0 0 0 9px #c91a41; text-align: left; } .koniec h2 { margin-bottom: 4px; font-size: 38px; } .koniec p { font-size: 18px; } .koniec .nr { font-size: 92px; font-weight: 700; line-height: .9; }
+
+.rodzina { display: grid; grid-template-columns: 1.2fr 1fr; gap: 24px clamp(32px, 6vw, 96px); padding: clamp(72px, 9vw, 136px) var(--bok); background: #c91a41; color: #fff; } .rodzina h2 { font-size: clamp(42px, 5.6vw, 88px); } .rodzina p { font-size: 22px; line-height: 1.5; max-width: 40ch; } .rodzina p + p { margin-top: 16px; } .kontakt h2 { font-size: clamp(42px, 5.6vw, 88px); }
+@media (max-width: 800px) { .tablica { padding: 22px 20px 24px; } .tablica p { font-size: 18px; } .koniec { padding: 16px 20px; gap: 18px; } .koniec h2 { font-size: 30px; } .koniec .nr { font-size: 76px; } .rodzina { grid-template-columns: 1fr; } .rodzina p { font-size: 19px; } }

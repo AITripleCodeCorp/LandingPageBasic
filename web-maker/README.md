@@ -13,6 +13,7 @@ z wyborem wersji wyglądu, bez linków do innych salonów.
 | `/demo-nieoficjalne-RenowacjaMebliZajac` | Renowacja mebli zabytkowych, Marcin Zając, Tarnów (prawdziwa firma) | `1-ogolna`, `2-napraw-komode`, `3-cztery-warstwy`, `4-szkatulka` |
 | `/demo-nieoficjalne-CosSlodkiego` | Coś Słodkiego, Tarnów (prawdziwa firma) | `1-ogolna`, `2-uloz-tort`, `3-kalendarz-slubny`, `4-sto-kilometrow` |
 | `/demo-nieoficjalne-LutnictwoGancarek` | Pracownia Lutnicza Justyna Gancarek, Gromnik (prawdziwa firma) | `1-ogolna`, `2-rozebrane-skrzypce`, `3-czas-drewna`, `4-cztery-struny` |
+| `/demo-nieoficjalne-KwiatowaAlejka` | Kwiatowa Alejka, Tarnów (prawdziwa firma) | `1-ogolna`, `2-alejka`, `3-od-1974`, `4-co-chcesz-powiedziec` |
 | `/demo-nieoficjalne-Listowie` | Listowie (zmyślony gabinet) | `1-ogolna`, `2-prosta`, `3-profesjonalna`, `4-premium-3d` |
 
 ## Jak to działa
@@ -91,6 +92,13 @@ Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.
 - `2-rozebrane-skrzypce`: każda część ma w `style.css` miejsce na stole i w instrumencie (`--x`, `--y`, `--r`, `--s`)
 - `3-czas-drewna`: jedna deseczka to jeden miesiąc
 - `4-cztery-struny`: dźwięk liczy przeglądarka, nie ma plików audio, gra dopiero po kliknięciu
+
+## Kwiatowa Alejka
+
+- Dane: `src/firmy/alejka.js`, kwiaty, bukiet, kosz, wieniec i wiadro: `src/firmy/alejka-kwiaty.js`
+- `2-alejka`: perspektywę liczy `main.js` na canvasie, miejsca tablic są w `TABLICE` (w metrach)
+- `3-od-1974`: rok porównania jest w `TERAZ`, nazwy rocznic w `GODY`
+- `4-co-chcesz-powiedziec`: słowa, kolory i początek maila są w `SLOWA`, strona niczego sama nie wysyła
 
 ## Fizjo-Warsztat
 

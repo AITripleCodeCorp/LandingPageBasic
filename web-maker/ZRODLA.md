@@ -37,6 +37,9 @@ Bez zdjęć. Torty i mapa to własne rysunki SVG, nie prace pracowni. Fonty Unbo
 ## Pracownia Lutnicza Justyna Gancarek
 Bez zdjęć i nagrań. Skrzypce i drewno to własne rysunki SVG, dźwięk strun powstaje w przeglądarce. Fonty Brygada 1918, Big Shoulders Display i Jost: Google Fonts, licencja OFL.
 
+## Kwiatowa Alejka
+Bez zdjęć. Kwiaty, alejka i sklep to własne rysunki SVG, nie prace ani wygląd kwiaciarni. Fonty Figtree, Shrikhand i Gloock: Google Fonts, licencja OFL.
+
 ## Piękna i Bestia
 Bez zdjęć. Psy, grzebień i drobiazgi to własne rysunki SVG. Font Rubik: Google Fonts, licencja OFL.
 
