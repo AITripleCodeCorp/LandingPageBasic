@@ -5,6 +5,7 @@ const SALONS = [
   "demo-nieoficjalne-NataliaRostek",
   "demo-nieoficjalne-FizjoWarsztat",
   "demo-nieoficjalne-PieknaIBestia",
+  "demo-nieoficjalne-RenowacjaMebliZajac",
   "demo-nieoficjalne-Listowie",
 ]
 

@@ -2,7 +2,7 @@
 // Dane firmy są w src/firmy/<firma>.js, a wygląd wspólnych części w firma.css.
 
 /** Twarde spacje po jednoliterowych słowach i przed jednostkami, nazwy z łącznikiem (Boya-Żeleńskiego) w jednym wierszu */
-export const bezSierot = (t) => t.replace(/(^|[ (])([aiouwz]) /gi, '$1$2\u00a0').replace(/-(?=[A-ZŁŚŻ][a-ząćęłńóśźż])/g, '-\u2060').replace(/(\d) (?=min|zł|kg|lat|opinii)/g, '$1\u00a0').replace(/\d+:\d\d–\d+:\d\d/g, '<span class="razem">$&</span>')
+export const bezSierot = (t) => t.replace(/(^|[ (])([aiouwz]) /gi, '$1$2\u00a0').replace(/-(?=[A-ZŁŚŻ][a-ząćęłńóśźż])/g, '-\u2060').replace(/(\d) (?=min|zł|kg|lat|opinii)/g, '$1\u00a0').replace(/\b(\d{3}) (\d{3}) (\d{3})\b/g, '$1\u00a0$2\u00a0$3').replace(/\d+:\d\d–\d+:\d\d/g, '<span class="razem">$&</span>')
 
 // Booksy i ZnanyLekarz to zawsze pulsujący przycisk (puls.css)
 const REZERWACJA = /booksy\.com|znanylekarz\.pl/

@@ -10,6 +10,7 @@ z wyborem wersji wyglądu, bez linków do innych salonów.
 | `/demo-nieoficjalne-NataliaRostek` | Fizjoterapia Natalia Rostek, Tarnów (prawdziwa firma) | `1-ogolna`, `2-duzi-i-mali`, `3-pierwsza-wizyta`, `4-gdzie-boli` |
 | `/demo-nieoficjalne-FizjoWarsztat` | Fizjo-Warsztat, Tarnów (prawdziwa firma) | `1-ogolna`, `2-warsztat`, `3-od-szyi-w-dol`, `4-lata-nauki` |
 | `/demo-nieoficjalne-PieknaIBestia` | Piękna i Bestia, Tarnów (prawdziwa firma) | `1-ogolna`, `2-ile-wazy`, `3-bestia-w-piekna`, `4-pierwszy-raz` |
+| `/demo-nieoficjalne-RenowacjaMebliZajac` | Renowacja mebli zabytkowych, Marcin Zając, Tarnów (prawdziwa firma) | `1-ogolna`, `2-napraw-komode`, `3-cztery-warstwy`, `4-szkatulka` |
 | `/demo-nieoficjalne-Listowie` | Listowie (zmyślony gabinet) | `1-ogolna`, `2-prosta`, `3-profesjonalna`, `4-premium-3d` |
 
 ## Jak to działa
@@ -67,6 +68,13 @@ Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.
 - `2-ile-wazy`: suwak wagi wybiera psa i jego ceny, granice wag są w polu `do`
 - `3-bestia-w-piekna`: dwa portrety leżą na sobie, grzebień przycina górny (`--x`)
 - `4-pierwszy-raz`: wizyta adaptacyjna szczeniaka krok po kroku
+
+## Renowacja mebli zabytkowych, Marcin Zając
+
+- Dane: `src/firmy/zajac.js`, rysunki mebli i słojów: `src/firmy/zajac-meble.js`
+- `2-napraw-komode`: przyciski dokładają klasy `po-…`, a `style.css` mówi, co wtedy widać
+- `3-cztery-warstwy`: faktury warstw są w `FAKTURA`, te same w rzucie z góry i w przekroju
+- `4-szkatulka`: przegródki są w tablicy `W`, wieko otwiera klasa `zamknieta`
 
 ## Fizjo-Warsztat
 
