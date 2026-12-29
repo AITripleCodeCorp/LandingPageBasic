@@ -24,10 +24,15 @@ Użyte tylko w propozycji dla tego gabinetu. `kark`, `stopa` i `dlon` wyglądaj�
 Pobrane 29.12.2026 z profilu Masaże Jak w 7 Niebie, https://booksy.com/pl-pl/292199_masaze-jak-w-7-niebie_spa-i-wellness_10272_tarnow (zmieniono kadr i format).
 Użyte tylko w propozycji dla tego gabinetu. `kobido` i `kamienie` to wycinki z grafik reklamowych, możliwe że wygenerowanych, więc lepiej podmienić je na własne zdjęcia.
 
+## Zdjęcie w `public/img/rostek`
+`natalia`: zdjęcie profilowe Natalii Rostek, użyte tylko w propozycji dla tego gabinetu (zmieniono format). Przed wdrożeniem potrzebne potwierdzenie praw.
+Rysunki w wersjach 2, 3 i 4 są własne, w SVG.
+
 ## Modele 3D
 - calathea_orbifolia_01, anthurium_botany_01, fern_02: Poly Haven, CC0, https://polyhaven.com
 
 ## Fonty
 - Lato, Bricolage Grotesque, Ysabeau: Google Fonts, licencja SIL OFL 1.1, pliki trzymane lokalnie
 - Lexend, Fraunces: Google Fonts, licencja SIL OFL 1.1, pliki trzymane lokalnie
+- Gabarito, Familjen Grotesk, Sofia Sans Condensed, STIX Two Text, Hanken Grotesk: Google Fonts, licencja SIL OFL 1.1, pliki trzymane lokalnie
 - Geist: Vercel, licencja SIL OFL 1.1, pliki trzymane lokalnie

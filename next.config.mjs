@@ -1,5 +1,10 @@
 /** Salon pages built from web-maker/ into public/salony. The folder name is the public address. */
-const SALONS = ["demo-nieoficjalne-MasazUBialeckiego", "demo-nieoficjalne-JakW7Niebie", "demo-nieoficjalne-Listowie"]
+const SALONS = [
+  "demo-nieoficjalne-MasazUBialeckiego",
+  "demo-nieoficjalne-JakW7Niebie",
+  "demo-nieoficjalne-NataliaRostek",
+  "demo-nieoficjalne-Listowie",
+]
 
 /** The salon pages belong to the TwinCodeCorp domain only, so framelsy.com must not serve them. */
 const notFramelsy = [{ type: "host", value: "(?:www\\.)?framelsy\\..*" }]

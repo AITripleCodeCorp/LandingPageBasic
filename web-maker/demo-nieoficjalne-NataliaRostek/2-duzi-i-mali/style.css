@@ -1,0 +1,52 @@
+:root { --slonce: #ffcf45; --malina: #bf1140; --granat: #1c2766; --tlo: var(--slonce); --tusz: #1a1c33; --kto: var(--malina); --akcent: var(--tusz); --promien: 999px; }
+:root:has(#maly:checked) { --kto: var(--granat); }
+body { font-family: Gabarito, system-ui, sans-serif; }
+h1, h2 { font-weight: 800; line-height: 1; letter-spacing: -.025em; }
+h2 { font-size: clamp(36px, 4.6vw, 66px); }
+body:has(#duzy:checked) .dla-malych, body:has(#maly:checked) .dla-duzych { display: none; }
+
+.top { display: flex; justify-content: space-between; gap: 24px; padding: 24px var(--bok); font-weight: 600; }
+.top nav { display: flex; gap: 28px; } .top nav a { text-decoration: none; } .top nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+
+.hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 24px clamp(24px, 4vw, 64px); align-items: end; min-height: min(calc(100svh - 76px), 860px); padding: 0 var(--bok); overflow: hidden; }
+.hero .tekst { align-self: center; padding: 16px 0 56px; }
+h1 { font-size: clamp(52px, 7.4vw, 118px); line-height: .92; letter-spacing: -.035em; }
+.wybor { display: flex; flex-wrap: wrap; margin: clamp(28px, 4vh, 48px) 0 0; padding: 0; border: 0; } .wybor legend { width: 100%; padding: 0 0 12px; font-size: 20px; }
+.wybor label { position: relative; display: inline-block; cursor: pointer; } .wybor input { position: absolute; inset: 0; opacity: 0; }
+.wybor span { display: block; min-width: 148px; padding: 14px 28px; border: 3px solid var(--tusz); font-size: 21px; font-weight: 700; line-height: 1.2; text-align: center; transition: background-color .2s, color .2s; }
+.wybor label:first-of-type span { border-radius: 40px 0 0 40px; border-right-width: 0; } .wybor label:last-of-type span { border-radius: 0 40px 40px 0; }
+.wybor input:checked + span { background: var(--kto); color: #fff; } .wybor input:focus-visible + span { outline: 3px solid var(--tusz); outline-offset: 4px; }
+.cena { margin: 28px 0; } .cena p { display: flex; align-items: center; gap: 20px; font-size: 21px; line-height: 1.25; max-width: 420px; }
+.cena b { font-size: clamp(56px, 5.6vw, 84px); font-weight: 800; line-height: 1; letter-spacing: -.04em; white-space: nowrap; color: var(--kto); transition: color .2s; }
+
+/* Dwie postacie trzymają się za ręce. Wybrana ma kolor i macha, druga jest cieniem. */
+.para { overflow: visible; width: 100%; max-height: min(80svh, 720px); }
+.para g { transition: color .3s; } .duzy { color: var(--malina); } .maly { color: var(--granat); }
+body:has(#maly:checked) .duzy, body:has(#duzy:checked) .maly { color: #f0b522; }
+.wolna { transform-box: view-box; transition: transform .5s cubic-bezier(.3, 1.3, .5, 1); }
+.duzy .wolna { transform-origin: 172px 200px; } .maly .wolna { transform-origin: 516px 492px; }
+body:has(#duzy:checked) .duzy .wolna { transform: rotate(118deg); }
+body:has(#maly:checked) .maly .wolna { transform: rotate(-112deg); }
+
+.zakres { padding: clamp(64px, 8vw, 120px) var(--bok); background: var(--kto); color: #fff; transition: background-color .3s; }
+.zakres ul { margin-top: 32px; font-size: clamp(25px, 3.1vw, 44px); font-weight: 500; line-height: 1.28; letter-spacing: -.015em; }
+.zakres ul::first-letter { text-transform: uppercase; } .zakres li { display: inline; } .zakres li:not(:last-child)::after { content: ', '; }
+
+.wizyta { padding: clamp(72px, 9vw, 136px) var(--bok); background: #fff; }
+.wizyta ol { margin-top: 24px; }
+.wizyta li { display: grid; grid-template-columns: 1.1fr 1fr; gap: 4px clamp(24px, 4vw, 64px); align-items: center; padding: 24px 0; border-top: 3px solid var(--tusz); }
+.wizyta b { font-size: clamp(44px, 7vw, 104px); font-weight: 800; line-height: 1; letter-spacing: -.04em; } .wizyta p { font-size: 21px; line-height: 1.4; max-width: 40ch; }
+
+.natalia { display: grid; grid-template-columns: 1fr 1.1fr; gap: 40px clamp(32px, 6vw, 96px); align-items: center; padding: 0 var(--bok) clamp(72px, 9vw, 136px); background: #fff; }
+.natalia img { width: min(100%, 530px); border-radius: 999px 999px 32px 32px; } .natalia p { margin-top: 20px; font-size: 20px; max-width: 48ch; }
+.kontakt { background: var(--slonce); }
+
+@media (max-width: 800px) {
+  .top nav { display: none; }
+  .hero, .natalia, .wizyta li { grid-template-columns: 1fr; }
+  .hero { min-height: 0; } .hero .tekst { padding: 12px 0 0; } .hero .btn { display: none; }
+  h1 { font-size: clamp(50px, 15.5vw, 92px); }
+  .wybor label { width: 50%; } .wybor span { min-width: 0; padding: 14px 8px; }
+  .cena { margin: 20px 0 8px; } .cena p { font-size: 18px; gap: 16px; }
+  .para { max-height: 420px; }
+}

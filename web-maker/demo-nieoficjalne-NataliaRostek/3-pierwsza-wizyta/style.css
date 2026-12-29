@@ -1,0 +1,37 @@
+:root { --tlo: #e6eaec; --tusz: #12161a; --tusz2: #4b545b; --akcent: #12161a; --pom: #f04e23; --promien: 4px; }
+body { font-family: 'Familjen Grotesk', system-ui, sans-serif; }
+h1, h2 { font-weight: 600; line-height: 1; letter-spacing: -.035em; }
+h1 { font-size: clamp(50px, 6.4vw, 100px); line-height: .94; } h2 { font-size: clamp(40px, 5vw, 76px); }
+.top { display: flex; justify-content: space-between; gap: 24px; padding: 24px var(--bok); font-weight: 600; }
+.top nav { display: flex; gap: 28px; font-weight: 400; } .top nav a { text-decoration: none; } .top nav a:hover { text-decoration: underline; }
+
+.wizyta { display: grid; grid-template-columns: 1fr min(54vw, 82svh); gap: clamp(32px, 5vw, 80px); padding: 0 var(--bok); }
+.krok { display: flex; flex-direction: column; justify-content: center; align-items: flex-start; min-height: 62svh; }
+.krok:first-child { min-height: calc(100svh - 76px); padding-bottom: 76px; } .krok:last-child { min-height: 100svh; }
+.krok p { margin: 24px 0 32px; font-size: 22px; line-height: 1.42; max-width: 34ch; }
+.krok:not(:first-child) { color: #6a747b; transition: color .3s; } .krok.teraz:not(:first-child) { color: var(--tusz); }
+.tarcza { position: sticky; top: 9svh; height: 82svh; margin-right: calc(var(--bok) * -.4); display: grid; place-items: center; }
+.tarcza svg { width: 100%; max-height: 100%; }
+.tarcza p { position: absolute; left: 0; bottom: 0; padding: 10px 16px; background: var(--tusz); color: #fff; font-size: 19px; line-height: 1.3; font-weight: 600; } .tarcza p:empty { display: none; }
+
+.ceny { display: grid; grid-template-columns: 1fr 2fr; gap: 24px; padding: clamp(72px, 9vw, 136px) var(--bok); background: #fff; }
+table { width: 100%; border-collapse: collapse; font-size: clamp(19px, 2vw, 27px); line-height: 1.3; text-align: left; } th { font-weight: 400; }
+th, td { padding: 22px 0; border-bottom: 1px solid var(--linia); } tr:first-child > * { border-top: 5px solid var(--tusz); } td { padding-left: 24px; font-weight: 600; text-align: right; }
+
+.kto { display: grid; grid-template-columns: 1fr 2fr; gap: 40px 24px; align-items: start; padding: 0 var(--bok) clamp(72px, 9vw, 136px); background: #fff; }
+.kto img { width: calc(100% - 32px); } .kto h2 { max-width: 14ch; } .kto p { margin-top: 20px; font-size: 20px; max-width: 54ch; }
+details { margin-top: 24px; border: solid var(--linia); border-width: 1px 0; } summary { padding: 16px 0; font-size: 20px; font-weight: 600; cursor: pointer; } details p { margin: 0 !important; padding-bottom: 20px; }
+.kontakt { background: var(--pom); color: var(--tusz); } .stopka { border: 0; }
+
+@media (max-width: 800px) {
+  .top nav { display: none; } .top { padding-block: 16px; }
+  .wizyta { display: block; }
+  /* Na telefonie tarcza stoi u góry, a kroki przesuwają się pod nią */
+  .wizyta { display: flex; flex-direction: column; } .kroki { display: contents; }
+  .krok:first-child { order: -1; min-height: 0; padding: 20px 0 8px; } .krok:first-child .btn { display: none; } .krok:first-child p { margin-bottom: 0; }
+  .tarcza { order: 0; top: 0; z-index: 1; height: 48svh; margin: 0 calc(var(--bok) * -1); padding: 14px 0; background: var(--tlo); } .tarcza { align-content: start; } .tarcza svg { height: calc(48svh - 66px); width: auto; }
+  .tarcza p { left: 50%; bottom: 6px; translate: -50%; padding: 6px 14px; font-size: 17px; white-space: nowrap; } .tarcza br { display: none; }
+  .krok:not(:first-child) { order: 1; min-height: 44svh; justify-content: flex-start; padding-top: 28px; } .krok:last-child { min-height: 50svh !important; }
+  .krok p { margin: 14px 0; font-size: 19px; }
+  .ceny, .kto { grid-template-columns: 1fr; } .kto img { width: 100%; }
+}

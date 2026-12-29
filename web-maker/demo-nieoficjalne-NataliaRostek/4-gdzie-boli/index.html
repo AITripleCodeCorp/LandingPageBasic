@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fizjoterapia Natalia Rostek, Tarnów</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Wskaż miejsce na ciele i sprawdź, z czym możesz przyjść do fizjoterapeutki w Tarnowie.">
+  <meta name="theme-color" content="#2b151c">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="stylesheet" href="/fonts/ysabeau.css">
+  <link rel="stylesheet" href="../../src/firma.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="top"><span>Fizjoterapia Natalia Rostek, Tarnów</span><nav aria-label="Główna"><a href="#ceny">Ceny i&nbsp;czas</a><a href="#natalia">O&nbsp;Natalii</a><a href="#kontakt">Kontakt</a></nav></header>
+  <main id="tresc">
+    <section class="mapa" aria-labelledby="gdzie">
+      <div class="pytanie"><h1 id="gdzie">Gdzie boli?</h1><p>Wskaż miejsce na manekinie albo na liście.</p></div>
+      <svg class="manekin" viewBox="0 0 400 860" aria-hidden="true" data-manekin>
+        <g data-o="glowa"><path d="M200 14c36 0 54 27 52 60-2 34-24 62-52 62s-50-28-52-62c-2-33 16-60 52-60z"/></g>
+        <g data-o="cale"><path d="M142 182q58-16 116 0 16 6 13 26l-16 92q-3 16-20 18-35 5-70 0-17-2-20-18l-16-92q-3-20 13-26z"/></g>
+        <g data-o="brzuch"><path d="M150 326q50 9 100 0 7 0 7 9l-3 50q-1 9-10 10-44 6-88 0-9-1-10-10l-3-50q0-9 7-9z"/></g>
+        <g data-o="miednica"><path d="M144 404q56 8 112 0 10 0 12 10l6 40q0 10-10 13l-40 14q-12 4-16 14h-16q-4-10-16-14l-40-14q-10-3-10-13l6-40q2-10 12-10z"/></g>
+        <g class="kregi" data-o="kregoslup"><rect x="188" y="146" width="24" height="13" rx="6"/><rect x="188" y="165" width="24" height="13" rx="6"/><rect x="187" y="184" width="26" height="13" rx="6"/><rect x="187" y="203" width="26" height="13" rx="6"/><rect x="186" y="222" width="28" height="13" rx="6"/><rect x="186" y="241" width="28" height="13" rx="6"/><rect x="185" y="260" width="30" height="13" rx="6"/><rect x="185" y="279" width="30" height="13" rx="6"/><rect x="184" y="298" width="32" height="13" rx="6"/><rect x="184" y="317" width="32" height="13" rx="6"/><rect x="183" y="336" width="34" height="13" rx="6"/><rect x="183" y="355" width="34" height="13" rx="6"/><rect x="182" y="374" width="36" height="13" rx="6"/><rect x="182" y="393" width="36" height="13" rx="6"/><rect x="181" y="412" width="38" height="13" rx="6"/><rect x="181" y="431" width="38" height="13" rx="6"/><rect x="181" y="450" width="38" height="13" rx="6"/></g>
+        <g data-o="bark"><circle cx="114" cy="206" r="27"/><circle cx="286" cy="206" r="27"/></g>
+        <g data-o="cale"><path d="M92 236l31 8-15 92q-3 10-14 8-12-2-12-12zM308 236l-31 8 15 92q3 10 14 8 12-2 12-12z"/><path d="M78 380l27 3-10 92q-3 9-13 8-10-2-10-11zM322 380l-27 3 10 92q3 9 13 8 10-2 10-11z"/><path d="M70 492l24 3q6 26-2 46-6 12-16 10-11-3-12-16-1-22 6-43zM330 492l-24 3q-6 26 2 46 6 12 16 10 11-3 12-16 1-22-6-43z"/><path d="M137 512l53 2-5 128q-2 12-18 12-17 0-19-12zM263 512l-53 2 5 128q2 12 18 12 17 0 19-12z"/><path d="M147 698h40l-6 108q-2 8-14 8-11 0-13-8zM253 698h-40l6 108q2 8 14 8 11 0 13-8z"/><path d="M153 820h30l4 22q0 8-9 8h-32q-10 0-9-9 2-14 16-21zM247 820h-30l-4 22q0 8 9 8h32q10 0 9-9-2-14-16-21z"/></g>
+        <g data-o="lokiec"><circle cx="93" cy="361" r="17"/><circle cx="307" cy="361" r="17"/></g>
+        <g data-o="biodro"><circle cx="153" cy="490" r="25"/><circle cx="247" cy="490" r="25"/></g>
+        <g data-o="kolano"><circle cx="167" cy="675" r="20"/><circle cx="233" cy="675" r="20"/></g>
+      </svg>
+      <div class="odpowiedz">
+        <div class="lista" role="group" aria-label="Miejsce na ciele" data-lista></div>
+        <div class="wynik" aria-live="polite" data-wynik></div>
+      </div>
+    </section>
+
+    <section class="dzieci"><h2>Dzieci w&nbsp;każdym wieku</h2><p>Wady rozwojowe, wady postawy, skoliozy i&nbsp;wcześniactwo. Konsultacja dziecka kosztuje 200&nbsp;zł.</p></section>
+
+    <section class="ceny" id="ceny">
+      <h2>Ceny i&nbsp;czas</h2>
+      <dl>
+        <div><dt>Konsultacja fizjoterapeutyczna</dt><dd>180&nbsp;zł</dd></div>
+        <div><dt>Konsultacja fizjoterapeutyczna dzieci</dt><dd>200&nbsp;zł</dd></div>
+        <div><dt>Fizjoterapia w&nbsp;domu pacjenta</dt><dd>cena przez telefon</dd></div>
+        <div><dt>Pierwsza wizyta, zaczyna się od wywiadu i&nbsp;badania</dt><dd>40–50&nbsp;min</dd></div>
+        <div><dt>Kolejne wizyty</dt><dd>40–60&nbsp;min</dd></div>
+      </dl>
+    </section>
+
+    <section class="natalia" id="natalia">
+      <div><h2>mgr Natalia Rostek</h2>
+        <p>Fizjoterapeutka po Uniwersytecie Jagiellońskim Collegium Medicum, prawo wykonywania zawodu nr&nbsp;57298. Terapię dobiera indywidualnie.</p>
+        <p>Pracuje tymi metodami: <span data-metody></span>.</p>
+        <p><a href="https://www.znanylekarz.pl/natalia-rostek/fizjoterapeuta/tarnow" target="_blank" rel="noopener">Na ZnanyLekarz ma 5/5 z&nbsp;76&nbsp;opinii</a></p></div>
+      <img src="/img/rostek/natalia.webp" alt="Natalia Rostek w malinowej bluzie, uśmiechnięta, na tle drabinek" width="530" height="530" loading="lazy">
+    </section>
+
+    <section class="kontakt" id="kontakt"><h2>Czerwona 7 w&nbsp;Tarnowie</h2><div data-kontakt></div></section>
+  </main>
+  <footer class="stopka" data-stopka></footer>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

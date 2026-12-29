@@ -46,6 +46,10 @@ main { padding: 0 var(--bok) 64px; }
 .n1 { --t: #235387; --th: #1c4673; --c: #fff; --c2: #d4e2f0; --f: 'Lexend', sans-serif; } .n1 h2, .n1 .nr { font-weight: 300; }
 .n2 { --t: #dccccf; --th: #d2bfc3; --c: #26161c; --c2: #5a434a; --f: 'Geist', sans-serif; }
 .n3 { --t: #17181b; --th: #26272b; --c: #d6a56c; --c2: #dcd8d9; --f: 'Fraunces', serif; } .n3 h2, .n3 .nr { font-weight: 300; }
+.r0 { --t: #f0e2d8; --th: #e9d6c9; --c: #8c0f36; --c2: #6b4a50; --f: 'Bricolage Grotesque', sans-serif; }
+.r1 { --t: #ffcf45; --th: #fac42c; --c: #1a1c33; --c2: #3d3a33; --f: Gabarito, sans-serif; } .r1 h2, .r1 .nr { font-weight: 800; }
+.r2 { --t: #f04e23; --th: #e2431a; --c: #12161a; --c2: #12161a; --f: 'Familjen Grotesk', sans-serif; } .r2 h2, .r2 .nr { font-weight: 600; }
+.r3 { --t: #2b151c; --th: #3b1e27; --c: #ff7d98; --c2: #e7cfc3; --f: Ysabeau, sans-serif; }
 @media (max-width: 1200px) { .kafelki { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 1000px) {
   .salony a, .salon { grid-template-columns: 1fr; grid-template-rows: none; }
@@ -54,5 +58,7 @@ main { padding: 0 var(--bok) 64px; }
   .salony .opis { order: -1; }
   .nr { padding-bottom: 24px; }
 }
+/* Dopisek, że to propozycja */
+.dopisek { padding: 0 var(--bok) 32px; font-size: 15px; color: var(--tusz2); }
 @media (max-width: 700px) { .kafelki { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

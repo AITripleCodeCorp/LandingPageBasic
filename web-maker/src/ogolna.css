@@ -26,7 +26,7 @@ img { display: block; width: 100%; object-fit: cover; border-radius: 14px; backg
 .razem { white-space: nowrap; }
 .akcje { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; }
 
-.fakty { display: grid; grid-template-columns: repeat(4, 1fr); margin: 0 var(--bok); border-top: 1px solid var(--linia); border-bottom: 1px solid var(--linia); }
+.fakty { display: grid; grid-template-columns: repeat(var(--ile, 4), 1fr); margin: 0 var(--bok); border-top: 1px solid var(--linia); border-bottom: 1px solid var(--linia); }
 .fakty div { padding: 22px 24px; border-left: 1px solid var(--linia); } .fakty div:first-child { padding-left: 0; border: 0; }
 .fakty dt { font-size: 16px; color: var(--tusz2); }
 .fakty dd { font-size: 20px; line-height: 1.35; font-weight: 500; text-wrap: balance; }
@@ -54,6 +54,16 @@ img { display: block; width: 100%; object-fit: cover; border-radius: 14px; backg
 .onas p { margin-top: 20px; font-size: 20px; line-height: 1.5; max-width: 46ch; }
 .onas ul { margin-top: 32px; } .onas li { padding: 12px 0; border-top: 1px solid var(--linia); }
 
+/* Dla firm bez zdjęć, z rysunkiem albo z krótką ofertą */
+.rysunek { border-radius: 14px; background: var(--tlo); overflow: hidden; } .rysunek svg { display: block; width: 100%; height: 100%; }
+.hero .rysunek { height: min(68svh, 640px); min-height: 420px; } .karty .rysunek { grid-column: 1 / -1; aspect-ratio: 5 / 4; margin-bottom: 14px; } .onas .rysunek { aspect-ratio: 1; background: #fff; }
+.hero.bez-foto { grid-template-columns: 1fr; padding-top: clamp(56px, 9vw, 136px); padding-bottom: clamp(56px, 8vw, 112px); }
+.onas.bez-foto { display: block; } .onas.bez-foto > div { display: grid; grid-template-columns: 1fr 1.15fr; column-gap: clamp(32px, 6vw, 96px); } .onas.bez-foto > div > * { grid-column: 2; } .onas.bez-foto h2 { grid-area: 1 / 1 / span 9; } .onas.bez-foto p:first-of-type { margin-top: 0; }
+.grupy.jedna { columns: 1; } .grupy.jedna li { padding: 20px 0; font-size: 20px; } .grupy.jedna small { font-size: 17px; max-width: 60ch; }
+.zakres { padding: var(--odstep) var(--bok) 0; }
+.zakres > div { display: grid; gap: 40px; margin-top: 40px; } .zakres h3 { padding-bottom: 12px; color: var(--akcent); }
+.zakres ul { columns: 3; column-gap: clamp(32px, 4vw, 64px); } .zakres li { break-inside: avoid; padding: 10px 0; border-top: 1px solid var(--linia); }
+
 .wstawka { display: grid; grid-template-columns: 1.15fr 1fr; gap: 24px clamp(32px, 6vw, 96px); align-items: end; padding: clamp(56px, 6vw, 88px) var(--bok); background: var(--akcent); color: #fff; }
 .wstawka p { font-size: 20px; line-height: 1.5; max-width: 46ch; } .wstawka a { display: inline-block; margin-top: 16px; }
 .wstawka :focus-visible { outline-color: #fff; }
@@ -69,10 +79,12 @@ img { display: block; width: 100%; object-fit: cover; border-radius: 14px; backg
 .stopka p { max-width: 90ch; }
 .pasek { display: none; }
 
-@media (max-width: 1000px) { .top nav { display: none; } .fakty { grid-template-columns: 1fr 1fr; } .fakty div:nth-child(3) { padding-left: 0; border-left: 0; } .fakty div:nth-child(n+3) { border-top: 1px solid var(--linia); } }
+@media (max-width: 1000px) { .zakres ul { columns: 2; } .top nav { display: none; } .fakty { grid-template-columns: 1fr 1fr; } .fakty div:nth-child(3) { padding-left: 0; border-left: 0; } .fakty div:nth-child(n+3) { border-top: 1px solid var(--linia); } }
 @media (max-width: 800px) {
   body { font-size: 17px; }
   .hero, .onas, .wstawka, .kontakt { grid-template-columns: 1fr; }
+  .onas.bez-foto > div { display: block; } .onas.bez-foto p:first-of-type { margin-top: 20px; }
+  .hero .rysunek { height: auto; min-height: 0; aspect-ratio: 1; } .zakres ul { columns: 1; }
   .hero h1 { font-size: clamp(38px, 11vw, 60px); } .hero p { margin: 20px 0 24px; font-size: 19px; }
   .hero img { height: auto; min-height: 0; aspect-ratio: 1; }
   .top .btn, .hero .btn { display: none; }

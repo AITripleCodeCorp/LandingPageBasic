@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fizjoterapia Natalia Rostek, Tarnów</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Fizjoterapia dla dużych i małych w Tarnowie. Sprawdź cenę konsultacji dla dorosłego i dla dziecka.">
+  <meta name="theme-color" content="#ffcf45">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="stylesheet" href="/fonts/gabarito.css">
+  <link rel="stylesheet" href="../../src/firma.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="top"><span>Natalia Rostek, fizjoterapia</span><nav aria-label="Główna"><a href="#zakres">Zakres</a><a href="#wizyta">Wizyta</a><a href="#natalia">O&nbsp;Natalii</a><a href="#kontakt">Kontakt</a></nav></header>
+  <main id="tresc">
+    <section class="hero">
+      <div class="tekst">
+        <h1>Fizjoterapia dla dużych i&nbsp;małych</h1>
+        <fieldset class="wybor">
+          <legend>Kto przychodzi na wizytę?</legend>
+          <label><input type="radio" name="kto" value="duzy" id="duzy" checked><span>Dorosły</span></label>
+          <label><input type="radio" name="kto" value="maly" id="maly"><span>Dziecko</span></label>
+        </fieldset>
+        <div class="cena" aria-live="polite">
+          <p class="dla-duzych"><b>180&nbsp;zł</b>konsultacja fizjoterapeutyczna</p>
+          <p class="dla-malych"><b>200&nbsp;zł</b>konsultacja fizjoterapeutyczna dziecka</p>
+        </div>
+        <div data-cta></div>
+      </div>
+      <svg class="para" viewBox="40 0 580 740" aria-hidden="true">
+        <g class="duzy" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="230" cy="78" r="62" stroke="none"/>
+          <path d="M178 196h104l-8 230h-88z" stroke-width="40"/>
+          <path d="M198 430l-8 276M262 430l8 276" fill="none" stroke-width="66"/>
+          <path class="wolna" d="M172 200l-46 110 10 106" fill="none" stroke-width="44"/>
+          <path d="M288 200l54 116 66 110" fill="none" stroke-width="44"/>
+        </g>
+        <g class="maly" fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="482" cy="398" r="54" stroke="none"/>
+          <path d="M454 494h56l2 110h-60z" stroke-width="34"/>
+          <path d="M462 610l-4 104M502 610l4 104" fill="none" stroke-width="48"/>
+          <path d="M448 492l-40-66" fill="none" stroke-width="34"/>
+          <path class="wolna" d="M516 492l42 60 2 62" fill="none" stroke-width="34"/>
+        </g>
+      </svg>
+    </section>
+
+    <section class="zakres" id="zakres" aria-live="polite">
+      <div class="dla-duzych"><h2>Dorośli: z&nbsp;czym można przyjść</h2><ul data-duzi></ul></div>
+      <div class="dla-malych"><h2>Dzieci: z&nbsp;czym można przyjść</h2><ul data-mali></ul></div>
+    </section>
+
+    <section class="wizyta" id="wizyta">
+      <h2>Na wizycie</h2>
+      <ol>
+        <li><b>40–50&nbsp;min</b><p>Pierwsza wizyta. Zaczyna się od dokładnego wywiadu i&nbsp;badania.</p></li>
+        <li><b>40–60&nbsp;min</b><p>Każda kolejna. Terapia jest dobierana indywidualnie.</p></li>
+        <li><b>U&nbsp;Ciebie</b><p>Fizjoterapia może też odbyć się w&nbsp;domu pacjenta. O&nbsp;cenę zapytaj przez telefon.</p></li>
+      </ol>
+    </section>
+
+    <section class="natalia" id="natalia">
+      <img src="/img/rostek/natalia.webp" alt="Natalia Rostek w malinowej bluzie, uśmiechnięta, na tle drabinek" width="530" height="530" loading="lazy">
+      <div>
+        <h2>mgr Natalia Rostek</h2>
+        <p>Fizjoterapeutka, absolwentka Uniwersytetu Jagiellońskiego Collegium Medicum. Prawo wykonywania zawodu nr&nbsp;57298.</p>
+        <p>Metody pracy: <span data-metody></span>.</p>
+        <p><a href="https://www.znanylekarz.pl/natalia-rostek/fizjoterapeuta/tarnow" target="_blank" rel="noopener">76&nbsp;opinii na ZnanyLekarz, średnia 5/5</a></p>
+      </div>
+    </section>
+
+    <section class="kontakt" id="kontakt"><h2>Zadzwoń</h2><div data-kontakt></div></section>
+  </main>
+  <footer class="stopka" data-stopka></footer>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

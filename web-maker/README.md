@@ -1,4 +1,4 @@
-# Web Maker: strony dla salonów
+# Web Maker: strony dla salonów i małych firm
 
 Lista salonów jest pod `/web-maker`. Nie prowadzi do niej żaden link, ale nie ma hasła. Każdy salon ma swój adres
 z wyborem wersji wyglądu, bez linków do innych salonów.
@@ -7,6 +7,7 @@ z wyborem wersji wyglądu, bez linków do innych salonów.
 | --- | --- | --- |
 | `/demo-nieoficjalne-MasazUBialeckiego` | Masaż u Bialeckiego, Tarnów (prawdziwy gabinet) | `1-ogolna`, `2-spokojna-zielen`, `3-cieply-wieczor`, `4-kobalt` |
 | `/demo-nieoficjalne-JakW7Niebie` | Masaże Jak w 7 Niebie, Tarnów (prawdziwy gabinet) | `1-ogolna`, `2-siedem-nieb`, `3-szklo-i-swiatlo`, `4-voucher` |
+| `/demo-nieoficjalne-NataliaRostek` | Fizjoterapia Natalia Rostek, Tarnów (prawdziwa firma) | `1-ogolna`, `2-duzi-i-mali`, `3-pierwsza-wizyta`, `4-gdzie-boli` |
 | `/demo-nieoficjalne-Listowie` | Listowie (zmyślony gabinet) | `1-ogolna`, `2-prosta`, `3-profesjonalna`, `4-premium-3d` |
 
 ## Jak to działa
@@ -25,6 +26,17 @@ Linki między stronami są bezwzględne i bez `index.html`, np. `/demo-nieoficja
 
 Ten sam układ u każdego salonu: `src/ogolna.js` i `src/ogolna.css`. W `1-ogolna/main.js` są tylko dane salonu, a kolory
 w `<body style>` jego `index.html`. Sekcja opinii pokazuje się tylko wtedy, gdy salon ma `opinie`.
+Zdjęcie, karty usług, minuty, ceny, godziny, wstawka i zakres też są opcjonalne: czego firma nie podaje, tego nie ma na
+stronie. Zamiast zdjęcia (`img`) można dać rysunek w polu `svg`. Zamiast ceny można dać tekst, np. `od 150 zł`.
+
+## Podział na firmy
+
+- `src/firmy/<firma>.js`: dane jednej firmy (telefon, adres, profile, usługi) dla wszystkich jej wersji
+- `src/firma.css`: wspólny reset, przycisk, kontakt, stopka i pasek na telefonie. Jest w `@layer`, więc style wersji zawsze wygrywają
+- `src/firma.js`: wypełnia `[data-cta]`, `[data-kontakt]` i `[data-stopka]` danymi firmy, pilnuje twardych spacji
+- folder wersji: tylko to, co jest wyjątkowe dla tej wersji
+
+Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.12.2026. Brakujących danych nie zgadujemy.
 
 ## Masaż u Bialeckiego
 
@@ -39,6 +51,12 @@ w `<body style>` jego `index.html`. Sekcja opinii pokazuje się tylko wtedy, gdy
 - Ceny na półce z narzędziami i ceny voucherów są też wpisane w HTML, a wartości vouchera w `4-voucher/main.js`
 - Przesuwny pasek opinii, wspólny dla salonów: `src/pasek-opinii.js` i `src/opinie.css`
 - Też propozycja, a nie oficjalna strona. Te same zasady co wyżej: zgoda, prawa do zdjęć i zgoda na cytowanie opinii
+
+## Natalia Rostek
+
+- Dane i zakres według części ciała: `src/firmy/rostek.js`
+- `3-pierwsza-wizyta`: stany tarczy zegara są w `main.js` w `STANY`. Pełny kolor to czas pewny, kreskowanie to możliwe wydłużenie
+- `4-gdzie-boli`: części manekina w SVG mają `data-o` z tym samym `id`, co obszary w `rostek.js`
 
 ## Listowie
 

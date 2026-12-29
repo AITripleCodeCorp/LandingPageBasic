@@ -1,0 +1,25 @@
+// Wspólne dla wszystkich firm: polska typografia, linki, przyciski, kontakt, pasek na telefonie i stopka.
+// Dane firmy są w src/firmy/<firma>.js, a wygląd wspólnych części w firma.css.
+
+/** Twarde spacje po jednoliterowych słowach i przed jednostkami, żeby nic nie zostawało samo na końcu wiersza */
+export const bezSierot = (t) => t.replace(/(^|[ (])([aiouwz]) /gi, '$1$2\u00a0').replace(/(\d) (?=min|zł|lat|opinii)/g, '$1\u00a0').replace(/\d+:\d\d–\d+:\d\d/g, '<span class="razem">$&</span>')
+export const link = (t, href, klasa = '') => `<a${klasa && ` class="${klasa}"`} href="${href}"${href.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>${t}</a>`
+export const mapa = (adres) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(adres)}`
+
+/**
+ * Wypełnia puste miejsca w HTML wersji 2, 3 i 4:
+ * [data-cta] przycisk, [data-kontakt] adres, telefon i profile, [data-stopka] dopisek o propozycji.
+ * Pola, których firma nie ma (telefon, godziny, adres), po prostu się nie pokazują.
+ */
+export function wspolne(f) {
+  const wstaw = (gdzie, html) => document.querySelectorAll(gdzie).forEach((el) => { el.innerHTML = html(el) })
+  wstaw('[data-cta]', (el) => link(el.dataset.cta === 'krotko' ? f.cta.krotko : f.cta.tekst, f.cta.href, 'btn'))
+  wstaw('[data-kontakt]', () => `
+    ${f.telefon ? link(f.telefon, f.cta.href, 'k-telefon') : ''}
+    ${f.adres ? `<address>${f.adres.join('<br>')}</address>` : ''}
+    ${f.godziny ? `<dl class="k-godziny">${f.godziny.map(([d, g]) => `<div><dt>${d}</dt><dd>${g}</dd></div>`).join('')}</dl>` : ''}
+    ${f.uwaga ? `<p class="k-uwaga">${bezSierot(f.uwaga)}</p>` : ''}
+    <ul class="k-linki">${[...(f.mapa ? [['Pokaż na mapie', f.mapa]] : []), ...f.profile].map(([t, h]) => `<li>${link(t, h)}</li>`).join('')}</ul>`)
+  wstaw('[data-stopka]', () => `<p>${bezSierot(f.stopka)}</p><a href="${f.strona}">Porównaj wersje strony</a>`)
+  document.body.insertAdjacentHTML('beforeend', `<div class="pasek-dol">${link(f.cta.tekst, f.cta.href, 'btn')}</div>`)
+}

@@ -1,0 +1,42 @@
+/* Wspólne dla wersji 2, 3 i 4: reset, przycisk, kontakt, stopka i pasek na telefonie.
+   Wersja ustawia zmienne na :root i nadpisuje tylko to, co ma wyglądać inaczej.
+   Warstwa sprawia, że style wersji zawsze wygrywają, niezależnie od kolejności plików po zbudowaniu. */
+@layer firma {
+:root { --tlo: #fff; --tusz: #16181a; --tusz2: #555b60; --akcent: #16181a; --na-akcencie: #fff; --linia: color-mix(in srgb, currentColor 22%, transparent); --bok: clamp(20px, 5vw, 80px); --promien: 10px; }
+*, *::before, *::after { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { font-size: 18px; line-height: 1.55; font-variant-numeric: lining-nums; color: var(--tusz); background: var(--tlo); }
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+ul, ol, dl, dd { list-style: none; padding: 0; margin: 0; }
+img, svg { display: block; max-width: 100%; } img { height: auto; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+address { font-style: normal; }
+[hidden] { display: none !important; }
+.razem { white-space: nowrap; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-radius: 4px; }
+.skip { position: absolute; left: -999px; } .skip:focus { left: 16px; top: 16px; z-index: 9; background: #fff; color: #16181a; padding: 12px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 54px; padding: 10px 26px; border-radius: var(--promien); background: var(--akcent); color: var(--na-akcencie); font-weight: 600; line-height: 1.2; text-decoration: none; transition: background-color .16s, color .16s; }
+.btn:hover { background: color-mix(in srgb, var(--akcent) 86%, #000); }
+.btn:focus-visible { outline-color: var(--akcent); }
+
+.kontakt { padding: clamp(64px, 9vw, 128px) var(--bok); }
+.kontakt h2 { margin-bottom: 28px; }
+@media (min-width: 801px) { .kontakt { display: grid; grid-template-columns: 1fr 1fr; gap: 24px clamp(32px, 6vw, 96px); } }
+.k-telefon { display: inline-block; margin-bottom: 20px; font-size: clamp(38px, 6vw, 84px); font-weight: 600; line-height: 1; letter-spacing: -.02em; text-decoration: none; white-space: nowrap; }
+.k-telefon:hover { text-decoration: underline; text-decoration-thickness: .05em; text-underline-offset: .12em; }
+.kontakt address { font-size: 21px; line-height: 1.45; }
+.k-godziny { max-width: 440px; margin-top: 24px; } .k-godziny div { display: flex; justify-content: space-between; gap: 24px; padding: 10px 0; border-top: 1px solid var(--linia); }
+.k-uwaga { margin-top: 20px; max-width: 48ch; }
+.k-linki { display: flex; flex-wrap: wrap; gap: 4px 28px; margin-top: 20px; } .k-linki a { display: inline-block; padding: 8px 0; }
+
+.stopka { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; padding: 24px var(--bok) 32px; border-top: 1px solid var(--linia); font-size: 15px; }
+.stopka p { max-width: 80ch; }
+.pasek-dol { display: none; }
+@media (max-width: 800px) {
+  body { font-size: 17px; }
+  .pasek-dol { display: block; position: sticky; bottom: 0; z-index: 5; padding: 10px 20px calc(10px + env(safe-area-inset-bottom)); background: var(--tlo); border-top: 1px solid var(--linia); } .pasek-dol .btn { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
+}
