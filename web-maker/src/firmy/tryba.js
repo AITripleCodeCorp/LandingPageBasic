@@ -11,7 +11,7 @@ export const firma = {
   mapa: mapa('Boya-Żeleńskiego 4A, 33-100 Tarnów'),
   cta: { tekst: 'Napisz na Facebooku', krotko: 'Napisz', href: facebook },
   profile: [['Facebook', facebook], ['ZnanyLekarz', znanyLekarz]],
-  uwaga: 'Wizyty są prywatne. Rezerwacji online nie ma, o termin zapytaj w wiadomości.',
+  uwaga: 'Przyjmuję prywatnie. Rezerwacji online nie mam, o termin zapytaj w wiadomości.',
   stopka: 'Propozycja wyglądu strony, nie oficjalna strona gabinetu Fizjo-Warsztat. Ceny i dane z publicznych profili, stan na 29.12.2026.',
 }
 

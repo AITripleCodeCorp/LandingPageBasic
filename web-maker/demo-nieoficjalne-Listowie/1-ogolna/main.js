@@ -8,7 +8,7 @@ ogolna({
   salon: '/demo-nieoficjalne-Listowie',
   nazwa: 'Listowie',
   tytul: 'Gabinet kosmetyczny w Krakowie',
-  opis: 'Zabiegi na twarz z użyciem roślin, olejów i miodu. Najpierw oglądamy skórę, potem wybieramy zabieg.',
+  opis: 'Robimy zabiegi na twarz z użyciem roślin, olejów i miodu. Najpierw oglądamy skórę, potem wybieramy zabieg.',
   cta: { tekst: 'Zadzwoń i umów wizytę', krotko: 'Zadzwoń', href: tel },
   zdjecie: { img: 'pokoj-1800.webp', alt: 'Pokój zabiegowy z łóżkiem, drewnianym sufitem i jasnymi zasłonami' },
   fakty: [['Adres', 'ul. Przykładowa 12, Kraków'], ['Godziny', 'Pon.–pt. 9:00–19:00, sob. 9:00–14:00'], ['Telefon', '000 000 000'], ['Przed zabiegiem', 'Rozmowa i obejrzenie skóry']],

@@ -53,3 +53,5 @@ td span { display: block; white-space: nowrap; } b { font-weight: 500; } small {
   .pasek-dol { display: block; position: sticky; bottom: 0; z-index: 4; padding: 12px 20px calc(12px + env(safe-area-inset-bottom)); background: var(--recznik); border-top: 1px solid var(--linia); } .pasek-dol .btn { width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+.prezent .btn { background: #fff; color: var(--wino); } .prezent .btn:hover { background: #f3e6e8; }

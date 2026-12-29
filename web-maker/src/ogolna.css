@@ -65,13 +65,13 @@ img { display: block; width: 100%; object-fit: cover; border-radius: 14px; backg
 .zakres ul { columns: 3; column-gap: clamp(32px, 4vw, 64px); } .zakres li { break-inside: avoid; padding: 10px 0; border-top: 1px solid var(--linia); }
 
 .wstawka { display: grid; grid-template-columns: 1.15fr 1fr; gap: 24px clamp(32px, 6vw, 96px); align-items: end; padding: clamp(56px, 6vw, 88px) var(--bok); background: var(--akcent); color: #fff; }
-.wstawka p { font-size: 20px; line-height: 1.5; max-width: 46ch; } .wstawka a { display: inline-block; margin-top: 16px; }
+.wstawka p { font-size: 20px; line-height: 1.5; max-width: 46ch; } .wstawka a { margin-top: 16px; } .wstawka a:not(.btn) { display: inline-block; } .wstawka .btn { background: #fff; color: var(--akcent2); } .wstawka .btn:hover { background: var(--tlo); }
 .wstawka :focus-visible { outline-color: #fff; }
 
 .opinie { padding-top: var(--odstep); }
 .kontakt { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px clamp(32px, 6vw, 96px); padding: var(--odstep) var(--bok); }
 .kontakt .adres { margin: 20px 0 28px; font-size: 21px; line-height: 1.45; }
-.linki { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 28px; }
+.linki { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 28px; }
 .godziny div { display: flex; justify-content: space-between; gap: 24px; padding: 14px 0; border-bottom: 1px solid var(--linia); } .godziny div:first-child { border-top: 1px solid var(--linia); }
 .godziny dd { font-weight: 500; }
 .godziny + p { margin-top: 16px; color: var(--tusz2); }

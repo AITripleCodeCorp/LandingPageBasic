@@ -1,6 +1,7 @@
+@import './puls.css';
 /* Karty opinii w układzie znanym z Google: awatar, imię, gwiazdki, treść. Źródłem jest Booksy. */
 .opinie-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 20px 48px; padding: 0 var(--bok); margin-bottom: 32px; }
-.opinie-top p { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.opinie-top p { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; }
 .opinie-top button { font: inherit; color: inherit; background: none; border: 0; padding: 0; min-width: 9.2em; text-align: left; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; cursor: pointer; }
 .srednia { display: flex; align-items: center; gap: 10px; margin-top: 16px; font-size: 18px; font-variant-numeric: lining-nums; }
 .srednia b { font-size: 28px; line-height: 1; font-weight: 500; }

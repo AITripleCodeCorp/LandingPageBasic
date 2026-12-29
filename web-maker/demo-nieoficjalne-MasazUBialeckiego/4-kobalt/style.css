@@ -63,3 +63,5 @@ main > .opinie { padding: var(--bok) 0; }
 }
 @media (max-width: 350px) { .pasek .btn { justify-content: center; } .pasek .btn span + span { display: none; } }
 @media (prefers-reduced-motion: reduce) { *, *::before { transition: none !important; } }
+
+.opinie .btn { min-height: 56px; background: var(--kobalt); color: #fff; } .opinie .btn:hover { background: #1a33ad; }

@@ -1,3 +1,4 @@
+@import './puls.css';
 /* Wspólne dla wersji 2, 3 i 4: reset, przycisk, kontakt, stopka i pasek na telefonie.
    Wersja ustawia zmienne na :root i nadpisuje tylko to, co ma wyglądać inaczej.
    Warstwa sprawia, że style wersji zawsze wygrywają, niezależnie od kolejności plików po zbudowaniu. */
@@ -29,6 +30,7 @@ address { font-style: normal; }
 .kontakt address { font-size: 21px; line-height: 1.45; }
 .k-godziny { max-width: 440px; margin-top: 24px; } .k-godziny div { display: flex; justify-content: space-between; gap: 24px; padding: 10px 0; border-top: 1px solid var(--linia); }
 .k-uwaga { margin-top: 20px; max-width: 48ch; }
+.k-przyciski { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 28px; }
 .k-linki { display: flex; flex-wrap: wrap; gap: 4px 28px; margin-top: 20px; } .k-linki a { display: inline-block; padding: 8px 0; }
 
 .stopka { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; padding: 24px var(--bok) 32px; border-top: 1px solid var(--linia); font-size: 15px; }

@@ -49,3 +49,5 @@ fieldset label { position: relative; cursor: pointer; } fieldset label:first-of-
 }
 @media (max-width: 620px) { .menu { columns: 1; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
+.opinie .btn { background: var(--zloto); color: var(--czern); } .opinie .btn:hover { background: #e7be8d; }

@@ -1,3 +1,4 @@
+@import './puls.css';
 /* Strona główna z listą salonów i strona wyboru wersji */
 :root { --tusz: #17191c; --tusz2: #5b6067; --linia: rgb(23 25 28 / .16); --bok: clamp(20px, 4vw, 64px); --ruch: .18s cubic-bezier(.22, 1, .36, 1); }
 * { box-sizing: border-box; margin: 0; }

@@ -11,7 +11,7 @@ export const firma = {
   telefon: '793 483 985',
   cta: { tekst: 'Zadzwoń i umów wizytę', krotko: '793 483 985', href: 'tel:+48793483985' },
   profile: [['Instagram', 'https://www.instagram.com/rostek.fizjoterapia/'], ['Facebook', 'https://www.facebook.com/rostekfizjoterapia'], ['ZnanyLekarz', znanyLekarz]],
-  uwaga: 'Gabinet przyjmuje tylko pacjentów prywatnych. Terminy ustala się przez telefon.',
+  uwaga: 'Przyjmuję tylko prywatnie. Na wizytę umawiam się przez telefon.',
   stopka: 'Propozycja wyglądu strony, nie oficjalna strona gabinetu Natalii Rostek. Ceny i dane z publicznych profili, stan na 29.12.2026.',
 }
 

@@ -1,0 +1,8 @@
+/* Przyciski do Booksy i ZnanyLekarz: powolny, delikatny puls z miękkim pierścieniem w kolorze przycisku.
+   Rusza się tylko transform i przezroczystość, więc układ strony stoi w miejscu. */
+.puls { position: relative; isolation: isolate; animation: puls 2.5s ease-in-out infinite; }
+.puls::after { content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: inherit; opacity: 0; pointer-events: none; animation: puls-pierscien 2.5s ease-out infinite; }
+.puls:hover, .puls:focus-visible, .puls:hover::after, .puls:focus-visible::after { animation-play-state: paused; }
+@keyframes puls { 50% { transform: scale(1.03); } }
+@keyframes puls-pierscien { 0%, 20% { opacity: .38; transform: none; } 80%, 100% { opacity: 0; transform: scale(1.06, 1.32); } }
+@media (prefers-reduced-motion: reduce) { .puls, .puls::after { animation: none; } }

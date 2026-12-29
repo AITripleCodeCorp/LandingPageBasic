@@ -3,7 +3,13 @@
 
 /** Twarde spacje po jednoliterowych słowach i przed jednostkami, nazwy z łącznikiem (Boya-Żeleńskiego) w jednym wierszu */
 export const bezSierot = (t) => t.replace(/(^|[ (])([aiouwz]) /gi, '$1$2\u00a0').replace(/-(?=[A-ZŁŚŻ][a-ząćęłńóśźż])/g, '-\u2060').replace(/(\d) (?=min|zł|lat|opinii)/g, '$1\u00a0').replace(/\d+:\d\d–\d+:\d\d/g, '<span class="razem">$&</span>')
-export const link = (t, href, klasa = '') => `<a${klasa && ` class="${klasa}"`} href="${href}"${href.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>${t}</a>`
+
+// Booksy i ZnanyLekarz to zawsze pulsujący przycisk (puls.css)
+const REZERWACJA = /booksy\.com|znanylekarz\.pl/
+export const link = (t, href, k = '') => {
+  const klasa = REZERWACJA.test(href) ? `${k.includes('btn') ? k : `${k} btn`.trim()} puls` : k
+  return `<a${klasa && ` class="${klasa}"`} href="${href}"${href.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>${t}</a>`
+}
 export const mapa = (adres) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(adres)}`
 
 /**
@@ -14,12 +20,14 @@ export const mapa = (adres) => `https://www.google.com/maps/search/?api=1&query=
 export function wspolne(f) {
   const wstaw = (gdzie, html) => document.querySelectorAll(gdzie).forEach((el) => { el.innerHTML = html(el) })
   wstaw('[data-cta]', (el) => link(el.dataset.cta === 'krotko' ? f.cta.krotko : f.cta.tekst, f.cta.href, 'btn'))
+  const rezerwacja = f.profile.filter(([, h]) => REZERWACJA.test(h))
   wstaw('[data-kontakt]', () => `
     ${f.telefon ? link(f.telefon, f.cta.href, 'k-telefon') : ''}
     ${f.adres ? `<address>${f.adres.join('<br>')}</address>` : ''}
     ${f.godziny ? `<dl class="k-godziny">${f.godziny.map(([d, g]) => `<div><dt>${d}</dt><dd>${g}</dd></div>`).join('')}</dl>` : ''}
     ${f.uwaga ? `<p class="k-uwaga">${bezSierot(f.uwaga)}</p>` : ''}
-    <ul class="k-linki">${[...(f.mapa ? [['Pokaż na mapie', f.mapa]] : []), ...f.profile].map(([t, h]) => `<li>${link(t, h)}</li>`).join('')}</ul>`)
+    ${rezerwacja.length ? `<p class="k-przyciski">${rezerwacja.map(([t, h]) => link(t, h)).join('')}</p>` : ''}
+    <ul class="k-linki">${[...(f.mapa ? [['Pokaż na mapie', f.mapa]] : []), ...f.profile.filter((p) => !rezerwacja.includes(p))].map(([t, h]) => `<li>${link(t, h)}</li>`).join('')}</ul>`)
   wstaw('[data-stopka]', () => `<p>${bezSierot(f.stopka)}</p><a href="${f.strona}">Porównaj wersje strony</a>`)
   document.body.insertAdjacentHTML('beforeend', `<div class="pasek-dol">${link(f.cta.tekst, f.cta.href, 'btn')}</div>`)
 }

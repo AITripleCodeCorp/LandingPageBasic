@@ -33,6 +33,7 @@ stronie. Zamiast zdjęcia (`img`) można dać rysunek w polu `svg`. Zamiast ceny
 ## Podział na firmy
 
 - `src/firmy/<firma>.js`: dane jednej firmy (telefon, adres, profile, usługi) dla wszystkich jej wersji
+- `src/puls.css`: klasa `.puls` dla przycisków do Booksy i ZnanyLekarz. W tekstach z JS dokłada ją `link()` z `src/firma.js`, w HTML dopisz ją ręcznie
 - `src/firma.css`: wspólny reset, przycisk, kontakt, stopka i pasek na telefonie. Jest w `@layer`, więc style wersji zawsze wygrywają
 - `src/firma.js`: wypełnia `[data-cta]`, `[data-kontakt]` i `[data-stopka]` danymi firmy, pilnuje twardych spacji
 - folder wersji: tylko to, co jest wyjątkowe dla tej wersji
