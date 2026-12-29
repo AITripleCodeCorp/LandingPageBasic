@@ -1,0 +1,29 @@
+:root { --tlo: #b9dcf0; --tusz: #16233b; --ruda: #d9481f; --akcent: #16233b; --promien: 16px; }
+body { font-family: Rubik, system-ui, sans-serif; }
+h1, h2 { font-weight: 800; line-height: 1; letter-spacing: -.035em; } h2 { font-size: clamp(34px, 4vw, 58px); }
+.top { display: flex; justify-content: space-between; gap: 24px; padding: 22px var(--bok); font-weight: 500; } .top nav { display: flex; gap: 28px; } .top nav a { text-decoration: none; } .top nav a:hover { text-decoration: underline; }
+
+.waga { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 0 32px; padding: 16px var(--bok) 40px; overflow: hidden; }
+h1 { font-size: clamp(44px, 6.6vw, 104px); } output { font-size: clamp(64px, 9vw, 144px); font-weight: 900; line-height: .85; letter-spacing: -.05em; color: #b83a15; font-variant-numeric: tabular-nums; }
+.psy { grid-column: 1 / -1; width: 100%; height: auto; margin-top: 12px; border-bottom: 5px solid var(--tusz); overflow: visible; }
+[data-pies] { color: #8dbbd6; cursor: pointer; transition: color .25s; } [data-pies]:hover { color: #6fa3c2; } .cien { filter: brightness(.86); } .oko, .nos { fill: #16233b; }
+[data-pies].wybrany { color: var(--ruda); } .ogon { transform-box: fill-box; transform-origin: 100% 100%; } .wybrany .ogon { animation: macha .32s 6 alternate ease-in-out; } @keyframes macha { to { transform: rotate(16deg); } }
+.suwak { grid-column: 1 / -1; margin-top: 26px; }
+input[type=range] { appearance: none; width: 100%; height: 44px; margin: 0; background: none; cursor: grab; }
+input[type=range]::-webkit-slider-runnable-track { height: 14px; border-radius: 7px; background: linear-gradient(var(--ruda), var(--ruda)) 0 0 / var(--ile) 100% no-repeat #fff; } input[type=range]::-moz-range-track { height: 14px; border-radius: 7px; background: #fff; } input[type=range]::-moz-range-progress { height: 14px; border-radius: 7px; background: var(--ruda); }
+input[type=range]::-webkit-slider-thumb { appearance: none; width: 44px; height: 44px; margin-top: -15px; border: 6px solid #fff; border-radius: 50%; background: var(--tusz); } input[type=range]::-moz-range-thumb { width: 32px; height: 32px; border: 6px solid #fff; border-radius: 50%; background: var(--tusz); }
+.skala { position: relative; height: 26px; margin: 0 22px; } .skala span { position: absolute; left: calc((var(--p) - 1) / 49 * 100%); translate: -50%; font-weight: 500; }
+
+.wynik { display: grid; grid-template-columns: 1fr 1.35fr; gap: 32px clamp(32px, 6vw, 96px); align-items: start; padding: clamp(48px, 6vw, 88px) var(--bok); background: #fff; min-height: 470px; } .wynik p { margin: 16px 0 28px; font-size: 20px; max-width: 34ch; } .wynik .mala { margin: 16px 0 0; font-size: 16px; }
+table { width: 100%; border-collapse: collapse; text-align: left; line-height: 1.25; } th, td { padding: 18px 16px 18px 0; border-bottom: 2px solid #d9e6ee; vertical-align: top; } thead > tr > * { padding-top: 0; font-weight: 500; } tbody th { font-size: clamp(20px, 2vw, 28px); font-weight: 700; } td b { display: block; font-size: clamp(20px, 2vw, 28px); font-weight: 700; white-space: nowrap; } small { display: block; margin-top: 4px; font-size: 16px; font-weight: 400; color: #4b5a72; }
+.pakiety { display: grid; grid-template-columns: 1fr 1.35fr; gap: 24px clamp(32px, 6vw, 96px); padding: clamp(56px, 7vw, 104px) var(--bok); background: var(--tusz); color: #fff; } .pakiety dt { font-size: 26px; font-weight: 700; } .pakiety dd { margin: 6px 0 28px; font-size: 20px; max-width: 44ch; }
+.inni { display: grid; grid-template-columns: 1fr 1fr; gap: 48px clamp(32px, 6vw, 96px); padding: clamp(56px, 7vw, 104px) var(--bok); background: #ffd9c7; } .inni p { margin: 14px 0 20px; min-height: 3.1em; max-width: 44ch; } .inni dl div { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-top: 2px solid rgb(22 35 59 / .16); font-size: 20px; font-weight: 500; } .inni dd { font-weight: 700; white-space: nowrap; }
+
+.ja { display: grid; grid-template-columns: 1fr 1.35fr; gap: 24px clamp(32px, 6vw, 96px); padding: clamp(56px, 7vw, 104px) var(--bok); background: #fff; } .ja p { font-size: 22px; max-width: 44ch; }
+
+@media (max-width: 800px) {
+  .ja { grid-template-columns: 1fr; }
+  .top nav { display: none; } .waga { display: block; padding-top: 4px; } output { display: block; margin: 12px 0 0; font-size: 84px; }
+  .psy { width: 100%; margin-top: 8px; border-width: 4px; } .wynik, .pakiety, .inni { grid-template-columns: 1fr; } .wynik .btn { display: none; } .wynik p { margin-bottom: 8px; } .inni p { min-height: 0; }
+  th, td { padding: 14px 10px 14px 0; } td b, tbody th { font-size: 18px; }
+}

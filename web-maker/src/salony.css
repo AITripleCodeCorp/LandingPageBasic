@@ -55,6 +55,10 @@ main { padding: 0 var(--bok) 64px; }
 .w1 { --t: #2f6153; --th: #275347; --c: #f6f3e8; --c2: #e3ecdf; --f: 'Sofia Sans Condensed', sans-serif; } .w1 h2, .w1 .nr { font-weight: 800; }
 .w2 { --t: #103a40; --th: #164a51; --c: #ffb71b; --c2: #e3dcc9; --f: 'STIX Two Text', serif; }
 .w3 { --t: #e4f04a; --th: #d9e636; --c: #14212e; --c2: #2d3a3f; --f: 'Hanken Grotesk', sans-serif; } .w3 h2, .w3 .nr { font-weight: 800; }
+.p0 { --t: #f1dbe2; --th: #e9ccd5; --c: #6d2246; --c2: #6a4356; --f: 'Bricolage Grotesque', sans-serif; }
+.p1 { --t: #b9dcf0; --th: #a6cfe6; --c: #16233b; --c2: #2b3d5c; --f: Rubik, sans-serif; } .p1 h2, .p1 .nr { font-weight: 800; }
+.p2 { --t: #8f1d33; --th: #7d172b; --c: #f0c25a; --c2: #ffe3d2; --f: Fraunces, serif; }
+.p3 { --t: #f2c230; --th: #e6b622; --c: #1d3b33; --c2: #3a4a2f; --f: Lexend, sans-serif; }
 @media (max-width: 1200px) { .kafelki { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 1000px) {
   .salony a, .salon { grid-template-columns: 1fr; grid-template-rows: none; }

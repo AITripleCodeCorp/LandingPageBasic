@@ -46,7 +46,7 @@ img { display: block; width: 100%; object-fit: cover; border-radius: 14px; backg
 .grupa h3 { padding-bottom: 12px; color: var(--akcent); }
 .grupa li { display: grid; grid-template-columns: 1fr auto; gap: 0 24px; padding: 13px 0; border-top: 1px solid var(--linia); }
 .grupa small { display: block; font-size: 16px; line-height: 1.4; color: var(--tusz2); max-width: 38ch; }
-.ceny { display: grid; grid-template-columns: auto 72px; gap: 0 8px; align-content: start; text-align: right; }
+.ceny { display: grid; grid-template-columns: auto minmax(72px, auto); gap: 0 8px; align-content: start; text-align: right; }
 .ceny span { color: var(--tusz2); } .ceny b { font-weight: 600; }
 
 .onas { display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(32px, 6vw, 96px); align-items: center; padding: var(--odstep) var(--bok); background: var(--tlo); }

@@ -1,6 +1,7 @@
 // Wspólny szablon wersji 1-ogolna. Układ jest taki sam u wszystkich, firma podaje tylko dane.
 // Czego firma nie ma, tego nie podaje, a szablon to pomija: zdjęcie (albo rysunek w polu svg), karty, minuty,
 // cena, godziny, wstawka, opinie. Ceny to lista par [minuty, zł], puste pole to null, a [] znaczy brak ceny.
+// Zamiast minut może być napis, np. ['Standard', 150]. Z cenyOd: true każda cena ma przed sobą „od”.
 import './ogolna.css'
 import './opinie.css'
 import { pasekOpinii } from './pasek-opinii.js'
@@ -10,7 +11,7 @@ const foto = (f, reszta = 'loading="lazy"') => f?.img ? `<img src="${import.meta
   : f?.svg ? `<div class="rysunek"${f.alt ? ` role="img" aria-label="${f.alt}"` : ' aria-hidden="true"'}>${f.svg}</div>` : ''
 const lista = (pary) => pary.map(([a, b]) => `<div><dt>${a}</dt><dd>${bezSierot(b)}</dd></div>`).join('')
 const od = (g) => { const c = g.uslugi.flatMap((u) => u.ceny.map(([, zl]) => zl)).filter((zl) => zl != null); return c.length ? `<span>od ${Math.min(...c)}&nbsp;zł</span>` : '' }
-const cena = ([min, zl]) => `<span>${min == null ? '' : `${min}&nbsp;min`}</span><b>${zl == null ? '' : `${typeof zl === 'number' ? `${zl}&nbsp;zł` : bezSierot(zl)}`}</b>`
+const cena = (odCeny) => ([min, zl]) => `<span>${min == null ? '' : typeof min === 'number' ? `${min}&nbsp;min` : min}</span><b>${zl == null ? '' : typeof zl === 'number' ? `${odCeny ? 'od&nbsp;' : ''}${zl}&nbsp;zł` : bezSierot(zl)}</b>`
 const sekcje = (s) => [s.karty && ['Usługi', '#uslugi'], s.zakres && ['Zakres', '#zakres'], ['cennik', '#cennik'], s.onas && [s.onas.menu ?? 'O nas', '#o-nas'], s.opinie && ['Opinie', '#opinie'], ['Kontakt', '#kontakt']].filter(Boolean)
 
 export function ogolna(s) {
@@ -37,7 +38,7 @@ export function ogolna(s) {
     <section class="cennik" id="cennik">
       <h2>${cennik}</h2>${s.cennikOpis ? `<p>${bezSierot(s.cennikOpis)}</p>` : ''}
       <div class="grupy${s.cennik.length === 1 ? ' jedna' : ''}">${s.cennik.map((g) => `<div class="grupa" id="${g.id}">${g.nazwa ? `<h3>${g.nazwa}</h3>` : ''}<ul>${g.uslugi.map((u) => `
-        <li><div>${u.nazwa}${u.opis ? `<small>${bezSierot(u.opis)}</small>` : ''}</div>${u.ceny.length ? `<div class="ceny">${u.ceny.map(cena).join('')}</div>` : ''}</li>`).join('')}</ul></div>`).join('')}</div>
+        <li><div>${u.nazwa}${u.opis ? `<small>${bezSierot(u.opis)}</small>` : ''}</div>${u.ceny.length ? `<div class="ceny">${u.ceny.map(cena(s.cenyOd)).join('')}</div>` : ''}</li>`).join('')}</ul></div>`).join('')}</div>
     </section>
     ${s.onas ? `<section class="onas${s.onas.img || s.onas.svg ? '' : ' bez-foto'}" id="o-nas">
       ${foto(s.onas)}

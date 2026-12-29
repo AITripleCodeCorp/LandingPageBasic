@@ -9,6 +9,7 @@ z wyborem wersji wyglądu, bez linków do innych salonów.
 | `/demo-nieoficjalne-JakW7Niebie` | Masaże Jak w 7 Niebie, Tarnów (prawdziwy gabinet) | `1-ogolna`, `2-siedem-nieb`, `3-szklo-i-swiatlo`, `4-voucher` |
 | `/demo-nieoficjalne-NataliaRostek` | Fizjoterapia Natalia Rostek, Tarnów (prawdziwa firma) | `1-ogolna`, `2-duzi-i-mali`, `3-pierwsza-wizyta`, `4-gdzie-boli` |
 | `/demo-nieoficjalne-FizjoWarsztat` | Fizjo-Warsztat, Tarnów (prawdziwa firma) | `1-ogolna`, `2-warsztat`, `3-od-szyi-w-dol`, `4-lata-nauki` |
+| `/demo-nieoficjalne-PieknaIBestia` | Piękna i Bestia, Tarnów (prawdziwa firma) | `1-ogolna`, `2-ile-wazy`, `3-bestia-w-piekna`, `4-pierwszy-raz` |
 | `/demo-nieoficjalne-Listowie` | Listowie (zmyślony gabinet) | `1-ogolna`, `2-prosta`, `3-profesjonalna`, `4-premium-3d` |
 
 ## Jak to działa
@@ -59,6 +60,13 @@ Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.
 - Dane i zakres według części ciała: `src/firmy/rostek.js`
 - `3-pierwsza-wizyta`: stany tarczy zegara są w `main.js` w `STANY`. Pełny kolor to czas pewny, kreskowanie to możliwe wydłużenie
 - `4-gdzie-boli`: części manekina w SVG mają `data-o` z tym samym `id`, co obszary w `rostek.js`
+
+## Piękna i Bestia
+
+- Dane i cennik według wagi: `src/firmy/piekna.js`, rysunki psów: `src/firmy/piekna-psy.js`
+- `2-ile-wazy`: suwak wagi wybiera psa i jego ceny, granice wag są w polu `do`
+- `3-bestia-w-piekna`: dwa portrety leżą na sobie, grzebień przycina górny (`--x`)
+- `4-pierwszy-raz`: wizyta adaptacyjna szczeniaka krok po kroku
 
 ## Fizjo-Warsztat
 

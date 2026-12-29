@@ -28,6 +28,9 @@ Użyte tylko w propozycji dla tego gabinetu. `kobido` i `kamienie` to wycinki z 
 `natalia`: zdjęcie profilowe Natalii Rostek, użyte tylko w propozycji dla tego gabinetu (zmieniono format). Przed wdrożeniem potrzebne potwierdzenie praw.
 Rysunki w wersjach 2, 3 i 4 są własne, w SVG.
 
+## Piękna i Bestia
+Bez zdjęć. Psy, grzebień i drobiazgi to własne rysunki SVG. Font Rubik: Google Fonts, licencja OFL.
+
 ## Zdjęcie w `public/img/tryba`
 `dominika`: zdjęcie profilowe Dominiki Tryby-Doroż, użyte tylko w propozycji dla tego gabinetu (zmieniono format). Przed wdrożeniem potrzebne potwierdzenie praw.
 Narzędzia i kręgosłup w wersjach 2 i 3 to własne rysunki SVG.

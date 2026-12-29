@@ -1,0 +1,25 @@
+:root { --tlo: #fff7e0; --tusz: #1d3b33; --zielen: #2c7a63; --akcent: #2c7a63; --promien: 14px; }
+body { font-family: Lexend, system-ui, sans-serif; font-weight: 350; }
+h1, h2 { font-weight: 500; line-height: 1.02; letter-spacing: -.045em; } h2 { font-size: clamp(34px, 4.2vw, 62px); }
+.top { display: flex; justify-content: space-between; gap: 24px; padding: 22px var(--bok); } .top nav { display: flex; gap: 28px; } .top nav a { text-decoration: none; } .top nav a:hover { text-decoration: underline; }
+.hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 24px clamp(24px, 4vw, 64px); align-items: center; padding: 8px var(--bok) clamp(40px, 5vw, 72px); } h1 { font-size: clamp(50px, 7.6vw, 122px); line-height: .94; letter-spacing: -.06em; } .hero p { margin: 28px 0 32px; font-size: 20px; max-width: 42ch; }
+.hero svg { width: 100%; max-height: 64svh; color: #b8703c; } .cien { filter: brightness(.82); } .oko, .nos { fill: #2a1710; }
+.ogon { transform-box: fill-box; transform-origin: 80% 100%; animation: macha .4s 8 alternate ease-in-out; } @keyframes macha { to { transform: rotate(-20deg); } }
+
+.torba { padding: clamp(48px, 6vw, 88px) var(--bok); background: #cfe9dc; } .torba ul { display: flex; flex-wrap: wrap; gap: 16px clamp(24px, 5vw, 80px); margin-top: 28px; } .torba label { display: flex; align-items: center; gap: 18px; font-size: 21px; cursor: pointer; } .torba svg { width: 108px; transition: transform .3s cubic-bezier(.3, 1.6, .5, 1); }
+.torba input { position: absolute; opacity: 0; } .torba input:checked ~ svg { transform: scale(.82) rotate(-8deg); } .torba input:checked ~ span { text-decoration: line-through 3px var(--zielen); } .torba label:has(:focus-visible) { outline: 3px solid var(--tusz); outline-offset: 6px; border-radius: 8px; }
+
+/* Ścieżka z łapek: kroki stoją na zmianę po lewej i prawej */
+.sciezka { padding: clamp(64px, 8vw, 120px) var(--bok); } .sciezka ol { margin-top: 24px; }
+.sciezka li { display: flex; align-items: center; gap: 28px; min-height: 132px; padding-left: calc(var(--w) * 1vw); } .sciezka li:nth-child(1) { --w: 0; } .sciezka li:nth-child(2) { --w: 9; } .sciezka li:nth-child(3) { --w: 20; } .sciezka li:nth-child(4) { --w: 27; } .sciezka li:nth-child(5) { --w: 22; } .sciezka li:nth-child(6) { --w: 32; } .sciezka li:nth-child(7) { --w: 44; }
+.sciezka b { font-size: clamp(24px, 3vw, 44px); font-weight: 500; line-height: 1.12; letter-spacing: -.035em; }
+.lapki { flex: none; display: flex; gap: 6px; width: 122px; rotate: 100deg; } .lapki svg { width: 54px; fill: #e8894a; opacity: .18; transition: opacity .35s; } .lapki svg:first-child { margin-top: 26px; } .lapki svg:last-child { transition-delay: .22s; } .byl .lapki svg { opacity: 1; } li:nth-child(5) .lapki { rotate: 140deg; }
+
+.ceny { display: grid; grid-template-columns: 1fr 1.4fr; gap: 24px clamp(32px, 6vw, 96px); padding: clamp(56px, 7vw, 104px) var(--bok); background: #f2c230; } .ceny dl { grid-row: span 2; } .ceny dl div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 12px 0; border-bottom: 2px solid var(--tusz); font-size: 22px; } .ceny dd { font-size: clamp(34px, 4.4vw, 64px); font-weight: 500; line-height: 1; letter-spacing: -.05em; } .ceny p { max-width: 34ch; }
+.dorosle { padding: clamp(64px, 8vw, 120px) var(--bok); } .dorosle > p { margin: 16px 0 28px; max-width: 56ch; } .tab { overflow-x: auto; } table { width: 100%; border-collapse: collapse; text-align: left; font-size: 19px; } th, td { padding: 14px 20px 14px 0; border-bottom: 1px solid rgb(29 59 51 / .22); font-weight: 350; white-space: nowrap; } thead th { font-weight: 500; } td { font-weight: 500; }
+.kontakt { background: var(--zielen); color: #fff; } .kontakt .btn { background: #f2c230; color: var(--tusz); } .kontakt .btn:hover { background: #ffd75a; } .stopka { border: 0; }
+@media (max-width: 800px) {
+  .top nav { display: none; } .hero { grid-template-columns: 1fr; } h1 { font-size: 15.4vw; } .hero p { margin: 18px 0 0; font-size: 18px; } .hero .btn { display: none; } .hero svg { max-height: 300px; }
+  .torba ul { flex-direction: column; } .torba svg { width: 76px; } .sciezka li { --w: 0 !important; gap: 8px; min-height: 104px; padding-left: calc(var(--m, 0) * 1vw); } .sciezka li:nth-child(even) { --m: 9; } .lapki { width: 92px; } .lapki svg { width: 40px; } .sciezka b { font-size: 23px; }
+  .ceny { grid-template-columns: 1fr; } table { font-size: 14px; letter-spacing: -.02em; } th, td { padding-right: 8px; } tbody th { white-space: normal; }
+}

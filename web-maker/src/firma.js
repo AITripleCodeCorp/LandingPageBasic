@@ -2,7 +2,7 @@
 // Dane firmy są w src/firmy/<firma>.js, a wygląd wspólnych części w firma.css.
 
 /** Twarde spacje po jednoliterowych słowach i przed jednostkami, nazwy z łącznikiem (Boya-Żeleńskiego) w jednym wierszu */
-export const bezSierot = (t) => t.replace(/(^|[ (])([aiouwz]) /gi, '$1$2\u00a0').replace(/-(?=[A-ZŁŚŻ][a-ząćęłńóśźż])/g, '-\u2060').replace(/(\d) (?=min|zł|lat|opinii)/g, '$1\u00a0').replace(/\d+:\d\d–\d+:\d\d/g, '<span class="razem">$&</span>')
+export const bezSierot = (t) => t.replace(/(^|[ (])([aiouwz]) /gi, '$1$2\u00a0').replace(/-(?=[A-ZŁŚŻ][a-ząćęłńóśźż])/g, '-\u2060').replace(/(\d) (?=min|zł|kg|lat|opinii)/g, '$1\u00a0').replace(/\d+:\d\d–\d+:\d\d/g, '<span class="razem">$&</span>')
 
 // Booksy i ZnanyLekarz to zawsze pulsujący przycisk (puls.css)
 const REZERWACJA = /booksy\.com|znanylekarz\.pl/
@@ -22,7 +22,7 @@ export function wspolne(f) {
   wstaw('[data-cta]', (el) => link(el.dataset.cta === 'krotko' ? f.cta.krotko : f.cta.tekst, f.cta.href, 'btn'))
   const rezerwacja = f.profile.filter(([, h]) => REZERWACJA.test(h))
   wstaw('[data-kontakt]', () => `
-    ${f.telefon ? link(f.telefon, f.cta.href, 'k-telefon') : ''}
+    ${f.telefon ? link(f.telefon, `tel:+48${f.telefon.replace(/\s/g, '')}`, 'k-telefon') : ''}
     ${f.adres ? `<address>${f.adres.join('<br>')}</address>` : ''}
     ${f.godziny ? `<dl class="k-godziny">${f.godziny.map(([d, g]) => `<div><dt>${d}</dt><dd>${g}</dd></div>`).join('')}</dl>` : ''}
     ${f.uwaga ? `<p class="k-uwaga">${bezSierot(f.uwaga)}</p>` : ''}
