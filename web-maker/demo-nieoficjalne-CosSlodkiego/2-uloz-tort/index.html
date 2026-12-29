@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coś Słodkiego, torty artystyczne, Tarnów</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Ułóż na ekranie swój tort: piętra, kolory i ozdoby. My zrobimy z tego projekt. Pracownia w Tarnowie.">
+  <meta name="theme-color" content="#ff9cc6">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="stylesheet" href="/fonts/unbounded.css">
+  <link rel="stylesheet" href="../../src/firma.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <main id="tresc">
+    <section class="kuchnia">
+      <div class="tytul"><p>Coś Słodkiego, Tarnów</p><h1>Ułóż swój tort</h1></div>
+      <svg class="tort" viewBox="20 0 560 712" role="img" aria-label="Rysunek Twojego tortu" data-tort></svg>
+      <div class="stol">
+        <div class="rzad"><h2>Piętra</h2><div class="licznik"><button type="button" aria-label="Zdejmij piętro" data-mniej>−</button><output data-ile>3</output><button type="button" aria-label="Dołóż piętro" data-wiecej>+</button></div></div>
+        <div class="rzad"><h2 id="h-kolor">Krem</h2><div><div class="ktore" role="group" aria-label="Które piętro" data-ktore></div><div class="kolory" role="group" aria-labelledby="h-kolor" data-kolory></div></div></div>
+        <div class="rzad"><h2 id="h-ozd">Ozdoby</h2><div class="ozdoby" role="group" aria-labelledby="h-ozd" data-ozdoba></div></div>
+      </div>
+    </section>
+    <section class="wiadomosc"><h2>Wyślij nam ten pomysł</h2><div><p class="tekst" data-tekst></p><div class="akcje"><button type="button" class="btn" data-kopiuj>Skopiuj wiadomość</button><a href="https://www.instagram.com/cos_slodkiego_tarnow/" target="_blank" rel="noopener">Otwórz Instagram</a></div><p class="mala">To szkic na początek rozmowy. Kolory to tylko kolory, o smakach porozmawiamy na degustacji.</p></div></section>
+    <section class="my"><h2>Projektujemy sami</h2><ul><li>Robimy torty weselne i&nbsp;artystyczne według autorskich projektów.</li><li>Pracujemy na naturalnych składnikach.</li><li>Zapraszamy na degustację.</li><li>Dojeżdżamy do 100&nbsp;km od Tarnowa.</li></ul></section>
+    <section class="kontakt" id="kontakt"><h2>Zadzwoń albo napisz</h2><div data-kontakt></div></section>
+  </main>
+  <footer class="stopka" data-stopka></footer>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

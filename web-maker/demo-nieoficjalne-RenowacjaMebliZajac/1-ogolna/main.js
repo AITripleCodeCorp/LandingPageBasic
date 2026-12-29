@@ -3,7 +3,7 @@ import { komoda, male, rozeta, piramida, DREWNO } from '../../src/firmy/zajac-me
 import { ogolna } from '../../src/ogolna.js'
 
 const STYL = `<style>${DREWNO}.podporka,.brak-forniru,.brak-forniru-sloje,.ubytek,.owady,.matowe{display:none}</style>`
-const rysunek = (okno, srodek) => `<svg viewBox="${okno}">${srodek}</svg>`
+const rysunek = (okno, srodek) => `<svg viewBox="${okno}" preserveAspectRatio="xMidYMid slice">${srodek}</svg>`
 
 ogolna({
   salon: firma.strona,

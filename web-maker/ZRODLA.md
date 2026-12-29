@@ -31,6 +31,9 @@ Rysunki w wersjach 2, 3 i 4 są własne, w SVG.
 ## Renowacja mebli zabytkowych, Marcin Zając
 Bez zdjęć. Komoda, warstwy drewna i szkatułka to własne rysunki SVG, nie prace pracowni. Fonty Bitter, Archivo i Alegreya: Google Fonts, licencja OFL.
 
+## Coś Słodkiego
+Bez zdjęć. Torty i mapa to własne rysunki SVG, nie prace pracowni. Fonty Unbounded, Bodoni Moda i Epilogue: Google Fonts, licencja OFL.
+
 ## Piękna i Bestia
 Bez zdjęć. Psy, grzebień i drobiazgi to własne rysunki SVG. Font Rubik: Google Fonts, licencja OFL.
 

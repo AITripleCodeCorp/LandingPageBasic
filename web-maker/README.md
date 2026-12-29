@@ -11,6 +11,7 @@ z wyborem wersji wyglądu, bez linków do innych salonów.
 | `/demo-nieoficjalne-FizjoWarsztat` | Fizjo-Warsztat, Tarnów (prawdziwa firma) | `1-ogolna`, `2-warsztat`, `3-od-szyi-w-dol`, `4-lata-nauki` |
 | `/demo-nieoficjalne-PieknaIBestia` | Piękna i Bestia, Tarnów (prawdziwa firma) | `1-ogolna`, `2-ile-wazy`, `3-bestia-w-piekna`, `4-pierwszy-raz` |
 | `/demo-nieoficjalne-RenowacjaMebliZajac` | Renowacja mebli zabytkowych, Marcin Zając, Tarnów (prawdziwa firma) | `1-ogolna`, `2-napraw-komode`, `3-cztery-warstwy`, `4-szkatulka` |
+| `/demo-nieoficjalne-CosSlodkiego` | Coś Słodkiego, Tarnów (prawdziwa firma) | `1-ogolna`, `2-uloz-tort`, `3-kalendarz-slubny`, `4-sto-kilometrow` |
 | `/demo-nieoficjalne-Listowie` | Listowie (zmyślony gabinet) | `1-ogolna`, `2-prosta`, `3-profesjonalna`, `4-premium-3d` |
 
 ## Jak to działa
@@ -75,6 +76,13 @@ Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.
 - `2-napraw-komode`: przyciski dokładają klasy `po-…`, a `style.css` mówi, co wtedy widać
 - `3-cztery-warstwy`: faktury warstw są w `FAKTURA`, te same w rzucie z góry i w przekroju
 - `4-szkatulka`: przegródki są w tablicy `W`, wieko otwiera klasa `zamknieta`
+
+## Coś Słodkiego
+
+- Dane: `src/firmy/cos.js`, rysunek tortu: funkcja `tort()` w `src/firmy/cos-tort.js`
+- `2-uloz-tort`: kolory i ozdoby są w `KOLORY` i `OZDOBY`, stan w `stan`, niczego nie wysyła
+- `3-kalendarz-slubny`: soboty liczy `main.js` z pola `ROK`, wolnych terminów strona nie zna
+- `4-sto-kilometrow`: miasta mają prawdziwe współrzędne w `MIASTA`, odległość jest w linii prostej
 
 ## Fizjo-Warsztat
 

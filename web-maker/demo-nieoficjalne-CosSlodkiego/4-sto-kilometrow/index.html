@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coś Słodkiego, torty artystyczne, Tarnów</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Dojeżdżamy z tortem do 100 km od Tarnowa. Wybierz miejsce wesela i sprawdź, jak daleko mamy.">
+  <meta name="theme-color" content="#ffb45e">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="stylesheet" href="/fonts/epilogue.css">
+  <link rel="stylesheet" href="../../src/firma.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="top"><span>Coś Słodkiego, torty artystyczne</span><nav aria-label="Główna"><a href="#torty">Torty</a><a href="#kontakt">Kontakt</a></nav></header>
+  <main id="tresc">
+    <section class="dojazd">
+      <div class="pytanie">
+        <h1>Dowieziemy tort do 100&nbsp;km</h1>
+        <p><label for="miasto">Gdzie jest przyjęcie?</label><select id="miasto" data-miasto></select></p>
+        <p class="odp" role="status" data-odp></p>
+        <div data-cta></div>
+      </div>
+      <svg viewBox="-460 -460 920 920" role="group" aria-label="Mapa okolic Tarnowa w kształcie tortu widzianego z góry" data-mapa></svg>
+    </section>
+    <section class="torty" id="torty"><h2>Co przywozimy</h2><ul data-torty></ul></section>
+    <section class="skad"><h2>Jesteśmy z&nbsp;Tarnowa</h2><div><p>Projektujemy każdy tort sami i&nbsp;pracujemy na naturalnych składnikach. Terminy weselne mamy otwarte na 2027&nbsp;rok, o&nbsp;wolny dzień zapytaj w&nbsp;wiadomości.</p><p>Zdjęcia tortów i&nbsp;pracę od kuchni pokazujemy na Instagramie.</p></div></section>
+    <section class="kontakt" id="kontakt"><h2>Powiedz, dokąd jedziemy</h2><div data-kontakt></div></section>
+  </main>
+  <footer class="stopka" data-stopka></footer>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

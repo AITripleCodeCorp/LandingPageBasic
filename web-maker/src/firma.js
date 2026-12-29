@@ -2,7 +2,7 @@
 // Dane firmy są w src/firmy/<firma>.js, a wygląd wspólnych części w firma.css.
 
 /** Twarde spacje po jednoliterowych słowach i przed jednostkami, nazwy z łącznikiem (Boya-Żeleńskiego) w jednym wierszu */
-export const bezSierot = (t) => t.replace(/(^|[ (])([aiouwz]) /gi, '$1$2\u00a0').replace(/-(?=[A-ZŁŚŻ][a-ząćęłńóśźż])/g, '-\u2060').replace(/(\d) (?=min|zł|kg|lat|opinii)/g, '$1\u00a0').replace(/\b(\d{3}) (\d{3}) (\d{3})\b/g, '$1\u00a0$2\u00a0$3').replace(/\d+:\d\d–\d+:\d\d/g, '<span class="razem">$&</span>')
+export const bezSierot = (t) => t.replace(/(^|[ (])([aiouwz]) /gi, '$1$2\u00a0').replace(/-(?=[A-ZŁŚŻ][a-ząćęłńóśźż])/g, '-\u2060').replace(/(\d) (?=min|zł|kg|km|lat|opinii)/g, '$1\u00a0').replace(/\b(\d{3}) (\d{3}) (\d{3})\b/g, '$1\u00a0$2\u00a0$3').replace(/\d+:\d\d–\d+:\d\d/g, '<span class="razem">$&</span>')
 
 // Booksy i ZnanyLekarz to zawsze pulsujący przycisk (puls.css)
 const REZERWACJA = /booksy\.com|znanylekarz\.pl/
@@ -30,4 +30,11 @@ export function wspolne(f) {
     <ul class="k-linki">${[...(f.mapa ? [['Pokaż na mapie', f.mapa]] : []), ...f.profile.filter((p) => !rezerwacja.includes(p))].map(([t, h]) => `<li>${link(t, h)}</li>`).join('')}</ul>`)
   wstaw('[data-stopka]', () => `<p>${bezSierot(f.stopka)}</p><a href="${f.strona}">Porównaj wersje strony</a>`)
   document.body.insertAdjacentHTML('beforeend', `<div class="pasek-dol">${link(f.cta.tekst, f.cta.href, 'btn')}</div>`)
+}
+
+/** Kopiuje tekst i na chwilę zmienia napis na przycisku */
+export async function kopiuj(przycisk, tekst) {
+  const napis = przycisk.dataset.napis ??= przycisk.textContent
+  try { await navigator.clipboard.writeText(tekst); przycisk.textContent = 'Skopiowane' } catch { przycisk.textContent = 'Zaznacz tekst i skopiuj' }
+  setTimeout(() => { przycisk.textContent = napis }, 2400)
 }
