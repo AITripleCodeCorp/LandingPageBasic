@@ -1,0 +1,14 @@
+:root { --tlo: #121212; --tusz: #f4f2ec; --akcent: #f4f2ec; --na-akcencie: #121212; --promien: 0; }
+body { font-family: Jost, Futura, sans-serif; font-size: 20px; }
+h1, h2 { font-weight: 400; line-height: 1; letter-spacing: -.035em; } h2 { font-size: clamp(42px, 5.6vw, 88px); }
+.gryf { display: flex; flex-direction: column; min-height: min(100svh, 960px); } header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 32px; padding: 26px var(--bok) 10px; } h1 { font-size: clamp(24px, 2.2vw, 34px); font-weight: 500; letter-spacing: -.02em; } header p { color: #bdb9b0; }
+.gryf ul { flex: 1; display: grid; grid-auto-rows: 1fr; } .gryf li { display: flex; flex-direction: column; justify-content: center; }
+.gryf button { position: relative; display: flex; align-items: center; gap: clamp(20px, 4vw, 64px); width: 100%; flex: 1; min-height: 120px; padding: 0 var(--bok); text-align: left; } .gryf svg { position: absolute; left: 0; top: 50%; width: 100%; max-width: none; height: 170px; margin-top: -85px; overflow: visible; pointer-events: none; }
+.nuta { position: relative; z-index: 1; display: grid; place-items: center; flex: none; width: clamp(56px, 5.2vw, 80px); aspect-ratio: 1; border-radius: 50%; background: var(--k); color: #121212; font-size: clamp(28px, 2.6vw, 40px); font-weight: 500; line-height: 1; }
+.nazwa { position: relative; z-index: 1; padding: 0 .22em .06em; background: #121212; font-size: clamp(44px, 7.6vw, 122px); line-height: 1; letter-spacing: -.045em; transition: color .2s; } button:hover .nazwa, [aria-expanded=true] .nazwa { color: var(--k); } .gryf button:focus-visible { outline-offset: -6px; }
+.gryf li p { padding: 0 var(--bok) 30px calc(var(--bok) + clamp(56px, 5.2vw, 80px) + clamp(20px, 4vw, 64px) + 1.2em); max-width: 1120px; font-size: clamp(20px, 1.8vw, 26px); line-height: 1.4; }
+.dla, .ja { display: grid; grid-template-columns: 1fr 1.3fr; gap: 24px clamp(32px, 6vw, 96px); padding: clamp(64px, 8vw, 120px) var(--bok); } .dla { background: #f4f2ec; color: #121212; } .dla dl div { display: grid; grid-template-columns: 160px 1fr; gap: 20px; padding: 18px 0; border-bottom: 1px solid #b9b5aa; } .dla dt { font-size: 26px; font-weight: 500; line-height: 1.25; } .ja { background: #4fd08b; color: #0b2415; } .ja p { font-size: 24px; line-height: 1.45; max-width: 42ch; } .ja p + p { margin-top: 20px; }
+@media (max-width: 800px) {
+  header { padding-top: 18px; } .gryf { min-height: calc(100svh - 74px); } .gryf button { gap: 14px; min-height: 104px; } .nuta { width: 50px; font-size: 25px; } .nazwa { font-size: 11.4vw; } .gryf li p { padding: 0 20px 22px; }
+  .dla, .ja { grid-template-columns: 1fr; } .dla dl div { grid-template-columns: 1fr; gap: 2px; } .ja p { font-size: 20px; }
+}

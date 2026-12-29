@@ -12,6 +12,7 @@ z wyborem wersji wyglądu, bez linków do innych salonów.
 | `/demo-nieoficjalne-PieknaIBestia` | Piękna i Bestia, Tarnów (prawdziwa firma) | `1-ogolna`, `2-ile-wazy`, `3-bestia-w-piekna`, `4-pierwszy-raz` |
 | `/demo-nieoficjalne-RenowacjaMebliZajac` | Renowacja mebli zabytkowych, Marcin Zając, Tarnów (prawdziwa firma) | `1-ogolna`, `2-napraw-komode`, `3-cztery-warstwy`, `4-szkatulka` |
 | `/demo-nieoficjalne-CosSlodkiego` | Coś Słodkiego, Tarnów (prawdziwa firma) | `1-ogolna`, `2-uloz-tort`, `3-kalendarz-slubny`, `4-sto-kilometrow` |
+| `/demo-nieoficjalne-LutnictwoGancarek` | Pracownia Lutnicza Justyna Gancarek, Gromnik (prawdziwa firma) | `1-ogolna`, `2-rozebrane-skrzypce`, `3-czas-drewna`, `4-cztery-struny` |
 | `/demo-nieoficjalne-Listowie` | Listowie (zmyślony gabinet) | `1-ogolna`, `2-prosta`, `3-profesjonalna`, `4-premium-3d` |
 
 ## Jak to działa
@@ -83,6 +84,13 @@ Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.
 - `2-uloz-tort`: kolory i ozdoby są w `KOLORY` i `OZDOBY`, stan w `stan`, niczego nie wysyła
 - `3-kalendarz-slubny`: soboty liczy `main.js` z pola `ROK`, wolnych terminów strona nie zna
 - `4-sto-kilometrow`: miasta mają prawdziwe współrzędne w `MIASTA`, odległość jest w linii prostej
+
+## Pracownia Lutnicza Justyna Gancarek
+
+- Dane: `src/firmy/gancarek.js`, części skrzypiec: `src/firmy/gancarek-skrzypce.js` (1 jednostka to 1 mm)
+- `2-rozebrane-skrzypce`: każda część ma w `style.css` miejsce na stole i w instrumencie (`--x`, `--y`, `--r`, `--s`)
+- `3-czas-drewna`: jedna deseczka to jeden miesiąc
+- `4-cztery-struny`: dźwięk liczy przeglądarka, nie ma plików audio, gra dopiero po kliknięciu
 
 ## Fizjo-Warsztat
 

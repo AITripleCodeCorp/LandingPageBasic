@@ -1,0 +1,24 @@
+// Skrzypce w częściach, 1 jednostka = 1 mm. Początek układu: górna krawędź pudła, na osi instrumentu.
+const n = (x) => x.toFixed(1)
+const los = (i) => { const x = Math.sin(i * 63.7) * 43758.5; return x - Math.floor(x) }
+const prawa = 'M0 0C18-2 22 4 40 4C70 4 84 28 84 56C84 84 68 98 66 106C66 113 74 119 82 122C66 126 55 140 55 164C55 192 74 208 95 212C86 220 87 227 92 236C100 250 104 264 104 284C104 330 66 356 0 356'
+const lewa = 'C-66 356-104 330-104 284C-104 264-100 250-92 236C-87 227-86 220-95 212C-74 208-55 192-55 164C-55 140-66 126-82 122C-74 119-66 113-66 106C-68 98-84 84-84 56C-84 28-70 4-40 4C-22 4-18-2 0 0z'
+export const PUDLO = prawa + lewa
+const esowka = (s) => `<g transform="scale(${s} 1)"><path d="M27 172C22 158 39 149 43 166C47 186 35 202 39 222C43 243 60 236 55 222" fill="none" stroke="#1a0f0a" stroke-width="5" stroke-linecap="round"/><circle cx="29" cy="170" r="5.4" fill="#1a0f0a"/><circle cx="54" cy="225" r="6.6" fill="#1a0f0a"/><path d="M34 196l11-2" stroke="#1a0f0a" stroke-width="2"/></g>`
+const obrys = (id, srodek, kolor) => `<clipPath id="${id}"><path d="${PUDLO}"/></clipPath><path d="${PUDLO}" transform="translate(3 5)" fill="#000" opacity=".2"/><path d="${PUDLO}" fill="${kolor}"/><g clip-path="url(#${id})">${srodek}</g><path d="${PUDLO}" fill="none" stroke="#6b2507" stroke-width="5"/><path d="${PUDLO}" transform="translate(0 8.5) scale(.93 .952)" fill="none" stroke="#5a1f06" stroke-width="1.8" opacity=".75"/>`
+
+export const czesci = (id = 's', lakier = '#c65a1b', jawor = '#b8501a') => ({
+  spod: obrys(`${id}-spod`, `<g fill="none" stroke="#7f2f0a" opacity=".42">${Array.from({ length: 30 }, (_, i) => `<path d="M0 ${n(i * 12.5)}l-110 ${n(26 + los(i) * 10)}M0 ${n(i * 12.5)}l110 ${n(26 + los(i + 9) * 10)}" stroke-width="${n(2 + los(i + 3) * 5)}"/>`).join('')}</g><path d="M0 0v356" stroke="#7f2f0a" stroke-width="1.4"/>`, jawor),
+  dusza: '<rect x="-4" y="-34" width="8" height="68" rx="1.5" fill="#f0d49a"/><path d="M-1-34v68M2-34v68" stroke="#cfa662" stroke-width="1"/>',
+  wierzch: obrys(`${id}-wierzch`, `<g stroke="#8f3a0e" opacity=".3">${Array.from({ length: 58 }, (_, i) => `<path d="M${n(-104 + i * 3.7 + los(i) * 1.4)} 0v356" stroke-width="${n(.6 + los(i + 5) * 1.1)}"/>`).join('')}</g><ellipse cx="-34" cy="120" rx="26" ry="120" fill="#fff" opacity=".1"/>`, lakier) + esowka(1) + esowka(-1),
+  szyjka: '<path d="M-13-128L-17 6h34L13-128z" fill="#a8480f"/><path d="M-12-128l-3-50C-20-196-26-206-22-222C-17-240 17-240 22-222C26-206 20-196 15-178l-3 50z" fill="#a8480f"/><path d="M-6-134l-2-42q8-6 16 0l-2 42z" fill="#4a1a05"/><path d="M0-224m-13 0a13 13 0 1 0 26 0a11 11 0 1 0-21 3a7.6 7.6 0 1 0 14-3" fill="none" stroke="#5a1f06" stroke-width="3.6" stroke-linecap="round"/><path d="M-12-128L-21 136q21 8 42 0L12-128z" fill="#1d1512"/><path d="M-6-120L-10 130" stroke="#fff" stroke-width="2" opacity=".14"/><rect x="-13" y="-133" width="26" height="6" rx="1" fill="#f3ead6"/>',
+  kolki: [[-1, -146], [1, -156], [-1, -166], [1, -176]].map(([s, y]) => `<g transform="translate(0 ${y}) scale(${s} 1)"><path d="M-14-2.6h36v5.2h-36z" fill="#1d1512"/><path d="M22-5q18-7 24 0 4 5 0 10-6 7-24 0z" fill="#1d1512"/><circle cx="47" r="2.6" fill="#f3ead6"/></g>`).join(''),
+  podstawek: '<path d="M-22 206h13q-1-7 9-7t9 7h13q-1-9-7-12 3-13-1-17-14-8-28 0-4 4-1 17-6 3-7 12z" fill="#ecc98c" stroke="#b58743" stroke-width="1.6"/><path d="M-9 185a4 4 0 1 0 .1 0zM9 185a4 4 0 1 0 .1 0z" fill="#8a5d23"/>',
+  strunnik: '<path d="M-20 224q20-9 40 0L12 326q-12 8-24 0z" fill="#1d1512"/><path d="M-19 234h38" stroke="#f3ead6" stroke-width="2.4"/><path d="M-10 326q10 30 20 0" fill="none" stroke="#1d1512" stroke-width="3"/><circle cy="356" r="6" fill="#1d1512"/>',
+  podbrodek: '<path d="M-14 336C-22 298-62 282-92 296C-112 308-102 342-74 354C-50 363-10 362-14 336z" fill="#2a1d17"/><path d="M-28 334C-36 310-64 300-82 310C-94 318-86 336-70 343C-52 350-26 350-28 334z" fill="#4b372c"/>',
+  struny: [-1, 0, 1, 2].map((i) => { const k = i - .5; return `<path d="M${n(k * 6)}-130L${n(k * 11)} 178L${n(k * 9)} 232" fill="none" stroke="${['#e9e4d6', '#e9e4d6', '#e9e4d6', '#fff'][i + 1]}" stroke-width="${n(2.3 - (i + 1) * .42)}"/>` }).join(''),
+  smyczek: '<path d="M-6-372q-10 340 0 690" fill="none" stroke="#7a2c0c" stroke-width="7" stroke-linecap="round"/><path d="M-7-372l18-9q5 8-1 20z" fill="#f3ead6"/><path d="M9-362L11 262" stroke="#fdf8ea" stroke-width="6"/><path d="M-4 244h20q4 12 0 44H-3z" fill="#1d1512"/><circle cx="8" cy="268" r="4.6" fill="#e9e4d6"/><path d="M-5 306l1 26" stroke="#cfc7b4" stroke-width="7"/>',
+})
+export const KOLEJNOSC = ['spod', 'dusza', 'wierzch', 'szyjka', 'podbrodek', 'strunnik', 'podstawek', 'kolki', 'struny', 'smyczek']
+/** Złożony instrument, bez smyczka i bez duszy, bo ta jest w środku */
+export const skrzypce = (id) => { const c = czesci(id); return KOLEJNOSC.filter((k) => !['dusza', 'smyczek'].includes(k)).map((k) => c[k]).join('') }

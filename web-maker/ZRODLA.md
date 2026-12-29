@@ -34,6 +34,9 @@ Bez zdjęć. Komoda, warstwy drewna i szkatułka to własne rysunki SVG, nie pra
 ## Coś Słodkiego
 Bez zdjęć. Torty i mapa to własne rysunki SVG, nie prace pracowni. Fonty Unbounded, Bodoni Moda i Epilogue: Google Fonts, licencja OFL.
 
+## Pracownia Lutnicza Justyna Gancarek
+Bez zdjęć i nagrań. Skrzypce i drewno to własne rysunki SVG, dźwięk strun powstaje w przeglądarce. Fonty Brygada 1918, Big Shoulders Display i Jost: Google Fonts, licencja OFL.
+
 ## Piękna i Bestia
 Bez zdjęć. Psy, grzebień i drobiazgi to własne rysunki SVG. Font Rubik: Google Fonts, licencja OFL.
 

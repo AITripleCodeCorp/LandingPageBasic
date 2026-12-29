@@ -29,7 +29,7 @@ export function ogolna(s) {
       <div><h1>${bezSierot(s.tytul)}</h1><p>${bezSierot(s.opis)}</p><div class="akcje">${cta}<a href="#cennik">${zCenami ? 'Zobacz cennik' : 'Zobacz ofertę'}</a></div></div>
       ${foto(s.zdjecie, 'fetchpriority="high"')}
     </section>
-    <dl class="fakty"${s.fakty.length === 4 ? '' : ` style="--ile: ${s.fakty.length}"`}>${lista(s.fakty)}</dl>
+    <dl class="fakty"${s.fakty.length === 4 ? '' : ` style="--ile: ${s.fakty.length}"`}>${lista(s.fakty.map(([n, w]) => [n, w.replace('@', '@<wbr>')]))}</dl>
     ${s.karty ? `<section class="uslugi" id="uslugi">
       <h2>Usługi</h2>
       <ul class="karty">${s.karty.map((k) => `<li><a href="#${k.grupa}">${foto(k)}<h3>${grupa(k.grupa).nazwa}</h3>${od(grupa(k.grupa))}<p>${bezSierot(k.opis)}</p></a></li>`).join('')}</ul>

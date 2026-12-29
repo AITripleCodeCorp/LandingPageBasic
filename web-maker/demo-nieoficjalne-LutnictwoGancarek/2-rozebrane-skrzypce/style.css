@@ -1,0 +1,21 @@
+:root { --tlo: #c9cdf0; --tusz: #1b1838; --akcent: #1b1838; --promien: 999px; }
+body { font-family: 'Brygada 1918', Georgia, serif; font-size: 20px; }
+h1, h2 { font-weight: 500; line-height: .96; letter-spacing: -.035em; } .uczniowie h2, .ja h2, .kontakt h2 { font-size: clamp(42px, 5.4vw, 84px); }
+.top { display: flex; justify-content: space-between; gap: 24px; padding: 22px var(--bok); font-weight: 600; } .top nav { display: flex; gap: 28px; } .top nav a { text-decoration: none; } .top nav a:hover { text-decoration: underline; }
+.stol { position: relative; min-height: calc(min(100svh, 960px) - 76px); padding: 0 var(--bok) 24px; } h1 { position: absolute; z-index: 1; right: var(--bok); top: 0; font-size: clamp(48px, 5.7vw, 92px); max-width: 7.6em; text-align: right; pointer-events: none; }
+.stol svg { width: 100%; height: calc(min(100svh, 960px) - 110px); overflow: visible; }
+.opis { position: absolute; right: var(--bok); bottom: 40px; width: min(34vw, 470px); text-align: right; } .opis h2 { font-size: clamp(30px, 2.8vw, 44px); } .opis p { margin: 10px 0 20px; min-height: 4.6em; font-size: 21px; line-height: 1.45; }
+
+/* Każda część ma dwa miejsca: na stole i w instrumencie */
+.cz { transform: translate(var(--x), var(--y)) rotate(var(--r, 0deg)) scale(var(--s, 1)); transition: transform .9s cubic-bezier(.5, 0, .15, 1), opacity .5s; } [data-cz] { cursor: pointer; outline: none; } [data-cz]:hover, [data-cz]:focus-visible { filter: brightness(1.18); } [data-cz][aria-pressed=true] { filter: drop-shadow(0 0 0 #fff) drop-shadow(0 0 5px #fff) drop-shadow(0 0 3px #fff); }
+.spod { --x: 136px; --y: 6px; --s: 1.25; } .wierzch { --x: 408px; --y: 6px; --s: 1.25; } .szyjka { --x: 588px; --y: 304px; --s: 1.25; } .strunnik { --x: 690px; --y: -318px; --s: 1.5; } .podstawek { --x: 690px; --y: -130px; --s: 2.1; } .dusza { --x: 790px; --y: 74px; --s: 1.9; } .podbrodek { --x: 222px; --y: 108px; --s: 1.3; } .kolki { --x: 742px; --y: 622px; --s: 1.5; } .smyczek { --x: 430px; --y: 612px; --r: 90deg; --s: 1.08; } .struny { --x: 588px; --y: 304px; opacity: 0; }
+.zlozone .cz { --x: 500px; --y: 268px; --r: 0deg; --s: 1.08; } .zlozone .struny { opacity: 1; } .zlozone .smyczek { --x: 220px; --y: 352px; --r: 16deg; --s: .88; } .zlozone .dusza { opacity: 0; }
+
+.uczniowie { display: grid; grid-template-columns: 1fr 1.3fr; gap: 24px clamp(32px, 6vw, 96px); padding: clamp(64px, 8vw, 120px) var(--bok); background: #1b1838; color: #eceaff; } .uczniowie dl div { display: grid; grid-template-columns: 170px 1fr; gap: 20px; padding: 18px 0; border-bottom: 1px solid #55508a; } .uczniowie dt { font-size: 27px; font-weight: 600; line-height: 1.2; } .uczniowie dd { font-size: 21px; }
+.ja { display: grid; grid-template-columns: 1fr 1.3fr; gap: 24px clamp(32px, 6vw, 96px); padding: clamp(64px, 8vw, 120px) var(--bok); background: #f0b183; color: #35130a; } .ja p { font-size: 24px; line-height: 1.45; max-width: 44ch; } .ja p + p { margin-top: 20px; }
+@media (max-width: 800px) {
+  .top nav { display: none; } .stol { display: flex; flex-direction: column; min-height: 0; } h1 { position: static; text-align: left; font-size: 13vw; max-width: none; } .stol svg { height: auto; margin-top: 16px; } .opis { position: static; width: auto; margin-top: 18px; text-align: left; } .opis p { min-height: 4.4em; font-size: 19px; }
+  .spod { --x: 108px; --y: 8px; --s: 1; } .wierzch { --x: 330px; --y: 8px; --s: 1; } .szyjka { --x: 486px; --y: 246px; --s: 1; } .strunnik { --x: 60px; --y: 176px; --s: 1; } .podstawek { --x: 160px; --y: 200px; --s: 1.35; } .dusza { --x: 250px; --y: 462px; --s: 1.2; } .podbrodek { --x: 420px; --y: 128px; --s: 1; } .kolki { --x: 420px; --y: 772px; --s: 1.2; } .smyczek { --x: 268px; --y: 690px; --r: 90deg; --s: .72; }
+  .zlozone .cz { --x: 330px; --y: 300px; --s: 1.12; } .zlozone .smyczek { --x: 90px; --y: 400px; --r: 12deg; --s: .95; }
+  .uczniowie, .ja { grid-template-columns: 1fr; } .uczniowie dl div { grid-template-columns: 1fr; gap: 2px; } .ja p { font-size: 20px; }
+}
