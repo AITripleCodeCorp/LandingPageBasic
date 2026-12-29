@@ -43,6 +43,9 @@ Bez zdjęć. Kwiaty, alejka i sklep to własne rysunki SVG, nie prace ani wyglą
 ## Drewalt
 Bez zdjęć. Konstrukcje to własne modele 3D, a obrazki w `img/drewalt` są z nich wygenerowane, to nie realizacje firmy. Fonty Red Hat Display, Overpass i Outfit: Google Fonts, licencja OFL.
 
+## Meblarnia
+Bez zdjęć. Meble i pokój to własne rysunki i modele 3D, a obrazki w `img/meblarnia` są z nich wygenerowane, to nie realizacje firmy. Fonty Schibsted Grotesk, Saira i Instrument Sans: Google Fonts, licencja OFL.
+
 ## Piękna i Bestia
 Bez zdjęć. Psy, grzebień i drobiazgi to własne rysunki SVG. Font Rubik: Google Fonts, licencja OFL.
 

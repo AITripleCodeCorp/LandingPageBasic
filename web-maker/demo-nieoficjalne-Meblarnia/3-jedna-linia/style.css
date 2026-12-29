@@ -1,0 +1,11 @@
+:root { --tlo: #e2dfd6; --tusz: #17130f; --akcent: #c2391b; --promien: 3px; --u: calc(100vw / 1440); }
+body { font-family: Saira, sans-serif; font-size: 20px; } h1, h2 { font-weight: 700; line-height: .95; letter-spacing: -.045em; }
+.linia { position: relative; width: 100%; overflow: hidden; } .linia svg { position: absolute; inset: 0; width: 100%; height: 100%; } .deska { opacity: 0; transform: translateY(-26px); transition: opacity .25s, transform .4s cubic-bezier(.4, 1.5, .5, 1); } .deska.jest { opacity: 1; transform: none; }
+.t { position: absolute; width: calc(560 * var(--u)); } .t h2 { font-size: calc(98 * var(--u)); } .t p { max-width: 24ch; margin-top: calc(18 * var(--u)); font-size: max(17px, calc(25 * var(--u))); line-height: 1.35; font-weight: 500; }
+.t0 { left: calc(80 * var(--u)); top: calc(32 * var(--u)); } .t0 p:first-child { margin: 0; max-width: none; font-size: max(16px, calc(19 * var(--u))); } h1 { margin-top: calc(150 * var(--u)); font-size: calc(103 * var(--u)); }
+.t1 { left: calc(780 * var(--u)); top: calc(1120 * var(--u)); } .t2 { left: calc(80 * var(--u)); top: calc(2010 * var(--u)); } .t3 { left: calc(780 * var(--u)); top: calc(3010 * var(--u)); } .t4 { left: calc(80 * var(--u)); top: calc(3950 * var(--u)); } .t5 { left: calc(130 * var(--u)); top: calc(4660 * var(--u)); }
+.kontakt h2 { font-size: clamp(48px, 6.4vw, 104px); } .k-telefon { color: #a82e14; font-weight: 700; }
+@media (max-width: 800px) {
+  :root { --u: calc(100vw / 390); } .t { left: calc(34 * var(--u)); width: calc(330 * var(--u)); } .t h2 { font-size: calc(50 * var(--u)); } .t p { margin-top: 10px; font-size: calc(18.5 * var(--u)); max-width: 30ch; } .t0 { left: calc(20 * var(--u)); top: calc(18 * var(--u)); width: calc(350 * var(--u)); } .t0 p:first-child { font-size: calc(16 * var(--u)); } h1 { margin-top: calc(20 * var(--u)); font-size: calc(59 * var(--u)); }
+  .t1 { top: calc(710 * var(--u)); } .t2 { top: calc(1200 * var(--u)); } .t3 { top: calc(1820 * var(--u)); } .t4 { top: calc(2410 * var(--u)); } .t5 { top: calc(2900 * var(--u)); }
+}

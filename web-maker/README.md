@@ -15,6 +15,7 @@ z wyborem wersji wyglądu, bez linków do innych salonów.
 | `/demo-nieoficjalne-LutnictwoGancarek` | Pracownia Lutnicza Justyna Gancarek, Gromnik (prawdziwa firma) | `1-ogolna`, `2-rozebrane-skrzypce`, `3-czas-drewna`, `4-cztery-struny` |
 | `/demo-nieoficjalne-KwiatowaAlejka` | Kwiatowa Alejka, Tarnów (prawdziwa firma) | `1-ogolna`, `2-alejka`, `3-od-1974`, `4-co-chcesz-powiedziec` |
 | `/demo-nieoficjalne-Drewalt` | Drewalt, Tarnów (prawdziwa firma) | `1-ogolna`, `2-belka-po-belce`, `3-plan-dzialki`, `4-kazda-pogoda` |
+| `/demo-nieoficjalne-Meblarnia` | Meblarnia, Niedomice (prawdziwa firma) | `1-ogolna`, `2-scianka`, `3-jedna-linia`, `4-na-wymiar` |
 | `/demo-nieoficjalne-Listowie` | Listowie (zmyślony gabinet) | `1-ogolna`, `2-prosta`, `3-profesjonalna`, `4-premium-3d` |
 
 ## Jak to działa
@@ -103,10 +104,17 @@ Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.
 
 ## Drewalt
 
-- Dane: `src/firmy/drewalt.js`, konstrukcje i rysowanie w WebGL2: `src/firmy/drewalt-bryly.js` (jednostka to metr)
+- Dane: `src/firmy/drewalt.js`, konstrukcje w 3D: `src/firmy/drewalt-bryly.js` i wspólny rysownik `src/bryly.js` (jednostka to metr)
 - `2-belka-po-belce`: każda belka ma `kolej`, czyli numer etapu, w którym się pojawia
 - `3-plan-dzialki`: wymiary i miejsca startowe są w `RZECZY`, 100 jednostek to metr
 - `4-kazda-pogoda`: kolory i światło są w `POGODA`, krople omijają dach dzięki mapie cienia
+
+## Meblarnia
+
+- Dane: `src/firmy/meblarnia.js`, modele mebli: `src/firmy/meblarnia-modele.js`, rysownik 3D: `src/bryly.js`
+- `2-scianka`: rodzaj szkła jest w `data-szklo` każdej szyby, pokój za ścianką w `POKOJ`
+- `3-jedna-linia`: punkty linii są w `SZEROKO` (komputer) i `WASKO` (telefon)
+- `4-na-wymiar`: zakresy suwaków są w `SUWAKI`, strona niczego sama nie wysyła
 
 ## Fizjo-Warsztat
 

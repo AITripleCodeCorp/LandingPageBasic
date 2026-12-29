@@ -1,6 +1,7 @@
 import { wspolne } from '../../src/firma.js'
 import { firma, uslugi } from '../../src/firmy/drewalt.js'
-import { wiata, zMeblami, rysownik } from '../../src/firmy/drewalt-bryly.js'
+import { wiata, zMeblami } from '../../src/firmy/drewalt-bryly.js'
+import { rysownik } from '../../src/bryly.js'
 
 const $ = (s) => document.querySelector(s)
 $('[data-uslugi]').innerHTML = uslugi.map((u) => `<li>${u}</li>`).join('')
