@@ -8,6 +8,7 @@ z wyborem wersji wyglądu, bez linków do innych salonów.
 | `/demo-nieoficjalne-MasazUBialeckiego` | Masaż u Bialeckiego, Tarnów (prawdziwy gabinet) | `1-ogolna`, `2-spokojna-zielen`, `3-cieply-wieczor`, `4-kobalt` |
 | `/demo-nieoficjalne-JakW7Niebie` | Masaże Jak w 7 Niebie, Tarnów (prawdziwy gabinet) | `1-ogolna`, `2-siedem-nieb`, `3-szklo-i-swiatlo`, `4-voucher` |
 | `/demo-nieoficjalne-NataliaRostek` | Fizjoterapia Natalia Rostek, Tarnów (prawdziwa firma) | `1-ogolna`, `2-duzi-i-mali`, `3-pierwsza-wizyta`, `4-gdzie-boli` |
+| `/demo-nieoficjalne-FizjoWarsztat` | Fizjo-Warsztat, Tarnów (prawdziwa firma) | `1-ogolna`, `2-warsztat`, `3-od-szyi-w-dol`, `4-lata-nauki` |
 | `/demo-nieoficjalne-Listowie` | Listowie (zmyślony gabinet) | `1-ogolna`, `2-prosta`, `3-profesjonalna`, `4-premium-3d` |
 
 ## Jak to działa
@@ -57,6 +58,13 @@ Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.
 - Dane i zakres według części ciała: `src/firmy/rostek.js`
 - `3-pierwsza-wizyta`: stany tarczy zegara są w `main.js` w `STANY`. Pełny kolor to czas pewny, kreskowanie to możliwe wydłużenie
 - `4-gdzie-boli`: części manekina w SVG mają `data-o` z tym samym `id`, co obszary w `rostek.js`
+
+## Fizjo-Warsztat
+
+- Dane, zakres i szkolenia: `src/firmy/tryba.js`
+- `2-warsztat`: karta składa tekst wiadomości w przeglądarce, niczego nie wysyła
+- `3-od-szyi-w-dol`: kręgosłup rysuje `main.js`, krzywizny są w `KRZYWA`
+- `4-lata-nauki`: miejsce szkolenia na osi liczy się z pola `od` i `do`
 
 ## Listowie
 

@@ -1,8 +1,8 @@
 // Wspólne dla wszystkich firm: polska typografia, linki, przyciski, kontakt, pasek na telefonie i stopka.
 // Dane firmy są w src/firmy/<firma>.js, a wygląd wspólnych części w firma.css.
 
-/** Twarde spacje po jednoliterowych słowach i przed jednostkami, żeby nic nie zostawało samo na końcu wiersza */
-export const bezSierot = (t) => t.replace(/(^|[ (])([aiouwz]) /gi, '$1$2\u00a0').replace(/(\d) (?=min|zł|lat|opinii)/g, '$1\u00a0').replace(/\d+:\d\d–\d+:\d\d/g, '<span class="razem">$&</span>')
+/** Twarde spacje po jednoliterowych słowach i przed jednostkami, nazwy z łącznikiem (Boya-Żeleńskiego) w jednym wierszu */
+export const bezSierot = (t) => t.replace(/(^|[ (])([aiouwz]) /gi, '$1$2\u00a0').replace(/-(?=[A-ZŁŚŻ][a-ząćęłńóśźż])/g, '-\u2060').replace(/(\d) (?=min|zł|lat|opinii)/g, '$1\u00a0').replace(/\d+:\d\d–\d+:\d\d/g, '<span class="razem">$&</span>')
 export const link = (t, href, klasa = '') => `<a${klasa && ` class="${klasa}"`} href="${href}"${href.startsWith('http') ? ' target="_blank" rel="noopener"' : ''}>${t}</a>`
 export const mapa = (adres) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(adres)}`
 

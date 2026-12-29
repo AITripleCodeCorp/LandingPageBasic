@@ -1,0 +1,24 @@
+:root { --tlo: #103a40; --tusz: #f0e8d6; --kosc: #e9dcbf; --zolty: #ffb71b; --akcent: var(--zolty); --na-akcencie: #10292d; --promien: 0; }
+body { font-family: 'STIX Two Text', Georgia, serif; font-size: 20px; }
+h1, h2 { font-weight: 500; line-height: 1; letter-spacing: -.025em; }
+h2 { font-size: clamp(42px, 5.6vw, 88px); }
+.uklad { display: grid; grid-template-columns: minmax(200px, 31vw) 1fr; gap: clamp(24px, 5vw, 96px); padding: 0 var(--bok); }
+.kregoslup { position: sticky; top: 0; height: 100svh; padding: 24px 0; } .kregoslup svg { height: 100%; width: 100%; overflow: visible; }
+.kregoslup a { fill: var(--kosc); transition: fill .25s; } .kregoslup a:hover { fill: #fff; } .kregoslup a.teraz { fill: var(--zolty); } .pole { fill: transparent; } .kregoslup a:focus-visible .pole { stroke: var(--zolty); stroke-width: 3; } .kregoslup a:focus-visible { outline: 0; }
+.start { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; min-height: 100svh; padding: 40px 0; }
+h1 { margin: 24px 0 32px; font-size: clamp(76px, 12.5vw, 208px); line-height: .84; letter-spacing: -.045em; } .start h1 + p { margin-bottom: 32px; font-size: 24px; line-height: 1.4; max-width: 34ch; }
+.odcinek { display: flex; flex-direction: column; justify-content: center; min-height: 88svh; border-top: 1px solid var(--linia); }
+.kregi { margin-bottom: 12px; font-style: italic; font-size: 23px; color: var(--zolty); }
+.odcinek ul { margin-top: 32px; font-size: clamp(23px, 2.2vw, 32px); line-height: 1.3; } .odcinek li { padding: 10px 0; }
+
+.ceny { display: grid; grid-template-columns: 1fr 1.6fr; gap: 24px clamp(24px, 5vw, 96px); padding: clamp(72px, 9vw, 128px) var(--bok); background: var(--kosc); color: #10292d; }
+.ceny dl div { display: flex; justify-content: space-between; gap: 24px; padding: 14px 0; border-bottom: 1px solid var(--linia); font-size: clamp(21px, 2vw, 28px); } dd { white-space: nowrap; } .ceny > p { grid-column: 2; max-width: 48ch; }
+.kto { display: grid; grid-template-columns: 1fr 1.6fr; gap: 32px clamp(24px, 5vw, 96px); align-items: end; padding: clamp(72px, 9vw, 128px) var(--bok) 0; } .kto img { width: 100%; } .kto p { margin-top: 24px; font-size: 23px; line-height: 1.45; max-width: 42ch; }
+
+@media (max-width: 800px) {
+  body { font-size: 19px; } .uklad { grid-template-columns: 84px 1fr; gap: 20px; padding-left: 8px; }
+  .kregoslup { height: calc(100svh - 76px); padding: 12px 0; } .kregoslup svg { width: 118px; max-width: none; margin-left: -12px; }
+  .start { min-height: calc(100svh - 76px); } .start .btn { display: none; } h1 { font-size: 21vw; } .start h1 + p { font-size: 20px; } h2 { font-size: 42px; }
+  .odcinek { min-height: 78svh; } .odcinek ul { font-size: 22px; margin-top: 20px; }
+  .ceny, .kto { grid-template-columns: 1fr; } .ceny > p { grid-column: 1; } .ceny dl div { font-size: 20px; }
+}

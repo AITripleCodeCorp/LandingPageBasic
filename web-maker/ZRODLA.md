@@ -28,6 +28,10 @@ Użyte tylko w propozycji dla tego gabinetu. `kobido` i `kamienie` to wycinki z 
 `natalia`: zdjęcie profilowe Natalii Rostek, użyte tylko w propozycji dla tego gabinetu (zmieniono format). Przed wdrożeniem potrzebne potwierdzenie praw.
 Rysunki w wersjach 2, 3 i 4 są własne, w SVG.
 
+## Zdjęcie w `public/img/tryba`
+`dominika`: zdjęcie profilowe Dominiki Tryby-Doroż, użyte tylko w propozycji dla tego gabinetu (zmieniono format). Przed wdrożeniem potrzebne potwierdzenie praw.
+Narzędzia i kręgosłup w wersjach 2 i 3 to własne rysunki SVG.
+
 ## Modele 3D
 - calathea_orbifolia_01, anthurium_botany_01, fern_02: Poly Haven, CC0, https://polyhaven.com
 

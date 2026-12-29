@@ -1,0 +1,42 @@
+:root { --tlo: #f3f1ea; --tusz: #1c2b26; --tablica: #2f6153; --biel: #f6f3e8; --czerwien: #b3322a; --akcent: var(--czerwien); --promien: 6px; }
+body { font-family: 'Sofia Sans Condensed', system-ui, sans-serif; font-size: 21px; line-height: 1.42; }
+h1, h2 { font-weight: 800; line-height: .95; letter-spacing: -.015em; }
+h2 { font-size: clamp(42px, 5vw, 76px); }
+.btn { font-size: 21px; font-weight: 700; }
+
+/* Blaszana tablica z otworami. Pod każdym narzędziem jest jego obrys, żeby było wiadomo, gdzie wraca. */
+.tablica { color: var(--biel); padding: 32px var(--bok) 40px; background: var(--tablica) radial-gradient(circle, #1f463b 3.4px, transparent 4px) 50% 0 / 40px 40px; }
+.szyld { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 8px 40px; }
+h1 { font-size: clamp(60px, 11.8vw, 200px); font-weight: 900; line-height: .8; letter-spacing: -.03em; padding: .06em 0 .1em; }
+.szyld p { font-size: clamp(20px, 1.9vw, 27px); font-weight: 600; line-height: 1.2; max-width: 14em; padding: 4px 10px; background: var(--tablica); }
+.haki { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px clamp(16px, 3vw, 48px); margin-top: 24px; }
+.haki svg { height: min(38svh, 340px); width: 100%; overflow: visible; }
+.haki h2 { margin-top: 12px; padding: 4px 8px; font-size: clamp(22px, 2vw, 29px); font-weight: 700; line-height: 1.08; letter-spacing: 0; text-align: center; background: var(--tablica); }
+.cien { color: #dfe7d9; opacity: .32; } .narzedzie { transform-origin: 120px 36px; transform: translate(0, 0) rotate(-5deg); transition: transform .7s cubic-bezier(.3, 1.9, .5, 1); }
+.rekawica { color: #e3a33d; } .banka { color: rgb(214 236 232 / .82); } .recznik { color: var(--biel); } .kula { color: #16211d; }
+li:nth-child(even) .narzedzie { transform: rotate(4deg); } .haki li:hover .narzedzie { transform: rotate(9deg); } .haki li:nth-child(even):hover .narzedzie { transform: rotate(-9deg); }
+.hak { stroke: #c9ced0; stroke-width: 9; stroke-linecap: round; fill: none; }
+.metki { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px 20px; margin-top: 36px; }
+.metki li { position: relative; padding: 12px 22px 12px 46px; background: #f0d9a4; color: var(--tusz); font-weight: 600; line-height: 1.15; clip-path: polygon(22px 0, 100% 0, 100% 100%, 22px 100%, 0 50%); }
+.metki li::before { content: ''; position: absolute; left: 22px; top: calc(50% - 6px); width: 12px; height: 12px; border-radius: 50%; background: var(--tablica); } .metki b { display: block; font-size: 32px; font-weight: 800; line-height: 1; }
+
+.karta { display: grid; grid-template-columns: 1.55fr 1fr; gap: 40px clamp(32px, 5vw, 80px); padding: clamp(72px, 9vw, 128px) var(--bok); }
+.karta > div:first-child { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; align-items: end; gap: 12px; } .karta > div:first-child p { max-width: 34ch; }
+form { columns: 2; column-gap: clamp(24px, 3vw, 48px); } fieldset { break-inside: avoid; border: 0; padding: 0 0 28px; } legend { padding: 0 0 6px; font-size: 26px; font-weight: 800; }
+form label { display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 6px 0; border-top: 1px solid var(--linia); line-height: 1.2; cursor: pointer; }
+input[type=checkbox] { flex: none; appearance: none; width: 26px; height: 26px; margin: 0; border: 2.5px solid var(--tusz); border-radius: 3px; display: grid; place-items: center; cursor: pointer; }
+input[type=checkbox]:checked { background: var(--czerwien); border-color: var(--czerwien); } input[type=checkbox]:checked::after { content: ''; width: 7px; height: 13px; margin-top: -3px; border: solid #fff; border-width: 0 3.5px 3.5px 0; rotate: 45deg; }
+.wiadomosc { position: sticky; top: 24px; align-self: start; padding: 28px; background: #f0d9a4; border-radius: 6px; } .wiadomosc label { font-size: 26px; font-weight: 800; }
+textarea { width: 100%; margin: 12px 0 16px; padding: 14px; border: 2.5px solid var(--tusz); border-radius: 4px; background: #fff; color: var(--tusz); font: inherit; resize: vertical; field-sizing: content; min-height: 170px; }
+.akcje { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; } .info { margin-top: 14px; font-size: 18px; }
+
+.kto { display: grid; grid-template-columns: 1fr 1.3fr; gap: 32px clamp(32px, 6vw, 96px); align-items: center; padding: clamp(56px, 7vw, 104px) var(--bok); background: var(--tusz); color: var(--biel); }
+.kto img { width: 100%; max-width: 529px; border: 14px solid #b98a55; } .kto p { margin-top: 24px; font-size: 24px; max-width: 44ch; }
+
+@media (max-width: 1000px) { .karta { grid-template-columns: 1fr; } .karta > div:first-child { display: block; } .karta > div:first-child p { margin-top: 12px; max-width: none; } .wiadomosc { position: static; } }
+@media (max-width: 800px) {
+  body { font-size: 20px; } .tablica { padding-top: 20px; background-size: 34px 34px; } h1 { font-size: 20.5vw; }
+  .haki { grid-template-columns: 1fr 1fr; gap: 28px 12px; } .haki svg { height: 200px; }
+  .metki { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; } .metki li { padding: 10px 10px 10px 40px; font-size: 18px; }
+  form { columns: 1; } .wiadomosc { padding: 20px; margin: 0 -8px; } .kto { grid-template-columns: 1fr; }
+}
