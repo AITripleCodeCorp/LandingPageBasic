@@ -1,0 +1,8 @@
+:root { --tlo: #fff; --tusz: #12290f; --akcent: #e4431f; --akcent: #c93512; --promien: 8px; }
+body { font-family: 'Sofia Sans Condensed', sans-serif; font-size: 22px; line-height: 1.4; } h1, h2, h3 { font-weight: 800; line-height: .88; letter-spacing: -.02em; }
+.ukryty { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.laka { position: relative; height: 100svh; min-height: 560px; overflow: hidden; background: #2a662a; } canvas { position: absolute; inset: 0; width: 100%; height: 100%; cursor: none; touch-action: pan-y; }
+.firma, .ster button { padding: 9px 16px; border-radius: 8px; background: #12290f; color: #fff; font-weight: 600; font-size: 20px; line-height: 1.2; } .firma { position: absolute; left: var(--bok); top: 22px; } .ster { position: absolute; left: var(--bok); bottom: 22px; display: flex; gap: 10px; } .ster button:hover { background: #24481f; }
+.uslugi { padding: clamp(56px, 7vw, 104px) var(--bok); background: #a9e070; } h2 { font-size: clamp(72px, 10vw, 176px); } .uslugi ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px clamp(24px, 3vw, 52px); margin-top: 48px; } .uslugi li { padding-top: 16px; border-top: 4px solid #12290f; } .uslugi h3 { font-size: 42px; } .uslugi li p { margin-top: 12px; }
+@media (max-width: 1000px) { .uslugi ul { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 800px) { body { font-size: 20px; } .laka { height: calc(100svh - 75px); } .firma { top: 14px; } .ster { bottom: 14px; } .uslugi h3 { font-size: 34px; } }

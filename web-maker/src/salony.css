@@ -87,6 +87,38 @@ main { padding: 0 var(--bok) 64px; }
 .g1 { --t: #a9dcf0; --th: #98d0e6; --c: #263748; --c2: #2f4356; --f: Caveat, cursive; } .g1 h2, .g1 .nr { font-weight: 700; } .g1 p { font-family: 'Bricolage Grotesque', sans-serif; }
 .g2 { --t: #ffd0ba; --th: #fbc1a7; --c: #173d26; --c2: #3f3a2a; --f: 'Baloo 2', sans-serif; } .g2 h2, .g2 .nr { font-weight: 800; }
 .g3 { --t: #33477c; --th: #3d538c; --c: #ffffff; --c2: #ffffff; --f: Syne, sans-serif; } .g3 h2, .g3 .nr { font-weight: 800; }
+.t0 { --t: #fbdcd2; --th: #f5cdc0; --c: #93284f; --c2: #6b4f5a; --f: 'Bricolage Grotesque', sans-serif; }
+.t1 { --t: #e6dcf5; --th: #d9ccee; --c: #2a1140; --c2: #4c3a60; --f: Outfit, sans-serif; } .t1 h2, .t1 .nr { font-weight: 600; }
+.t2 { --t: #ffc4cf; --th: #fbb2c0; --c: #7c1238; --c2: #5c2438; --f: Gloock, serif; }
+.t3 { --t: #2a2352; --th: #352d66; --c: #ffd08a; --c2: #e6e0f5; --f: Jost, sans-serif; }
+.e0 { --t: #d3e8f4; --th: #c2dcec; --c: #2a6a2f; --c2: #4d6054; --f: 'Bricolage Grotesque', sans-serif; }
+.e1 { --t: #2f7a3c; --th: #286a33; --c: #ffffff; --c2: #ffffff; --f: 'Red Hat Display', sans-serif; } .e1 h2, .e1 .nr { font-weight: 800; }
+.e2 { --t: #cfe6f5; --th: #bcd9ec; --c: #13271c; --c2: #2f4a3b; --f: 'Schibsted Grotesk', sans-serif; } .e2 h2, .e2 .nr { font-weight: 700; }
+.e3 { --t: #756b2f; --th: #686028; --c: #ffffff; --c2: #ffffff; --f: Epilogue, sans-serif; } .e3 h2, .e3 .nr { font-weight: 800; }
+.i0 { --t: #f4e4cf; --th: #ecd7bb; --c: #24566b; --c2: #51616a; --f: 'Bricolage Grotesque', sans-serif; }
+.i1 { --t: #2b4d61; --th: #345b72; --c: #f3d9b8; --c2: #ffffff; --f: 'Hanken Grotesk', sans-serif; } .i1 h2, .i1 .nr { font-weight: 700; }
+.i2 { --t: #ffd23c; --th: #f7c722; --c: #16181a; --c2: #3a3420; --f: Archivo, sans-serif; } .i2 h2, .i2 .nr { font-weight: 800; }
+.i3 { --t: #f0c79a; --th: #e8b985; --c: #142c2b; --c2: #3a4038; --f: 'Instrument Sans', sans-serif; } .i3 h2, .i3 .nr { font-weight: 600; }
+.s0 { --t: #e1f1f6; --th: #cfe6ee; --c: #9a4312; --c2: #625345; --f: 'Bricolage Grotesque', sans-serif; }
+.s1 { --t: #1f5a43; --th: #276b51; --c: #d8f0a8; --c2: #ffffff; --f: Geist, sans-serif; } .s1 h2, .s1 .nr { font-weight: 600; }
+.s2 { --t: #bfe4f2; --th: #abd7e8; --c: #26170c; --c2: #43362a; --f: Bitter, serif; } .s2 h2, .s2 .nr { font-weight: 800; }
+.s3 { --t: #5d3c25; --th: #6d4830; --c: #ffd12e; --c2: #ffffff; --f: Gabarito, sans-serif; } .s3 h2, .s3 .nr { font-weight: 800; }
+.h0 { --t: #f3e5d6; --th: #ead7c3; --c: #1f6b57; --c2: #56625f; --f: 'Bricolage Grotesque', sans-serif; }
+.h1 { --t: #f0a88a; --th: #ea9876; --c: #181c1b; --c2: #33251f; --f: 'Familjen Grotesk', sans-serif; } .h1 h2, .h1 .nr { font-weight: 700; }
+.h2 { --t: #1b2350; --th: #263066; --c: #ffd45e; --c2: #ffffff; --f: Figtree, sans-serif; } .h2 h2, .h2 .nr { font-weight: 800; }
+.h3 { --t: #2346c4; --th: #1d3cab; --c: #ffffff; --c2: #ffffff; --f: Unbounded, sans-serif; } .h3 h2, .h3 .nr { font-weight: 700; }
+.o0 { --t: #d9ecdc; --th: #c8e0cc; --c: #2f6d32; --c2: #51624f; --f: 'Bricolage Grotesque', sans-serif; }
+.o1 { --t: #ffcb3d; --th: #f7be22; --c: #14241b; --c2: #3a3a22; --f: Lexend, sans-serif; } .o1 h2, .o1 .nr { font-weight: 600; }
+.o2 { --t: #1f4a38; --th: #285a45; --c: #f3d36b; --c2: #ffffff; --f: 'Brygada 1918', serif; }
+.o3 { --t: #a9e070; --th: #9bd45f; --c: #12290f; --c2: #2c4a25; --f: 'Sofia Sans Condensed', sans-serif; } .o3 h2, .o3 .nr { font-weight: 800; }
+.u0 { --t: #d6e3eb; --th: #c5d6e0; --c: #a63f1f; --c2: #55606a; --f: 'Bricolage Grotesque', sans-serif; }
+.u1 { --t: #ffc53a; --th: #f7b91f; --c: #191a1c; --c2: #3b3525; --f: Saira, sans-serif; } .u1 h2, .u1 .nr { font-weight: 700; }
+.u2 { --t: #1546a0; --th: #1b52b8; --c: #ffffff; --c2: #ffffff; --f: Overpass, sans-serif; } .u2 h2, .u2 .nr { font-weight: 800; }
+.u3 { --t: #a8421f; --th: #943818; --c: #ffffff; --c2: #ffffff; --f: 'Big Shoulders Display', sans-serif; } .u3 h2, .u3 .nr { font-weight: 800; }
+.f0 { --t: #dfe9ee; --th: #cfdde4; --c: #1d5fa8; --c2: #52616c; --f: 'Bricolage Grotesque', sans-serif; }
+.f1 { --t: #bfe3ea; --th: #abd6df; --c: #13282a; --c2: #33484a; --f: Rubik, sans-serif; } .f1 h2, .f1 .nr { font-weight: 700; }
+.f2 { --t: #d79a78; --th: #cd8c67; --c: #18242a; --c2: #34302c; --f: 'Albert Sans', sans-serif; } .f2 h2, .f2 .nr { font-weight: 700; }
+.f3 { --t: #ffd23f; --th: #f7c625; --c: #161b1a; --c2: #3a3520; --f: Archivo, sans-serif; } .f3 h2, .f3 .nr { font-weight: 800; }
 @media (max-width: 1200px) { .kafelki { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 1000px) {
   .salony a, .salon { grid-template-columns: 1fr; grid-template-rows: none; }

@@ -5,18 +5,26 @@ z wyborem wersji wyglądu, bez linków do innych salonów.
 
 | Adres | Salon | Wersje |
 | --- | --- | --- |
+| `/demo-nieoficjalne-RenowacjaMebliZajac` | Renowacja mebli zabytkowych, Marcin Zając, Tarnów (prawdziwa firma) | `1-ogolna`, `2-napraw-komode`, `3-cztery-warstwy`, `4-szkatulka` |
+| `/demo-nieoficjalne-Drewalt` | Drewalt, Tarnów (prawdziwa firma) | `1-ogolna`, `2-belka-po-belce`, `3-plan-dzialki`, `4-kazda-pogoda` |
+| `/demo-nieoficjalne-Meblarnia` | Meblarnia, Niedomice (prawdziwa firma) | `1-ogolna`, `2-scianka`, `3-jedna-linia`, `4-na-wymiar` |
 | `/demo-nieoficjalne-MasazUBialeckiego` | Masaż u Bialeckiego, Tarnów (prawdziwy gabinet) | `1-ogolna`, `2-spokojna-zielen`, `3-cieply-wieczor`, `4-kobalt` |
 | `/demo-nieoficjalne-JakW7Niebie` | Masaże Jak w 7 Niebie, Tarnów (prawdziwy gabinet) | `1-ogolna`, `2-siedem-nieb`, `3-szklo-i-swiatlo`, `4-voucher` |
 | `/demo-nieoficjalne-NataliaRostek` | Fizjoterapia Natalia Rostek, Tarnów (prawdziwa firma) | `1-ogolna`, `2-duzi-i-mali`, `3-pierwsza-wizyta`, `4-gdzie-boli` |
 | `/demo-nieoficjalne-FizjoWarsztat` | Fizjo-Warsztat, Tarnów (prawdziwa firma) | `1-ogolna`, `2-warsztat`, `3-od-szyi-w-dol`, `4-lata-nauki` |
 | `/demo-nieoficjalne-PieknaIBestia` | Piękna i Bestia, Tarnów (prawdziwa firma) | `1-ogolna`, `2-ile-wazy`, `3-bestia-w-piekna`, `4-pierwszy-raz` |
-| `/demo-nieoficjalne-RenowacjaMebliZajac` | Renowacja mebli zabytkowych, Marcin Zając, Tarnów (prawdziwa firma) | `1-ogolna`, `2-napraw-komode`, `3-cztery-warstwy`, `4-szkatulka` |
 | `/demo-nieoficjalne-CosSlodkiego` | Coś Słodkiego, Tarnów (prawdziwa firma) | `1-ogolna`, `2-uloz-tort`, `3-kalendarz-slubny`, `4-sto-kilometrow` |
 | `/demo-nieoficjalne-LutnictwoGancarek` | Pracownia Lutnicza Justyna Gancarek, Gromnik (prawdziwa firma) | `1-ogolna`, `2-rozebrane-skrzypce`, `3-czas-drewna`, `4-cztery-struny` |
 | `/demo-nieoficjalne-KwiatowaAlejka` | Kwiatowa Alejka, Tarnów (prawdziwa firma) | `1-ogolna`, `2-alejka`, `3-od-1974`, `4-co-chcesz-powiedziec` |
-| `/demo-nieoficjalne-Drewalt` | Drewalt, Tarnów (prawdziwa firma) | `1-ogolna`, `2-belka-po-belce`, `3-plan-dzialki`, `4-kazda-pogoda` |
-| `/demo-nieoficjalne-Meblarnia` | Meblarnia, Niedomice (prawdziwa firma) | `1-ogolna`, `2-scianka`, `3-jedna-linia`, `4-na-wymiar` |
 | `/demo-nieoficjalne-ZielonySerwis` | Zielony Serwis, Tarnów (prawdziwa firma) | `1-ogolna`, `2-od-szkicu`, `3-zywoplot`, `4-caly-rok` |
+| `/demo-nieoficjalne-ThaiOrganic` | Thai Organic, Tarnów (prawdziwa firma) | `1-ogolna`, `2-jak-mocno`, `3-cztery-kobido`, `4-fala` |
+| `/demo-nieoficjalne-Greentar` | Greentar Ogrody, Koszyce Wielkie (prawdziwa firma) | `1-ogolna`, `2-abonament`, `3-krok-po-kroku`, `4-podlewanie` |
+| `/demo-nieoficjalne-Awin` | Awin, Tarnów (prawdziwa firma) | `1-ogolna`, `2-wybierz-front`, `3-dobry-uklad`, `4-montaz` |
+| `/demo-nieoficjalne-Gardens` | Gardens, Dąbrowa Tarnowska (prawdziwa firma) | `1-ogolna`, `2-kosztorys`, `3-pod-trawa`, `4-z-rolki` |
+| `/demo-nieoficjalne-RemArt` | Rem-Art, Tarnów (prawdziwa firma) | `1-ogolna`, `2-plytki`, `3-caly-dom`, `4-natrysk` |
+| `/demo-nieoficjalne-MKOgrody` | M.K Ogrody, Tarnów (prawdziwa firma) | `1-ogolna`, `2-od-switu`, `3-zielnik`, `4-kosimy` |
+| `/demo-nieoficjalne-DekarzZachara` | Usługi Dekarskie Michał Zachara, Mokrzyska (prawdziwa firma) | `1-ogolna`, `2-wybierz-dach`, `3-warstwy`, `4-dachowka` |
+| `/demo-nieoficjalne-FilBud` | FilBud, Koszyce Małe (prawdziwa firma) | `1-ogolna`, `2-male-i-duze`, `3-kliknij-sciane`, `4-od-betonu` |
 | `/demo-nieoficjalne-Listowie` | Listowie (zmyślony gabinet) | `1-ogolna`, `2-prosta`, `3-profesjonalna`, `4-premium-3d` |
 
 ## Jak to działa
@@ -123,6 +131,54 @@ Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.
 - `2-od-szkicu`: szkic i kolorowy ogród to ten sam rysunek `ogrod()`, podpisy ołówkiem są w `main.js`
 - `3-zywoplot`: kształty krzewów są w `KSZTALTY`
 - `4-caly-rok`: teksty i kolory pór roku są w `PORY`, a rzeczy na planecie w `RZECZY`
+
+## Wersje z animacją
+
+- `src/ruch.js`: pętla animacji. Działa tylko, gdy scenę widać, ma przycisk zatrzymania i nie rusza się przy ograniczonym ruchu w systemie
+- Wersja 4 każdej firmy poniżej (od Thai Organic do FilBudu) opiera się na animacji
+- `src/bryly-dodatki.js`: kule, plamy i elipsy do modeli 3D z `src/bryly.js`
+
+## Thai Organic
+
+- Dane i cennik: `src/firmy/thai.js`. Ceny są regularne, bez chwilowych promocji z Booksy
+- Rysunki: `src/firmy/thai-rysunki.js`
+
+## Greentar
+
+- Dane, etapy i pakiety: `src/firmy/greentar.js`, ogród w 3D: `src/firmy/greentar-ogrod.js`, rysunki: `src/firmy/greentar-rysunki.js`
+- `3-krok-po-kroku`: elementy ogrodu mają `kolej`, czyli numer etapu, w którym się pojawiają
+
+## Awin
+
+- Dane, fronty i marki: `src/firmy/awin.js`, kuchnia w SVG: `src/firmy/awin-kuchnia.js`, w 3D: `src/firmy/awin-kuchnia3d.js`
+- `4-montaz`: przewijanie steruje etapem montażu
+
+## Gardens
+
+- Dane i maszyny: `src/firmy/gardens.js`, przekrój ogrodu i miejsca przycisków (`PUNKTY`): `src/firmy/gardens-przekroj.js`
+- `2-kosztorys`: prace z powierzchnią są w `METRY`, lista otwiera się w poczcie klienta, strona niczego sama nie wysyła
+
+## Rem-Art
+
+- Dane: `src/firmy/remart.js`, łazienka z płytkami i dom w przekroju: `src/firmy/remart-rysunki.js`
+- `4-natrysk`: kolory farby są w `FARBY`
+
+## M.K Ogrody
+
+- Dane i godziny (`OTWARTE`, w minutach): `src/firmy/mk.js`. Firma nie ma strony, zakres prac pochodzi z opinii klientów, więc trzeba go z nią potwierdzić
+- Rośliny i ogród: `src/firmy/mk-rysunki.js`
+- `2-od-switu`: kolory nieba i ziemi są w `PORY`, a suwak startuje od aktualnej godziny w Polsce
+
+## Usługi Dekarskie Michał Zachara
+
+- Dane: `src/firmy/zachara.js`, dom z dachem w 3D: `src/firmy/zachara-dom.js` (kształty, pokrycia i kolory w `KSZTALTY`, `POKRYCIA`, `KOLORY`)
+- `3-warstwy`: opisy warstw są w `WARSTWY`
+
+## FilBud
+
+- Dane: `src/firmy/filbud.js`, pokój w perspektywie i dom od kranu po dach: `src/firmy/filbud-pokoj.js`
+- `2-male-i-duze`: przystanki suwaka są w `P`
+- `4-od-betonu`: etapy remontu są w `ETAPY`, czas trwania w `CZAS`
 
 ## Fizjo-Warsztat
 

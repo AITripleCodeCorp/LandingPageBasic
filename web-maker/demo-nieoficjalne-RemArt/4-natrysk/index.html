@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Malujemy natryskowo. Rem-Art Tarnów</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Równa warstwa farby bez śladów wałka. Zobacz, jak działa malowanie natryskowe.">
+  <meta name="theme-color" content="#77797b">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="stylesheet" href="/fonts/unbounded.css">
+  <link rel="stylesheet" href="../../src/firma.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <main id="tresc">
+    <section class="natrysk" data-natrysk>
+      <canvas aria-hidden="true" data-plotno></canvas>
+      <div class="napis"><p>Rem-Art, remonty w&nbsp;Tarnowie</p><h1>Malujemy natryskowo</h1><p>Przejmij pistolet myszą albo palcem.</p></div>
+      <div class="ster"><div role="group" aria-label="Kolor farby" data-farby></div><button type="button" data-ruch>Zatrzymaj animację</button></div>
+    </section>
+    <section class="plusy"><h2>Równo, bez śladów wałka</h2><p>Farbę rozpyla pistolet, więc na ścianie i&nbsp;suficie zostaje jednolita warstwa.</p></section>
+    <section class="uslugi"><h2>Przygotujemy też ściany</h2><ul data-uslugi></ul></section>
+    <section class="kontakt" id="kontakt"><h2>Pomalujmy Twoje ściany</h2><div data-kontakt></div></section>
+  </main>
+  <footer class="stopka" data-stopka></footer>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

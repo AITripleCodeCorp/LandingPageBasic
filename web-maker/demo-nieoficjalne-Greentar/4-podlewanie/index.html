@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trawnik, który podlewa się sam. Greentar</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Systemy automatycznego nawadniania ogrodów. Kliknij trawnik i postaw zraszacz.">
+  <meta name="theme-color" content="#7d7434">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="stylesheet" href="/fonts/epilogue.css">
+  <link rel="stylesheet" href="../../src/firma.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <main id="tresc">
+    <section class="trawnik" data-trawnik>
+      <canvas aria-hidden="true" data-plotno></canvas>
+      <div class="napis"><p>Greentar Ogrody</p><h1>Trawnik podlewa się sam</h1><p>Kliknij suche miejsce i&nbsp;postaw tam zraszacz.</p></div>
+      <button class="ruch" type="button" data-ruch>Zatrzymaj animację</button>
+    </section>
+    <section class="system"><h2>Ty odpoczywasz, system pracuje</h2><p>Projektujemy i&nbsp;budujemy automatyczne nawadnianie. Najlepiej położyć je razem ze ścieżkami i&nbsp;oświetleniem, zanim pojawi się trawnik.</p></section>
+    <section class="uslugi"><h2>Zajmiemy się też resztą</h2><ul data-uslugi></ul></section>
+    <section class="kontakt" id="kontakt"><h2>Podlejmy Twój trawnik</h2><div data-kontakt></div></section>
+  </main>
+  <footer class="stopka" data-stopka></footer>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

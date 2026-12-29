@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kliknij i zmień pokój. FilBud</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Pomaluj ściany, zmień podłogę i sufit na rysunku pokoju. Remonty w Tarnowie i okolicy.">
+  <meta name="theme-color" content="#dfe9ee">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="stylesheet" href="/fonts/albert.css">
+  <link rel="stylesheet" href="../../src/firma.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <main id="tresc">
+    <section class="pokoj">
+      <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" data-pokoj></svg>
+      <div class="tekst"><p>FilBud, wykończenia wnętrz</p><h1>Kliknij ścianę</h1></div>
+      <div class="wybor" data-wybor></div>
+    </section>
+    <section class="uslugi"><h2>Zrobimy to naprawdę</h2><ul data-uslugi></ul></section>
+    <section class="kontakt" id="kontakt"><h2>Teraz Twój pokój</h2><div data-kontakt></div></section>
+  </main>
+  <footer class="stopka" data-stopka></footer>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

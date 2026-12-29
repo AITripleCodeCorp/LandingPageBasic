@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wybierz swój dach. Michał Zachara, dekarz</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Dwuspadowy, kopertowy albo płaski. Zmień kształt, pokrycie i kolor dachu na modelu domu.">
+  <meta name="theme-color" content="#ffc53a">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="stylesheet" href="/fonts/saira.css">
+  <link rel="stylesheet" href="../../src/firma.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <main id="tresc">
+    <section class="wybor" data-wybor>
+      <canvas aria-label="Model domu z wybranym dachem" role="img" data-dom></canvas>
+      <div class="panel"><p>Michał Zachara, dekarz</p><h1>Wybierz swój dach</h1>
+        <div class="opcje" role="group" aria-label="Kształt" data-ksztalt></div><div class="opcje" role="group" aria-label="Pokrycie" data-pokrycie></div><div class="kolory" role="group" aria-label="Kolor" data-kolor></div>
+        <button class="zloz" type="button" data-zloz>Zbuduj go od nowa</button></div>
+    </section>
+    <section class="uslugi"><h2>Robimy cały dach, od więźby po rynny</h2><ul data-uslugi></ul></section>
+    <section class="kontakt" id="kontakt"><h2>Porozmawiajmy o&nbsp;Twoim dachu</h2><div data-kontakt></div></section>
+  </main>
+  <footer class="stopka" data-stopka></footer>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
