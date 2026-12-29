@@ -1,5 +1,13 @@
 /** Salon pages built from web-maker/ into public/salony. The folder name is the public address. */
 const SALONS = [
+  "demo-nieoficjalne-ThaiOrganic",
+  "demo-nieoficjalne-Greentar",
+  "demo-nieoficjalne-Awin",
+  "demo-nieoficjalne-Gardens",
+  "demo-nieoficjalne-RemArt",
+  "demo-nieoficjalne-MKOgrody",
+  "demo-nieoficjalne-DekarzZachara",
+  "demo-nieoficjalne-FilBud",
   "demo-nieoficjalne-RenowacjaMebliZajac",
   "demo-nieoficjalne-Drewalt",
   "demo-nieoficjalne-Meblarnia",
@@ -12,14 +20,6 @@ const SALONS = [
   "demo-nieoficjalne-LutnictwoGancarek",
   "demo-nieoficjalne-KwiatowaAlejka",
   "demo-nieoficjalne-ZielonySerwis",
-  "demo-nieoficjalne-ThaiOrganic",
-  "demo-nieoficjalne-Greentar",
-  "demo-nieoficjalne-Awin",
-  "demo-nieoficjalne-Gardens",
-  "demo-nieoficjalne-RemArt",
-  "demo-nieoficjalne-MKOgrody",
-  "demo-nieoficjalne-DekarzZachara",
-  "demo-nieoficjalne-FilBud",
   "demo-nieoficjalne-Listowie",
 ]
 
