@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zielony Serwis, ogrodnicy z Tarnowa</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Przesuń suwak i zobacz, jak odręczny szkic zamienia się w ogród. Wstępny projekt i wycena bezpłatnie.">
+  <meta name="theme-color" content="#fbf8ef">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="stylesheet" href="/fonts/caveat.css">
+  <link rel="stylesheet" href="/fonts/albert.css">
+  <link rel="stylesheet" href="../../src/firma.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <main id="tresc">
+    <section class="projekt" data-projekt>
+      <svg class="kolor" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true" data-kolor></svg>
+      <div class="kartka"><svg viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMax slice" aria-hidden="true" data-szkic></svg></div>
+      <div class="naglowek"><p>Zielony Serwis, ogrodnicy z&nbsp;Tarnowa</p><h1>Najpierw rysujemy, potem sadzimy</h1></div>
+      <input type="range" min="0" max="100" value="56" step="1" aria-label="Przesuń między szkicem a gotowym ogrodem" data-suwak>
+      <span class="uchwyt" aria-hidden="true"><svg viewBox="0 0 40 24"><path d="M12 4L4 12l8 8M28 4l8 8-8 8"/></svg></span>
+    </section>
+    <section class="droga"><h2>Od rozmowy do ogrodu</h2><ol><li><h3>Konsultacja</h3><p>Opowiadasz, czego chcesz.</p></li><li><h3>Projekt</h3><p>Rysujemy go ręcznie. Wstępny projekt i&nbsp;wycena nic nie kosztują.</p></li><li><h3>Wykonanie</h3><p>Zakładamy ogród, a&nbsp;potem możemy go pielęgnować.</p></li></ol></section>
+    <section class="reszta"><h2>Co jeszcze robimy</h2><dl data-uslugi></dl></section>
+    <section class="kontakt" id="kontakt"><h2>Narysujmy Twój</h2><div data-kontakt></div></section>
+  </main>
+  <footer class="stopka" data-stopka></footer>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

@@ -16,6 +16,7 @@ z wyborem wersji wyglądu, bez linków do innych salonów.
 | `/demo-nieoficjalne-KwiatowaAlejka` | Kwiatowa Alejka, Tarnów (prawdziwa firma) | `1-ogolna`, `2-alejka`, `3-od-1974`, `4-co-chcesz-powiedziec` |
 | `/demo-nieoficjalne-Drewalt` | Drewalt, Tarnów (prawdziwa firma) | `1-ogolna`, `2-belka-po-belce`, `3-plan-dzialki`, `4-kazda-pogoda` |
 | `/demo-nieoficjalne-Meblarnia` | Meblarnia, Niedomice (prawdziwa firma) | `1-ogolna`, `2-scianka`, `3-jedna-linia`, `4-na-wymiar` |
+| `/demo-nieoficjalne-ZielonySerwis` | Zielony Serwis, Tarnów (prawdziwa firma) | `1-ogolna`, `2-od-szkicu`, `3-zywoplot`, `4-caly-rok` |
 | `/demo-nieoficjalne-Listowie` | Listowie (zmyślony gabinet) | `1-ogolna`, `2-prosta`, `3-profesjonalna`, `4-premium-3d` |
 
 ## Jak to działa
@@ -115,6 +116,13 @@ Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.
 - `2-scianka`: rodzaj szkła jest w `data-szklo` każdej szyby, pokój za ścianką w `POKOJ`
 - `3-jedna-linia`: punkty linii są w `SZEROKO` (komputer) i `WASKO` (telefon)
 - `4-na-wymiar`: zakresy suwaków są w `SUWAKI`, strona niczego sama nie wysyła
+
+## Zielony Serwis
+
+- Dane: `src/firmy/zielony.js`, rośliny i ogród w SVG: `src/firmy/zielony-rosliny.js`
+- `2-od-szkicu`: szkic i kolorowy ogród to ten sam rysunek `ogrod()`, podpisy ołówkiem są w `main.js`
+- `3-zywoplot`: kształty krzewów są w `KSZTALTY`
+- `4-caly-rok`: teksty i kolory pór roku są w `PORY`, a rzeczy na planecie w `RZECZY`
 
 ## Fizjo-Warsztat
 

@@ -83,6 +83,10 @@ main { padding: 0 var(--bok) 64px; }
 .m1 { --t: #eab8a2; --th: #e3aa92; --c: #17191a; --c2: #3d2c25; --f: 'Schibsted Grotesk', sans-serif; } .m1 h2, .m1 .nr { font-weight: 700; }
 .m2 { --t: #c2391b; --th: #ad3116; --c: #ffffff; --c2: #ffffff; --f: Saira, sans-serif; } .m2 h2, .m2 .nr { font-weight: 700; }
 .m3 { --t: #27292c; --th: #33363a; --c: #ff7a2f; --c2: #f2efe9; --f: 'Instrument Sans', sans-serif; } .m3 h2, .m3 .nr { font-weight: 600; }
+.g0 { --t: #d9ebca; --th: #cce2b9; --c: #14261a; --c2: #42573f; --f: 'Bricolage Grotesque', sans-serif; }
+.g1 { --t: #a9dcf0; --th: #98d0e6; --c: #263748; --c2: #2f4356; --f: Caveat, cursive; } .g1 h2, .g1 .nr { font-weight: 700; } .g1 p { font-family: 'Bricolage Grotesque', sans-serif; }
+.g2 { --t: #ffd0ba; --th: #fbc1a7; --c: #173d26; --c2: #3f3a2a; --f: 'Baloo 2', sans-serif; } .g2 h2, .g2 .nr { font-weight: 800; }
+.g3 { --t: #33477c; --th: #3d538c; --c: #ffffff; --c2: #ffffff; --f: Syne, sans-serif; } .g3 h2, .g3 .nr { font-weight: 800; }
 @media (max-width: 1200px) { .kafelki { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 1000px) {
   .salony a, .salon { grid-template-columns: 1fr; grid-template-rows: none; }
