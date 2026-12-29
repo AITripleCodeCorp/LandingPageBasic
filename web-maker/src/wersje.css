@@ -1,0 +1,26 @@
+:root { --tusz: #1b1f1c; --tusz2: #555c57; --linia: rgb(27 31 28 / .14); --bok: clamp(20px, 5vw, 80px); }
+* { box-sizing: border-box; margin: 0; }
+body { font: 400 17px/1.55 'Bricolage Grotesque', system-ui, sans-serif; color: var(--tusz); background: #f6f7f5; }
+main { max-width: 1360px; margin: 0 auto; padding: clamp(48px, 8vw, 112px) var(--bok) 0; }
+h1, h2 { font-weight: 500; line-height: 1.06; letter-spacing: -.015em; text-wrap: balance; }
+h1 { font-size: clamp(38px, 5.4vw, 76px); max-width: 16ch; }
+h2 { font-size: clamp(28px, 3vw, 40px); }
+header p { margin-top: 24px; font-size: 20px; line-height: 1.5; color: var(--tusz2); max-width: 48ch; }
+:focus-visible { outline: 2px solid #24402f; outline-offset: 3px; border-radius: 4px; }
+.wersje { list-style: none; padding: 0; margin: clamp(56px, 8vw, 104px) 0; display: grid; gap: clamp(56px, 7vw, 96px); }
+.wersje li { display: grid; grid-template-columns: var(--w) minmax(280px, 1fr); gap: clamp(24px, 4vw, 64px); align-items: end; }
+.wersje li:nth-child(1), .wersje li:nth-child(2) { --w: 42%; } .wersje li:nth-child(3) { --w: 55%; } .wersje li:nth-child(4) { --w: 68%; }
+.wersje p { margin: 12px 0 24px; color: var(--tusz2); max-width: 40ch; }
+.podglad { display: block; border-radius: 12px; overflow: hidden; box-shadow: 0 0 0 1px var(--linia); }
+.podglad img { display: block; width: 100%; height: auto; }
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border-radius: 10px; background: #24402f; color: #fff; font-weight: 500; text-decoration: none; transition: background-color .16s; }
+.btn:hover { background: #17301f; }
+.tab { overflow-x: auto; margin-top: 32px; }
+table { width: 100%; min-width: 720px; border-collapse: collapse; text-align: left; }
+th, td { padding: 16px 24px 16px 0; border-top: 1px solid var(--linia); font-weight: 400; vertical-align: top; }
+thead th { border: 0; font-weight: 500; }
+thead th:first-child { color: var(--tusz2); font-weight: 400; }
+.nie { color: var(--tusz2); }
+.uwaga { margin-top: 24px; color: var(--tusz2); max-width: 60ch; }
+footer { max-width: 1360px; margin: clamp(56px, 8vw, 104px) auto 0; padding: 24px var(--bok) 40px; font-size: 14px; color: var(--tusz2); }
+@media (max-width: 800px) { .wersje li { grid-template-columns: 1fr; } }

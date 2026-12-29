@@ -1,0 +1,33 @@
+# Źródła materiałów
+
+## Zdjęcia
+- `pipeta`: formulatehealth, licencja CC BY 2.0, https://commons.wikimedia.org/wiki/File:Taking_rosemary_oil_from_a_bottle.jpg (zmieniono rozmiar i kadr)
+- `rozmaryn`: formulatehealth, licencja CC BY 2.0, https://commons.wikimedia.org/wiki/File:Rosemary_Oil_in_a_bottle_and_rosemary_herb.jpg (zmieniono rozmiar i kadr)
+- `sloiczek`: Shixart1985, licencja CC BY 2.0, https://commons.wikimedia.org/wiki/File:Person_holding_an_open_jar_of_natural_skincare_product_in_a_cozy_setting_during_daylight.jpg (zmieniono rozmiar i kadr)
+- `pokoj`: Paradisus Bali, licencja CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:YHI_Spa_treatment_room_at_Paradisus_by_Meli%C3%A1_Bali.jpg (zmieniono rozmiar i kadr)
+- `miod`: Sonja Langford, Unsplash (licencja Unsplash), https://unsplash.com/photos/RQHzRELE2Ss
+- `lisc`: Buzo Jesús, Unsplash (licencja Unsplash), https://unsplash.com/photos/pHM4a_RZSLE
+- `portret`: Roksolana Zasiadko, Unsplash (licencja Unsplash), https://unsplash.com/photos/LyeduBb2Auk
+- `kalia`: Marta Pawlik, Unsplash (licencja Unsplash), https://unsplash.com/photos/yqmlajPxR3Y
+- `napar`: Dominik Martin, Unsplash (licencja Unsplash), https://unsplash.com/photos/JYFmYif4n70
+- `sukulenty`: Annie Spratt, Unsplash (licencja Unsplash), https://unsplash.com/photos/8mqOw4DBBSg
+- `kropla`: 贝莉儿 NG, Unsplash (licencja Unsplash), https://unsplash.com/photos/C_-DQF-x-N0
+- `wazon`: Dominik Martin, Unsplash (licencja Unsplash), https://unsplash.com/photos/B6uUPYt7wz4
+
+Zdjęcia CC BY i CC BY-SA wymagają podania autora także na stronie klienta. Przed sprzedażą najlepiej podmienić wszystkie na zdjęcia z gabinetu.
+
+## Zdjęcia w `public/img/bialecki`
+Pobrane 29.12.2026 z profilu Masaż u Bialeckiego, https://booksy.com/pl-pl/343534_masaz-u-bialeckiego_masaz_10272_tarnow (zmieniono kadr i format).
+Użyte tylko w propozycji dla tego gabinetu. `kark`, `stopa` i `dlon` wyglądają na zdjęcia stockowe, więc trzeba zapytać właściciela o licencję.
+
+## Zdjęcia w `public/img/niebo`
+Pobrane 29.12.2026 z profilu Masaże Jak w 7 Niebie, https://booksy.com/pl-pl/292199_masaze-jak-w-7-niebie_spa-i-wellness_10272_tarnow (zmieniono kadr i format).
+Użyte tylko w propozycji dla tego gabinetu. `kobido` i `kamienie` to wycinki z grafik reklamowych, możliwe że wygenerowanych, więc lepiej podmienić je na własne zdjęcia.
+
+## Modele 3D
+- calathea_orbifolia_01, anthurium_botany_01, fern_02: Poly Haven, CC0, https://polyhaven.com
+
+## Fonty
+- Lato, Bricolage Grotesque, Ysabeau: Google Fonts, licencja SIL OFL 1.1, pliki trzymane lokalnie
+- Lexend, Fraunces: Google Fonts, licencja SIL OFL 1.1, pliki trzymane lokalnie
+- Geist: Vercel, licencja SIL OFL 1.1, pliki trzymane lokalnie

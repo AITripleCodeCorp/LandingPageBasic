@@ -1,0 +1,18 @@
+/* Karty opinii w układzie znanym z Google: awatar, imię, gwiazdki, treść. Źródłem jest Booksy. */
+.opinie-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 20px 48px; padding: 0 var(--bok); margin-bottom: 32px; }
+.opinie-top p { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.opinie-top button { font: inherit; color: inherit; background: none; border: 0; padding: 0; min-width: 9.2em; text-align: left; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; cursor: pointer; }
+.srednia { display: flex; align-items: center; gap: 10px; margin-top: 16px; font-size: 18px; font-variant-numeric: lining-nums; }
+.srednia b { font-size: 28px; line-height: 1; font-weight: 500; }
+.gwiazdki { display: block; width: 100px; height: 20px; flex: none; fill: #fbbc04; }
+.srednia .gwiazdki { width: 120px; height: 24px; }
+.tasma { display: flex; gap: 16px; overflow-x: auto; scrollbar-width: none; padding: 8px var(--bok) 16px; cursor: grab; }
+.tasma::-webkit-scrollbar { display: none; }
+.tasma.ciagnie { cursor: grabbing; user-select: none; }
+.opinia { flex: 0 0 min(340px, 84vw); display: flex; flex-direction: column; gap: 16px; min-height: 184px; padding: 20px; border-radius: 12px; background: #fff; color: #202124; border: 1px solid #dfe1e5; }
+.opinia header { display: grid; grid-template-columns: 44px 1fr auto; gap: 0 12px; align-items: center; }
+.awatar { grid-row: span 2; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--a); color: #fff; font-size: 21px; line-height: 1; font-weight: 500; }
+.opinia .imie { font-size: 16px; line-height: 1.3; font-weight: 600; color: #202124; }
+.opinia .zrodlo { font-size: 13px; line-height: 1.3; color: #5f6368; }
+.opinia .meta { grid-column: 2 / -1; font-size: 14px; line-height: 1.35; color: #5f6368; }
+.opinia blockquote { font-size: 18px; line-height: 1.45; letter-spacing: 0; font-weight: 400; color: #202124; }

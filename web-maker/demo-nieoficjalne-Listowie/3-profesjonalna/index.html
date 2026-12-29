@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Listowie, gabinet kosmetyczny w Krakowie</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Zabiegi na twarz z rozmarynem, miodem i olejami. Sprawdź wolne terminy i zarezerwuj wizytę w gabinecie Listowie w Krakowie.">
+  <meta name="theme-color" content="#eef1ea">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="preload" as="image" href="/img/pipeta-1800.webp">
+  <link rel="stylesheet" href="/fonts/bricolage.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="top">
+    <a href="#tresc" class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#lisc"/></svg>Listowie</a>
+    <nav class="nav" id="nav" aria-label="Główna">
+      <a href="#zabiegi">Zabiegi i ceny</a>
+      <a href="#wizyta">Pierwsza wizyta</a>
+      <a href="#gabinet">Gabinet</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="tylko-m" href="#rezerwacja">Umów wizytę</a>
+    </nav>
+    <a class="btn btn-s" href="#rezerwacja">Umów wizytę</a>
+    <button class="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+  </header>
+
+  <main id="tresc">
+    <section class="hero">
+      <div class="hero-txt">
+        <h1>Zabiegi na twarz z rozmarynem, miodem i olejami</h1>
+        <p>Gabinet kosmetyczny w Krakowie. Najpierw oglądamy skórę, potem wybieramy zabieg.</p>
+        <div class="akcje">
+          <a class="btn" href="#rezerwacja">Umów wizytę</a>
+          <a class="link" href="#zabiegi">Zobacz zabiegi i ceny</a>
+        </div>
+        <button class="termin" type="button" data-termin>
+          <span class="meta">Najbliższy wolny termin</span>
+          <span class="termin-kiedy" data-termin-kiedy></span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        </button>
+      </div>
+      <img class="hero-img" src="/img/pipeta-1800.webp" alt="Dłoń z pipetą nad buteleczką olejku, obok gałązki rozmarynu" width="1800" height="1200" fetchpriority="high">
+    </section>
+
+    <section class="zabiegi" id="zabiegi">
+      <div class="sek-head">
+        <h2>Zabiegi i ceny</h2>
+        <div class="filtry" role="group" aria-label="Filtruj zabiegi">
+          <button aria-pressed="true" data-f="">Wszystkie</button>
+          <button aria-pressed="false" data-f="oczyszczanie">Oczyszczanie</button>
+          <button aria-pressed="false" data-f="nawilzanie">Nawilżanie</button>
+          <button aria-pressed="false" data-f="relaks">Relaks</button>
+          <button aria-pressed="false" data-f="brwi">Brwi</button>
+        </div>
+      </div>
+      <div class="zab-grid">
+        <div class="zab-foto" data-foto aria-hidden="true"></div>
+        <ul class="lista" data-lista></ul>
+      </div>
+    </section>
+
+    <section class="wizyta" id="wizyta">
+      <h2>Jak wygląda pierwsza wizyta</h2>
+      <ol class="kroki">
+        <li><span class="meta">Pierwsze 10 minut</span><h3>Rozmowa i obejrzenie skóry</h3><p>Pytamy o alergie, leki i to, czego używasz w domu. Jeśli wybrany zabieg nie pasuje, proponujemy inny.</p></li>
+        <li><span class="meta">Od 30 do 60 minut</span><h3>Zabieg</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p></li>
+        <li><span class="meta">Ostatnie 5 minut</span><h3>Zalecenia na kartce</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Dostajesz krótką listę, co robić przez następny tydzień.</p></li>
+      </ol>
+    </section>
+
+    <section class="gabinet" id="gabinet">
+      <img src="/img/pokoj-1800.webp" alt="Pokój zabiegowy z łóżkiem, drewnianym sufitem i jasnymi zasłonami" width="1800" height="1555" loading="lazy">
+      <div>
+        <h2>Jeden pokój, jedna osoba naraz</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+      </div>
+    </section>
+
+    <section class="rez" id="rezerwacja">
+      <h2>Umów wizytę</h2>
+      <form class="rez-form" data-rezerwacja novalidate>
+        <div class="rez-pola">
+          <fieldset><legend>1. Zabieg</legend><div class="opcje" data-zabiegi></div><p class="blad" data-blad="zabieg" role="alert"></p></fieldset>
+          <fieldset><legend>2. Dzień</legend><div class="dni" data-dni></div><p class="blad" data-blad="dzien" role="alert"></p></fieldset>
+          <fieldset><legend>3. Godzina</legend><div class="godziny" data-godziny aria-live="polite"></div><p class="blad" data-blad="godzina" role="alert"></p></fieldset>
+          <fieldset><legend>4. Twoje dane</legend>
+            <div class="dane">
+              <div><label for="imie">Imię</label><input id="imie" name="imie" autocomplete="given-name" aria-describedby="b-imie"><p class="blad" id="b-imie" data-blad="imie" role="alert"></p></div>
+              <div><label for="telefon">Telefon</label><input id="telefon" name="telefon" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="b-tel"><p class="blad" id="b-tel" data-blad="telefon" role="alert"></p></div>
+            </div>
+          </fieldset>
+        </div>
+        <aside class="suma" aria-label="Podsumowanie">
+          <h3>Twoja wizyta</h3>
+          <dl>
+            <div><dt>Zabieg</dt><dd data-s="zabieg"></dd></div>
+            <div><dt>Dzień</dt><dd data-s="dzien"></dd></div>
+            <div><dt>Godzina</dt><dd data-s="godzina"></dd></div>
+            <div class="cena"><dt>Do zapłaty na miejscu</dt><dd data-s="cena"></dd></div>
+          </dl>
+          <button class="btn" type="submit">Zarezerwuj termin</button>
+        </aside>
+      </form>
+      <div class="ok" data-ok tabindex="-1" hidden>
+        <h3>Termin wybrany</h3>
+        <p data-ok-tekst></p>
+        <p class="meta">To wersja demonstracyjna, więc rezerwacja nie trafiła do żadnego gabinetu.</p>
+        <div class="akcje"><a class="btn" data-ics download="wizyta-listowie.ics">Dodaj do kalendarza</a><button class="link" type="button" data-nowa>Wybierz inny termin</button></div>
+      </div>
+    </section>
+
+    <section class="faq">
+      <h2>Częste pytania</h2>
+      <div>
+        <details><summary>Czy mogę przyjść z alergią?</summary><p>Tak, ale powiedz o niej przed zabiegiem. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</p></details>
+        <details><summary>Jak odwołać wizytę?</summary><p>Zadzwoń najpóźniej dzień wcześniej. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p></details>
+        <details><summary>Czy trzeba zmyć makijaż?</summary><p>Nie, zrobimy to na miejscu. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="stopka" id="kontakt">
+    <div class="stopka-g">
+      <div><h2>Kontakt</h2><p class="status" data-status></p></div>
+      <div><h3>Adres</h3><p>ul. Przykładowa 12<br>30-000 Kraków</p></div>
+      <div><h3>Telefon i e-mail</h3><p><a href="tel:+48000000000">000 000 000</a><br><a href="mailto:kontakt@listowie.example">kontakt@listowie.example</a></p></div>
+      <div><h3>Godziny</h3><dl class="godz"><div><dt>pon. do pt.</dt><dd>9:00 do 19:00</dd></div><div><dt>sobota</dt><dd>9:00 do 14:00</dd></div><div><dt>niedziela</dt><dd>zamknięte</dd></div></dl></div>
+    </div>
+    <div class="stopka-d"><p>Projekt demonstracyjny, gabinet jest zmyślony. Zdjęcia: formulatehealth i Shixart1985 (CC BY 2.0), Paradisus Bali (CC BY-SA 4.0), Unsplash.</p><a href="/demo-nieoficjalne-Listowie">Porównaj wersje strony</a></div>
+  </footer>
+
+  <div class="mobile-bar" data-bar><a href="tel:+48000000000">Zadzwoń</a><a class="btn" href="#rezerwacja">Umów wizytę</a></div>
+
+  <svg hidden><symbol id="lisc" viewBox="0 0 24 24"><path d="M4 20C2.5 10 8.500 4 21 3c.5 11-6 18-14.500 16.200" fill="currentColor"/><path d="M4 21 15 9" fill="none" stroke="var(--tlo)" stroke-width="1.500" stroke-linecap="round"/></symbol></svg>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

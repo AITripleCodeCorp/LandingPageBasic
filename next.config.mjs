@@ -1,3 +1,9 @@
+/** Salon pages built from web-maker/ into public/salony. The folder name is the public address. */
+const SALONS = ["demo-nieoficjalne-MasazUBialeckiego", "demo-nieoficjalne-JakW7Niebie", "demo-nieoficjalne-Listowie"]
+
+/** The salon pages belong to the TwinCodeCorp domain only, so framelsy.com must not serve them. */
+const notFramelsy = [{ type: "host", value: "(?:www\\.)?framelsy\\..*" }]
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   eslint: {
@@ -8,6 +14,24 @@ const nextConfig = {
   },
   images: {
     unoptimized: true,
+  },
+  async rewrites() {
+    return [
+      { source: "/web-maker", destination: "/salony/index.html", missing: notFramelsy },
+      ...SALONS.flatMap((salon) => [
+        { source: `/${salon}`, destination: `/salony/${salon}/index.html`, missing: notFramelsy },
+        { source: `/${salon}/:version`, destination: `/salony/${salon}/:version/index.html`, missing: notFramelsy },
+      ]),
+    ]
+  },
+  async headers() {
+    return [
+      {
+        // File names in this folder contain a content hash, so they never change.
+        source: "/salony/assets/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
+      },
+    ]
   },
 }
 

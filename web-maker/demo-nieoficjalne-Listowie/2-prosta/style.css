@@ -1,0 +1,71 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body { font-family: 'Lato', Arial, sans-serif; font-size: 17px; line-height: 1.6; color: #333; background: #fff; }
+img { max-width: 100%; display: block; }
+a { color: #47694f; }
+:focus-visible { outline: 3px solid #47694f; outline-offset: 2px; }
+.container { width: 100%; max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+
+.header { position: sticky; top: 0; background: #fff; box-shadow: 0 1px 6px rgba(0,0,0,.1); z-index: 10; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 72px; }
+.logo { font-size: 26px; font-weight: 700; color: #47694f; text-decoration: none; }
+.menu { display: flex; gap: 28px; }
+.menu a { color: #333; text-decoration: none; padding: 10px 0; }
+.menu a:hover { color: #47694f; }
+.menu-btn { display: none; font: inherit; padding: 8px 16px; min-height: 44px; border: 1px solid #47694f; background: #fff; color: #47694f; border-radius: 5px; }
+
+.hero { background: linear-gradient(rgba(20,35,25,.55), rgba(20,35,25,.55)), url('/img/rozmaryn-1800.webp') center/cover; color: #fff; text-align: center; padding: 160px 0; }
+.hero h1 { font-size: 48px; line-height: 1.2; margin-bottom: 16px; }
+.hero p { font-size: 21px; margin-bottom: 32px; }
+.btn { display: inline-block; background: #47694f; color: #fff; border: 0; border-radius: 5px; padding: 14px 32px; font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; }
+.btn:hover { background: #38543f; }
+
+.section { padding: 80px 0; }
+.section-green { background: #eef3ee; }
+h2 { font-size: 34px; line-height: 1.25; margin-bottom: 16px; color: #2c4032; }
+h3 { font-size: 21px; line-height: 1.3; margin-bottom: 8px; color: #2c4032; }
+#oferta h2, #galeria h2, .lead { text-align: center; }
+.lead { text-wrap: balance; max-width: 600px; margin: 0 auto 40px; }
+
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.card { border-radius: 8px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,.1); display: flex; flex-direction: column; }
+.card img { width: 100%; height: 210px; object-fit: cover; }
+.card-body { padding: 22px; display: flex; flex-direction: column; flex: 1; }
+.price { display: flex; justify-content: space-between; margin-top: auto; padding-top: 16px; }
+.price strong { color: #47694f; font-size: 20px; }
+
+.about { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.about img { border-radius: 8px; width: 100%; height: auto; }
+.about p { margin-bottom: 16px; }
+.about ul { padding-left: 20px; }
+
+.gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 32px; }
+.gallery img { width: 100%; height: 220px; object-fit: cover; border-radius: 8px; }
+
+.contact { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+.contact p { margin-bottom: 16px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; font-weight: 400; padding: 10px 0; border-bottom: 1px solid #cfdbd0; }
+td { text-align: right; }
+.form { background: #fff; padding: 28px; border-radius: 8px; box-shadow: 0 2px 12px rgba(0,0,0,.08); }
+.form label { display: block; margin-bottom: 6px; font-weight: 700; }
+.form input, .form textarea { width: 100%; font: inherit; padding: 11px; border: 1px solid #84918a; border-radius: 5px; margin-bottom: 18px; }
+.form-ok { margin: 16px 0 0 !important; color: #2f5a3a; }
+
+.footer { background: #2c4032; color: #e3ebe4; padding: 28px 0; font-size: 15px; }
+.footer .container { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.footer a { color: #fff; }
+
+@media (max-width: 900px) {
+  .cards, .gallery { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 700px) {
+  .menu-btn { display: block; }
+  .menu { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; background: #fff; padding: 8px 20px 16px; box-shadow: 0 6px 8px rgba(0,0,0,.08); }
+  .menu.open { display: flex; }
+  .hero { padding: 100px 0; }
+  .hero h1 { font-size: 35px; }
+  .section { padding: 56px 0; }
+  .cards, .about, .contact { grid-template-columns: 1fr; }
+  .gallery img { height: 150px; }
+}

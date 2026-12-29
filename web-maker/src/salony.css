@@ -1,0 +1,58 @@
+/* Strona główna z listą salonów i strona wyboru wersji */
+:root { --tusz: #17191c; --tusz2: #5b6067; --linia: rgb(23 25 28 / .16); --bok: clamp(20px, 4vw, 64px); --ruch: .18s cubic-bezier(.22, 1, .36, 1); }
+* { box-sizing: border-box; margin: 0; }
+body { font: 400 17px/1.5 'Bricolage Grotesque', system-ui, sans-serif; color: var(--tusz); background: #f4f5f6; min-height: 100svh; }
+a { color: inherit; }
+h1, h2, .nazwa { font-weight: 500; line-height: 1; letter-spacing: -.025em; text-wrap: balance; }
+:focus-visible { outline: 2px solid var(--tusz); outline-offset: 4px; border-radius: 4px; }
+.gora { display: flex; justify-content: space-between; gap: 24px; padding: 24px var(--bok); color: var(--tusz2); }
+.gora a { text-decoration: none; } .gora a:hover { color: var(--tusz); }
+.gora .znak { color: var(--tusz); font-weight: 600; }
+main { padding: 0 var(--bok) 64px; }
+
+/* Lista salonów */
+.start { display: flex; flex-direction: column; }
+.start main { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; padding-top: 64px; }
+.start h1 { font-size: 20px; letter-spacing: 0; color: var(--tusz2); font-weight: 400; margin-bottom: 24px; }
+.salony { list-style: none; padding: 0; border-bottom: 1px solid var(--linia); }
+.salony li { border-top: 1px solid var(--linia); }
+.salony a { display: grid; grid-template-columns: minmax(0, 1fr) 400px; grid-template-rows: 1fr auto; gap: 16px 48px; align-items: end; padding: 28px 0; text-decoration: none; }
+.nazwa { font-size: clamp(44px, 6.6vw, 108px); line-height: .94; grid-row: span 2; align-self: center; text-decoration: underline transparent; text-decoration-thickness: .05em; text-underline-offset: .12em; transition: text-decoration-color var(--ruch); }
+.salony a:hover .nazwa { text-decoration-color: currentColor; }
+.salony .opis { color: var(--tusz2); }
+.miniatury { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; order: -1; }
+.miniatury img { width: 100%; height: auto; display: block; border-radius: 4px; }
+.salony .nazwa { order: -2; }
+
+/* Wybór wersji */
+.salon { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 32px 48px; align-items: end; padding: clamp(40px, 7vh, 88px) 0 48px; }
+.salon h1 { font-size: clamp(44px, 7vw, 112px); line-height: .94; }
+.salon p { color: var(--tusz2); }
+.booksy { display: inline-flex; align-items: center; min-height: 48px; margin-top: 20px; padding: 0 20px; border-radius: 10px; background: var(--tusz); color: #fff; font-weight: 500; text-decoration: none; transition: background-color var(--ruch); }
+.booksy:hover { background: #34383e; }
+.kafelki { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.kafelki a { display: flex; flex-direction: column; height: 100%; padding: 24px 24px 0; border-radius: 16px; overflow: hidden; text-decoration: none; background: var(--t); color: var(--c); font-family: var(--f); transition: background-color var(--ruch); }
+.kafelki a:hover { background: var(--th); }
+.nr, .kafelki p { font-variant-numeric: lining-nums; }
+.nr { font-size: clamp(88px, 9vw, 144px); line-height: .8; letter-spacing: -.04em; padding: 8px 0 40px; }
+.kafelki h2 { font-size: clamp(28px, 2.5vw, 38px); }
+.kafelki p { margin: 12px 0 32px; line-height: 1.45; max-width: 34ch; color: var(--c2); }
+.kafelki img { width: calc(100% + 24px); max-width: none; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 0 0; margin-top: auto; border-radius: 8px 0 0 0; display: block; }
+.k0 { --t: #f0dfd2; --th: #e9d4c4; --c: #8a3619; --c2: #654a3d; --f: 'Bricolage Grotesque', sans-serif; }
+.k1 { --t: #c6d5c5; --th: #bccdbb; --c: #1d3529; --c2: #365041; --f: 'Ysabeau', sans-serif; } .k1 p { font-size: 19px; } .k1 h2 { letter-spacing: -.01em; }
+.k2 { --t: #2a1510; --th: #351b14; --c: #f3e2d6; --c2: #ccb3a3; --f: 'Geist', sans-serif; } .k2 h2, .k2 .nr { font-weight: 300; }
+.k3 { --t: #1f3fd0; --th: #1936ba; --c: #fff; --c2: #dfe5ff; --f: 'Bricolage Grotesque', sans-serif; } .k3 h2, .k3 .nr { font-weight: 700; }
+.n0 { --t: #d3e2f2; --th: #c5d8ec; --c: #214a82; --c2: #415a7a; --f: 'Bricolage Grotesque', sans-serif; }
+.n1 { --t: #235387; --th: #1c4673; --c: #fff; --c2: #d4e2f0; --f: 'Lexend', sans-serif; } .n1 h2, .n1 .nr { font-weight: 300; }
+.n2 { --t: #dccccf; --th: #d2bfc3; --c: #26161c; --c2: #5a434a; --f: 'Geist', sans-serif; }
+.n3 { --t: #17181b; --th: #26272b; --c: #d6a56c; --c2: #dcd8d9; --f: 'Fraunces', serif; } .n3 h2, .n3 .nr { font-weight: 300; }
+@media (max-width: 1200px) { .kafelki { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 1000px) {
+  .salony a, .salon { grid-template-columns: 1fr; grid-template-rows: none; }
+  .nazwa { grid-row: auto; }
+  .miniatury { order: 0; max-width: 400px; }
+  .salony .opis { order: -1; }
+  .nr { padding-bottom: 24px; }
+}
+@media (max-width: 700px) { .kafelki { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jeden gabinet, cztery wersje strony</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Ta sama oferta gabinetu kosmetycznego pokazana w czterech wersjach strony: ogólnej, prostej, profesjonalnej i premium z 3D.">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="stylesheet" href="/fonts/bricolage.css">
+  <link rel="stylesheet" href="../src/wersje.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Jeden gabinet, cztery wersje strony</h1>
+      <p>Listowie to zmyślony gabinet kosmetyczny. Oferta i ceny są wszędzie te same, zmienia się tylko wykonanie strony.</p>
+    </header>
+
+    <ol class="wersje">
+      <li>
+        <a class="podglad" href="/demo-nieoficjalne-Listowie/1-ogolna" tabindex="-1" aria-hidden="true"><img src="/img/podglad-1.webp" alt="" width="1440" height="900"></a>
+        <div><h2>Ogólna</h2><p>Wspólny układ, który ma każdy salon: usługi, cennik, o nas i kontakt.</p><a class="btn" href="/demo-nieoficjalne-Listowie/1-ogolna">Otwórz wersję ogólną</a></div>
+      </li>
+      <li>
+        <a class="podglad" href="/demo-nieoficjalne-Listowie/2-prosta" tabindex="-1" aria-hidden="true"><img src="/img/podglad-2.webp" alt="" width="1440" height="900"></a>
+        <div><h2>Prosta</h2><p>Wizytówka w internecie. Klient znajdzie ofertę, ceny, adres i formularz wiadomości.</p><a class="btn" href="/demo-nieoficjalne-Listowie/2-prosta">Otwórz wersję prostą</a></div>
+      </li>
+      <li>
+        <a class="podglad" href="/demo-nieoficjalne-Listowie/3-profesjonalna" tabindex="-1" aria-hidden="true"><img src="/img/podglad-3.webp" alt="" width="1440" height="900"></a>
+        <div><h2>Profesjonalna</h2><p>Strona, która umawia wizyty. Pokazuje najbliższy wolny termin i prowadzi przez rezerwację krok po kroku.</p><a class="btn" href="/demo-nieoficjalne-Listowie/3-profesjonalna">Otwórz wersję profesjonalną</a></div>
+      </li>
+      <li>
+        <a class="podglad" href="/demo-nieoficjalne-Listowie/4-premium-3d" tabindex="-1" aria-hidden="true"><img src="/img/podglad-4.webp" alt="" width="1440" height="900"></a>
+        <div><h2>Premium 3D</h2><p>Ta sama rezerwacja w szklarni 3D. Przewijanie prowadzi kamerę, a wybór zabiegu zmienia zawartość buteleczki.</p><a class="btn" href="/demo-nieoficjalne-Listowie/4-premium-3d">Otwórz wersję premium</a></div>
+      </li>
+    </ol>
+
+    <section>
+      <h2>Co jest w której wersji</h2>
+      <div class="tab" tabindex="0" role="region" aria-label="Porównanie wersji">
+        <table>
+          <thead><tr><th scope="col">Element</th><th scope="col">Ogólna</th><th scope="col">Prosta</th><th scope="col">Profesjonalna</th><th scope="col">Premium 3D</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Oferta z cenami</th><td>tak</td><td>tak</td><td>tak, z filtrem</td><td>tak, z podglądem 3D</td></tr>
+            <tr><th scope="row">Wersja na telefon</th><td>tak, z paskiem szybkiego kontaktu</td><td>tak</td><td>tak, z paskiem szybkiego kontaktu</td><td>tak, z osobnym kadrem sceny</td></tr>
+            <tr><th scope="row">Kontakt</th><td>telefon i e-mail</td><td>formularz wiadomości</td><td>rezerwacja terminu</td><td>rezerwacja terminu</td></tr>
+            <tr><th scope="row">Wolne godziny, niedziele i święta</th><td class="nie">nie</td><td class="nie">nie</td><td>tak</td><td>tak</td></tr>
+            <tr><th scope="row">Zapis wizyty w kalendarzu telefonu</th><td class="nie">nie</td><td class="nie">nie</td><td>tak</td><td>tak</td></tr>
+            <tr><th scope="row">Informacja, czy teraz otwarte</th><td class="nie">nie</td><td class="nie">nie</td><td>tak</td><td>tak</td></tr>
+            <tr><th scope="row">Scena 3D sterowana przewijaniem</th><td class="nie">nie</td><td class="nie">nie</td><td class="nie">nie</td><td>tak</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="uwaga">To wersje demonstracyjne. Formularze i terminy działają w przeglądarce, ale niczego nie wysyłają.</p>
+    </section>
+  </main>
+  <footer><p>Zdjęcia: formulatehealth i Shixart1985 (CC BY 2.0), Paradisus Bali (CC BY-SA 4.0), Unsplash. Modele roślin: Poly Haven (CC0).</p></footer>
+</body>
+</html>

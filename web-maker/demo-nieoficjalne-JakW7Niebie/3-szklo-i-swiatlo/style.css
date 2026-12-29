@@ -1,0 +1,55 @@
+:root { --recznik: #e9dfe0; --szklo: #f6f1f1; --tusz: #26161c; --tusz2: #6b545b; --wino: #7f1d35; --linia: rgb(38 22 28 / .16); --bok: clamp(20px, 3.6vw, 56px); }
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { font: 400 17px/1.55 'Geist', system-ui, sans-serif; color: var(--tusz); background: var(--recznik); }
+h1, h2 { font-weight: 500; line-height: 1; letter-spacing: -.045em; text-wrap: balance; }
+h2 { font-size: clamp(36px, 5vw, 76px); }
+a { color: inherit; text-underline-offset: 5px; text-decoration-thickness: 1px; }
+ul, ol { list-style: none; padding: 0; } img { display: block; }
+:focus-visible { outline: 2px solid var(--wino); outline-offset: 3px; border-radius: 4px; }
+.skip { position: absolute; left: -999px; } .skip:focus { left: 16px; top: 16px; z-index: 9; background: #fff; padding: 12px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; border-radius: 12px; background: var(--wino); color: #fff; font-weight: 500; text-decoration: none; white-space: nowrap; transition: background-color .16s; }
+.btn:hover { background: #9b2a45; } .btn-s { min-height: 40px; padding: 0 16px; font-size: 15px; }
+.top { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 28px; padding: 14px var(--bok); background: var(--recznik); }
+.logo { font-weight: 600; margin-right: auto; } .top nav { display: flex; gap: 28px; } .top nav a { text-decoration: none; color: var(--tusz2); } .top nav a:hover { color: var(--tusz); }
+
+.hero { display: grid; grid-template-columns: minmax(320px, 32vw) minmax(0, 1fr); height: calc(100svh - 68px); min-height: 600px; max-height: 900px; }
+.intro { display: flex; flex-direction: column; align-items: flex-start; padding: clamp(24px, 6vh, 72px) 32px 32px var(--bok); }
+h1 { font-size: clamp(44px, 5vw, 84px); line-height: .96; }
+.intro > p { margin: 24px 0; color: var(--tusz2); max-width: 32ch; } .intro .ocena { margin: 16px 0; }
+.spis { display: flex; align-items: center; gap: 8px; margin-top: auto; }
+.spis button { width: 48px; height: 48px; border-radius: 12px; border: 1px solid var(--linia); background: none; color: inherit; cursor: pointer; transition: background-color .16s; } .spis button:hover { background: var(--szklo); } .spis button:disabled { opacity: .35; cursor: default; }
+.spis svg { width: 20px; height: 20px; display: block; margin: auto; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; } .spis span { margin-left: 8px; }
+.polka { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 8px var(--bok) 32px 0; } .polka::-webkit-scrollbar { display: none; }
+.polka li { flex: 0 0 min(76%, 660px); scroll-snap-align: start; display: grid; grid-template-rows: 1fr auto auto; min-height: 0; }
+.polka img { width: 100%; height: 100%; min-height: 0; object-fit: cover; border-radius: 20px; } #rolki img { object-position: 40% 40%; } #kamienie img { object-position: 60% 60%; } #lampa img { object-position: 50% 0; }
+.polka h2 { font-size: 30px; letter-spacing: -.035em; margin-top: 16px; } .polka p { margin-top: 6px; color: var(--tusz2); }
+
+.cennik { background: var(--szklo); padding: clamp(72px, 9vw, 128px) var(--bok); }
+table { width: 100%; border-collapse: collapse; margin-top: 40px; font-variant-numeric: tabular-nums; }
+th { text-align: left; font-weight: 400; } td, thead th:not(:first-child) { width: 16%; }
+thead th { color: var(--tusz2); padding-bottom: 8px; }
+.grupa th { font-size: 24px; font-weight: 500; letter-spacing: -.025em; color: var(--wino); padding: 40px 0 12px; }
+tbody tr:not(.grupa) > * { padding: 12px 16px 12px 0; border-top: 1px solid var(--linia); vertical-align: top; } tbody tr:not(.grupa):hover { background: var(--recznik); }
+td span { display: block; white-space: nowrap; } b { font-weight: 500; } small { font-size: 14px; color: var(--tusz2); margin-left: 4px; }
+.prezent { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 24px 48px; padding: clamp(56px, 7vw, 96px) var(--bok); background: var(--tusz); color: #f3e6e8; } .prezent p { font-size: clamp(24px, 2.7vw, 40px); line-height: 1.2; letter-spacing: -.03em; max-width: 24em; }
+
+.opinie { padding: clamp(72px, 9vw, 128px) 0; }
+
+.kontakt { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; padding: 0 var(--bok) clamp(72px, 9vw, 128px); } .kontakt h2 { font-size: clamp(44px, 7vw, 108px); }
+.linki { display: flex; gap: 24px; margin-top: 28px; } .godziny div { display: flex; justify-content: space-between; padding: 12px 0; border-top: 1px solid var(--linia); } dd { margin: 0; } .godziny + p { margin: 16px 0 24px; color: var(--tusz2); }
+.stopka { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; padding: 24px var(--bok) 32px; border-top: 1px solid var(--linia); font-size: 14px; color: var(--tusz2); }
+.pasek-dol { display: none; }
+
+@media (max-width: 900px) {
+  .top nav, .top .btn, .intro .btn { display: none; }
+  .hero { grid-template-columns: 1fr; height: auto; max-height: none; min-height: 0; }
+  .intro { padding: 24px 20px 20px; } .intro > p { margin: 16px 0 0; } .intro .ocena { margin: 8px 0 0; } .spis { margin-top: 20px; }
+  .polka { padding: 0 20px 40px; scroll-padding-left: 20px; } .polka li { flex-basis: 82%; grid-template-rows: auto auto auto; align-content: start; } .polka img { height: auto; aspect-ratio: 1; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } table, tbody, tr, .cennik tbody th { display: block; }
+  tbody tr:not(.grupa) { display: flex; flex-wrap: wrap; gap: 2px 20px; padding: 12px 0; border-top: 1px solid var(--linia); } tbody tr:not(.grupa) > * { border: 0; padding: 0; width: auto; } .cennik tbody tr:not(.grupa) th { flex: 0 0 100%; } td:empty { display: none; }
+  td[data-h="60 minut"] span::after { content: ' 60 min'; font-size: 14px; color: var(--tusz2); }
+  .kontakt { grid-template-columns: 1fr; }
+  .pasek-dol { display: block; position: sticky; bottom: 0; z-index: 4; padding: 12px 20px calc(12px + env(safe-area-inset-bottom)); background: var(--recznik); border-top: 1px solid var(--linia); } .pasek-dol .btn { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }

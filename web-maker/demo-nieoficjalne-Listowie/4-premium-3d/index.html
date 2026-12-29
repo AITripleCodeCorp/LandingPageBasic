@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Listowie, gabinet kosmetyczny w Krakowie</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Zabiegi na twarz z rozmarynem, miodem i olejami. Wejdź do szklarni, wybierz zabieg i zarezerwuj wizytę w Krakowie.">
+  <meta name="theme-color" content="#070d0a">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="stylesheet" href="/fonts/ysabeau.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <div class="plan" aria-hidden="true"><canvas id="scena"></canvas></div>
+
+  <header class="top">
+    <a href="#start" class="logo"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#lisc"/></svg>Listowie</a>
+    <nav class="nav" id="nav" aria-label="Główna">
+      <a href="#wizyta">Jak pracujemy</a>
+      <a href="#zabiegi">Zabiegi i ceny</a>
+      <a href="#gabinet">Gabinet</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="tylko-m" href="#rezerwacja">Umów wizytę</a>
+    </nav>
+    <a class="btn btn-s" href="#rezerwacja">Umów wizytę</a>
+    <button class="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+  </header>
+
+  <main id="tresc">
+    <section class="hero" id="start" data-kadr="start">
+      <div class="hero-txt">
+        <h1>Wejdź między liście</h1>
+        <p>Zabiegi na twarz z rozmarynem, miodem i olejami. Gabinet kosmetyczny w Krakowie.</p>
+        <div class="akcje">
+          <a class="btn" href="#rezerwacja">Umów wizytę</a>
+          <a class="link" href="#zabiegi">Zobacz zabiegi i ceny</a>
+        </div>
+      </div>
+    </section>
+
+    <div id="wizyta">
+      <section class="krok" data-kadr="rozmowa"><div><span class="meta">Pierwsze 10 minut</span><h2>Najpierw oglądamy skórę</h2><p>Pytamy o alergie, leki i to, czego używasz w domu. Jeśli wybrany zabieg nie pasuje, proponujemy inny.</p></div></section>
+      <section class="krok" data-kadr="zabieg"><div><span class="meta">Od 30 do 60 minut</span><h2>Potem odmierzamy olejek</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p></div></section>
+      <section class="krok" data-kadr="zalecenia"><div><span class="meta">Ostatnie 5 minut</span><h2>Kropla wystarcza na długo</h2><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Do domu dostajesz kartkę z zaleceniami na tydzień.</p></div></section>
+    </div>
+
+    <section class="zabiegi" id="zabiegi" data-kadr="oferta">
+      <div class="zab-l">
+        <h2>Zabiegi i ceny</h2>
+        <div class="lista" role="radiogroup" aria-label="Wybierz zabieg" data-lista></div>
+      </div>
+      <div class="zab-p">
+        <div class="chwyt" data-chwyt></div>
+        <div class="zab-opis" aria-live="polite"><p data-opis></p><button class="btn" type="button" data-umow>Umów ten zabieg</button></div>
+      </div>
+    </section>
+
+    <section class="gabinet" id="gabinet">
+      <img src="/img/pokoj-1800.webp" alt="Pokój zabiegowy z łóżkiem, drewnianym sufitem i jasnymi zasłonami" width="1800" height="1555" loading="lazy">
+      <div>
+        <h2>Jeden pokój, jedna osoba naraz</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+      </div>
+    </section>
+
+    <section class="rez" id="rezerwacja" data-kadr="woda">
+      <div class="rez-in">
+      <h2>Umów wizytę</h2>
+      <form class="rez-form" data-rezerwacja novalidate>
+        <div class="rez-pola">
+          <fieldset><legend>1. Zabieg</legend><div class="opcje" data-zabiegi></div><p class="blad" data-blad="zabieg" role="alert"></p></fieldset>
+          <fieldset><legend>2. Dzień</legend><div class="dni" data-dni></div><p class="blad" data-blad="dzien" role="alert"></p></fieldset>
+          <fieldset><legend>3. Godzina</legend><div class="godziny" data-godziny aria-live="polite"></div><p class="blad" data-blad="godzina" role="alert"></p></fieldset>
+          <fieldset><legend>4. Twoje dane</legend>
+            <div class="dane">
+              <div><label for="imie">Imię</label><input id="imie" name="imie" autocomplete="given-name" aria-describedby="b-imie"><p class="blad" id="b-imie" data-blad="imie" role="alert"></p></div>
+              <div><label for="telefon">Telefon</label><input id="telefon" name="telefon" type="tel" inputmode="tel" autocomplete="tel" aria-describedby="b-tel"><p class="blad" id="b-tel" data-blad="telefon" role="alert"></p></div>
+            </div>
+          </fieldset>
+        </div>
+        <aside class="suma" aria-label="Podsumowanie">
+          <h3>Twoja wizyta</h3>
+          <dl>
+            <div><dt>Zabieg</dt><dd data-s="zabieg"></dd></div>
+            <div><dt>Dzień</dt><dd data-s="dzien"></dd></div>
+            <div><dt>Godzina</dt><dd data-s="godzina"></dd></div>
+            <div class="cena"><dt>Do zapłaty na miejscu</dt><dd data-s="cena"></dd></div>
+          </dl>
+          <button class="btn" type="submit">Zarezerwuj termin</button>
+        </aside>
+      </form>
+      <div class="ok" data-ok tabindex="-1" hidden>
+        <h3>Termin wybrany</h3>
+        <p data-ok-tekst></p>
+        <p class="meta">To wersja demonstracyjna, więc rezerwacja nie trafiła do żadnego gabinetu.</p>
+        <div class="akcje"><a class="btn" data-ics download="wizyta-listowie.ics">Dodaj do kalendarza</a><button class="link" type="button" data-nowa>Wybierz inny termin</button></div>
+      </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="stopka" id="kontakt">
+    <div class="stopka-g">
+      <div><h2>Kontakt</h2><p class="status" data-status></p></div>
+      <div><h3>Adres</h3><p>ul. Przykładowa 12<br>30-000 Kraków</p></div>
+      <div><h3>Telefon i e-mail</h3><p><a href="tel:+48000000000">000 000 000</a><br><a href="mailto:kontakt@listowie.example">kontakt@listowie.example</a></p></div>
+      <div><h3>Godziny</h3><dl class="godz"><div><dt>pon. do pt.</dt><dd>9:00 do 19:00</dd></div><div><dt>sobota</dt><dd>9:00 do 14:00</dd></div><div><dt>niedziela</dt><dd>zamknięte</dd></div></dl></div>
+    </div>
+    <div class="stopka-d"><p>Projekt demonstracyjny, gabinet jest zmyślony. Zdjęcie: Paradisus Bali (CC BY-SA 4.0). Modele roślin: Poly Haven (CC0).</p><a href="/demo-nieoficjalne-Listowie">Porównaj wersje strony</a></div>
+  </footer>
+
+  <svg hidden><symbol id="lisc" viewBox="0 0 24 24"><path d="M4 20C2.5 10 8.500 4 21 3c.5 11-6 18-14.500 16.200" fill="currentColor"/><path d="M4 21 15 9" fill="none" stroke="var(--tlo)" stroke-width="1.500" stroke-linecap="round"/></symbol></svg>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
