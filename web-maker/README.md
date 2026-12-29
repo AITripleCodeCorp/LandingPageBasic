@@ -8,7 +8,7 @@ z wyborem wersji wyglądu, bez linków do innych salonów.
 | `/demo-nieoficjalne-ThaiOrganic` | Thai Organic, Tarnów (prawdziwa firma) | `1-ogolna`, `2-jak-mocno`, `3-cztery-kobido`, `4-fala` |
 | `/demo-nieoficjalne-Greentar` | Greentar Ogrody, Koszyce Wielkie (prawdziwa firma) | `1-ogolna`, `2-abonament`, `3-krok-po-kroku`, `4-podlewanie` |
 | `/demo-nieoficjalne-Awin` | Awin, Tarnów (prawdziwa firma) | `1-ogolna`, `2-wybierz-front`, `3-dobry-uklad`, `4-montaz` |
-| `/demo-nieoficjalne-Gardens` | Gardens, Dąbrowa Tarnowska (prawdziwa firma) | `1-ogolna`, `2-kosztorys`, `3-pod-trawa`, `4-z-rolki` |
+| `/demo-nieoficjalne-Gardens` | Gardens, Dąbrowa Tarnowska (prawdziwa firma) | `1-klasyczna`, `2-realizacje`, `3-przed-i-po`, `4-ogolna` |
 | `/demo-nieoficjalne-RemArt` | Rem-Art, Tarnów (prawdziwa firma) | `1-ogolna`, `2-plytki`, `3-caly-dom`, `4-natrysk` |
 | `/demo-nieoficjalne-MKOgrody` | M.K Ogrody, Tarnów (prawdziwa firma) | `1-ogolna`, `2-od-switu`, `3-zielnik`, `4-kosimy` |
 | `/demo-nieoficjalne-DekarzZachara` | Usługi Dekarskie Michał Zachara, Mokrzyska (prawdziwa firma) | `1-ogolna`, `2-wybierz-dach`, `3-warstwy`, `4-dachowka` |
@@ -155,8 +155,10 @@ Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.
 
 ## Gardens
 
-- Dane i maszyny: `src/firmy/gardens.js`, przekrój ogrodu i miejsca przycisków (`PUNKTY`): `src/firmy/gardens-przekroj.js`
-- `2-kosztorys`: prace z powierzchnią są w `METRY`, lista otwiera się w poczcie klienta, strona niczego sama nie wysyła
+- Wyjątek: wspólny szablon jest tu czwarty (`4-ogolna`). Jego dane są w `src/firmy/gardens.js`, a rysunek w `src/firmy/gardens-przekroj.js`
+- Wersje 1, 2 i 3: teksty w `src/gardens/dane.js`, albumy w `src/gardens/albumy.js`, galeria, suwak, kontakt i stopka w `src/gardens/wspolne.js`
+- Zdjęcia: `public/img/gardens/foto`, nazwa to `<id albumu>-<numer>`. Pary do suwaków kończą się na `-przed` i `-po`
+- Formularz niczego nie wysyła
 
 ## Rem-Art
 

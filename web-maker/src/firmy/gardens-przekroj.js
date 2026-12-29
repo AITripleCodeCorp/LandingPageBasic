@@ -1,14 +1,6 @@
-// Przekrój przez ogród w SVG (1600 × 1000). Miejsca przycisków są w PUNKTY.
+// Przekrój przez ogród w SVG (1600 × 1000).
 const los = (i) => { const x = Math.sin(i * 63.3 + 8) * 43758.5; return x - Math.floor(x) }
 const TRAWNIK = 430
-export const PUNKTY = {
-  fundamenty: { x: 236, y: 640, nazwa: 'Izolacja fundamentów', opis: 'Ocieplamy ściany pod ziemią i od razu układamy przy nich odwodnienie.' },
-  taras: { x: 455, y: 510, nazwa: 'Podbudowa tarasu', opis: 'Pod kostką, kamieniem albo drewnem musi być utwardzony grunt. Inaczej taras się zapadnie.' },
-  nawadnianie: { x: 730, y: 520, nazwa: 'Nawadnianie', opis: 'Rury chowamy pod trawą. Zraszacze wysuwają się same, gdy system podlewa.' },
-  krety: { x: 905, y: 590, nazwa: 'Siatka przeciw kretom', opis: 'Kładziemy ją pod trawnikiem. Kret zostaje na dole, a trawa jest równa.' },
-  odwodnienie: { x: 1075, y: 765, nazwa: 'Odwodnienie', opis: 'Rura w żwirze zbiera nadmiar wody i odprowadza ją z ogrodu.' },
-  skarpa: { x: 1322, y: 372, nazwa: 'Geokrata na skarpie', opis: 'Plastikowa kratka trzyma ziemię na pochyłym terenie. Rośliny szybko ją zakrywają.' },
-}
 const trawa = (x0, x1, f, nr) => Array.from({ length: Math.round((x1 - x0) / 7) }, (_, i) => { const x = x0 + i * 7 + los(i + nr) * 5, h = 16 + los(i * 3 + nr) * 17, y = f(x); return `<path d="M${x.toFixed(1)} ${y + 3}l${((los(i * 7 + nr) - .5) * 13).toFixed(1)} ${-h.toFixed(1)} 5 ${h.toFixed(1)}Z"/>` }).join('')
 const krzak = (x, y, r, a, b) => `<g transform="translate(${x} ${y})"><path d="M${-r} 0a${r * .6} ${r * .6} 0 0 1 ${r * .3} ${-r * .9} ${r * .75} ${r * .75} 0 0 1 ${r * 1.35} ${-r * .05} ${r * .6} ${r * .6} 0 0 1 ${r * .35} ${r * .95}Z" fill="${a}"/>${Array.from({ length: 11 }, (_, i) => `<circle cx="${(los(i + x) - .5) * r * 1.5}" cy="${-r * .2 - los(i * 5 + x) * r * .95}" r="${r * .11}" fill="${b}"/>`).join('')}</g>`
 export const skarpa = (x) => TRAWNIK - Math.max(0, Math.min(1, (x - 1190) / 300)) ** 1 * 190

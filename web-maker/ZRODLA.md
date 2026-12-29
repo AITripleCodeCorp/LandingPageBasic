@@ -49,8 +49,12 @@ Bez zdjęć. Meble i pokój to własne rysunki i modele 3D, a obrazki w `img/meb
 ## Zielony Serwis
 Bez zdjęć. Ogród, rośliny i planeta to własne rysunki SVG i canvas, nie realizacje firmy. Fonty Caveat, Albert Sans, Baloo 2 i Syne: Google Fonts, licencja OFL.
 
-## Thai Organic, Greentar, Awin, Gardens, Rem-Art, M.K Ogrody, Michał Zachara, FilBud
+## Thai Organic, Greentar, Awin, Rem-Art, M.K Ogrody, Michał Zachara, FilBud
 Bez zdjęć. Wszystkie ilustracje i animacje to własne rysunki SVG, canvas i modele 3D, a obrazki w `img/greentar` i `img/zachara` są z nich wygenerowane. To nie są realizacje firm. Fonty (te same pliki co u innych firm): Google Fonts i Vercel, licencja OFL.
+
+## Gardens
+Zdjęcia w `public/img/gardens/foto` pobrane 29.12.2026 z ogrody-gardens.pl, a miniatury `film-*` z filmów firmy na YouTube (zmieniono rozmiar, kadr i format, pary `-przed` i `-po` są dopasowane do siebie). Użyte tylko w propozycji dla tej firmy. Przed wdrożeniem potrzebna jest zgoda, potwierdzenie praw i oryginały w większej rozdzielczości.
+Ogród w `4-ogolna` to własny rysunek SVG. Fonty: Google Fonts, licencja OFL.
 
 ## Piękna i Bestia
 Bez zdjęć. Psy, grzebień i drobiazgi to własne rysunki SVG. Font Rubik: Google Fonts, licencja OFL.
