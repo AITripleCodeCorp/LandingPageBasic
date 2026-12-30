@@ -28,9 +28,6 @@ Użyte tylko w propozycji dla tego gabinetu. `kobido` i `kamienie` to wycinki z 
 `natalia`: zdjęcie profilowe Natalii Rostek, użyte tylko w propozycji dla tego gabinetu (zmieniono format). Przed wdrożeniem potrzebne potwierdzenie praw.
 Rysunki w wersjach 2, 3 i 4 są własne, w SVG.
 
-## Renowacja mebli zabytkowych, Marcin Zając
-Bez zdjęć. Komoda, warstwy drewna i szkatułka to własne rysunki SVG, nie prace pracowni. Fonty Bitter, Archivo i Alegreya: Google Fonts, licencja OFL.
-
 ## Coś Słodkiego
 Bez zdjęć. Torty i mapa to własne rysunki SVG, nie prace pracowni. Fonty Unbounded, Bodoni Moda i Epilogue: Google Fonts, licencja OFL.
 
@@ -93,6 +90,26 @@ Zdjęcia w `public/img/filbud`, pobrane 30.12.2026 z profilu firmy na Facebooku 
 - `pasy`, `pasy-szeroko`: FilBud, zdjęcie firmy, https://www.facebook.com/p/FilBud-Wyko%C5%84czenia-wn%C4%99trz-100039501086019/
 - `kamien`, `kamien-tel`: FilBud, zdjęcie firmy, https://www.facebook.com/p/FilBud-Wyko%C5%84czenia-wn%C4%99trz-100039501086019/
 - `krata`, `krata-sciana`, `jodelka`: FilBud, zdjęcie firmy, https://www.facebook.com/p/FilBud-Wyko%C5%84czenia-wn%C4%99trz-100039501086019/
+
+## Renowacja mebli zabytkowych, Marcin Zając
+Zdjęcia w `public/img/zajac`, pobrane 30.12.2026 (zmieniono kadr i format). Zdjęcia mebli są z profilu pracowni na Facebooku, użyte tylko w tej propozycji, przed wdrożeniem potrzebna jest zgoda. Pozostałe są poglądowe. Fonty Cormorant Garamond, Mulish, Source Serif 4, Courier Prime, Bodoni Moda i Jost: Google Fonts, licencja OFL.
+- `blat-pekniety`: Marcin Zając, zdjęcie firmy, https://www.facebook.com/p/Renowacja-mebli-zabytkowych-Marcin-Zaj%C4%85c-100091445418711/
+- `caly-po`: Marcin Zając, zdjęcie firmy, https://www.facebook.com/p/Renowacja-mebli-zabytkowych-Marcin-Zaj%C4%85c-100091445418711/
+- `caly-przed`: Marcin Zając, zdjęcie firmy, https://www.facebook.com/p/Renowacja-mebli-zabytkowych-Marcin-Zaj%C4%85c-100091445418711/
+- `bok-po`: Marcin Zając, zdjęcie firmy, https://www.facebook.com/p/Renowacja-mebli-zabytkowych-Marcin-Zaj%C4%85c-100091445418711/
+- `bok-przed`: Marcin Zając, zdjęcie firmy, https://www.facebook.com/p/Renowacja-mebli-zabytkowych-Marcin-Zaj%C4%85c-100091445418711/
+- `dwie-szafki`, `szafka-prawa`: Marcin Zając, zdjęcie firmy, https://www.facebook.com/p/Renowacja-mebli-zabytkowych-Marcin-Zaj%C4%85c-100091445418711/
+- `naroznik`: Marcin Zając, zdjęcie firmy, https://www.facebook.com/p/Renowacja-mebli-zabytkowych-Marcin-Zaj%C4%85c-100091445418711/
+- `stolik`, `blat-polysk`: Marcin Zając, zdjęcie firmy, https://www.facebook.com/p/Renowacja-mebli-zabytkowych-Marcin-Zaj%C4%85c-100091445418711/
+- `otwarta`: Marcin Zając, zdjęcie firmy, https://www.facebook.com/p/Renowacja-mebli-zabytkowych-Marcin-Zaj%C4%85c-100091445418711/
+- `warsztat`, `warsztat-kwadrat`: Marcin Zając, zdjęcie firmy, https://www.facebook.com/p/Renowacja-mebli-zabytkowych-Marcin-Zaj%C4%85c-100091445418711/
+- `komplet`: Marcin Zając, zdjęcie firmy, https://www.facebook.com/p/Renowacja-mebli-zabytkowych-Marcin-Zaj%C4%85c-100091445418711/
+- `wnetrze`: Marcin Zając, zdjęcie firmy, https://www.facebook.com/p/Renowacja-mebli-zabytkowych-Marcin-Zaj%C4%85c-100091445418711/
+- `znak`: Marcin Zając, zdjęcie firmy, https://www.facebook.com/p/Renowacja-mebli-zabytkowych-Marcin-Zaj%C4%85c-100091445418711/
+- `dluta`: User:FA2010, Public domain, https://commons.wikimedia.org/wiki/File:Werkzeug_des_Holzschnitzers_KGM.jpg
+- `forniry`: 總統府, CC BY 2.0, https://commons.wikimedia.org/wiki/File:10.30_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C%E5%8F%B0%E5%8C%97%E5%B8%82%E5%AE%A4%E5%85%A7%E8%A8%AD%E8%A8%88%E8%A3%9D%E4%BF%AE%E5%95%86%E6%A5%AD%E5%90%8C%E6%A5%AD%E5%85%AC%E6%9C%8350%E5%91%A8%E5%B9%B4%E6%9C%83%E6%85%B6%E3%80%8D_(48984264238).jpg
+- `rzezba`, `rzezba-dlonie`: Etan J. Tal, CC BY 3.0, https://commons.wikimedia.org/wiki/File:FurnitureConservation2.jpg
+- `szelak`: Nuberger13 at en.wikipedia, Public domain, https://commons.wikimedia.org/wiki/File:Shellac_flakes_closeup.JPG
 
 ## Modele 3D
 - calathea_orbifolia_01, anthurium_botany_01, fern_02: Poly Haven, CC0, https://polyhaven.com

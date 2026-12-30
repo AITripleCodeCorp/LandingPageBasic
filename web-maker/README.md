@@ -13,7 +13,7 @@ z wyborem wersji wyglądu, bez linków do innych salonów.
 | `/demo-nieoficjalne-MKOgrody` | M.K Ogrody, Tarnów (prawdziwa firma) | `1-ogolna`, `2-od-switu`, `3-zielnik`, `4-kosimy` |
 | `/demo-nieoficjalne-DekarzZachara` | Usługi Dekarskie Michał Zachara, Mokrzyska (prawdziwa firma) | `1-ogolna`, `2-kalenica`, `3-z-gory-na-dol`, `4-ulica` |
 | `/demo-nieoficjalne-FilBud` | FilBud, Koszyce Małe (prawdziwa firma) | `1-ogolna`, `2-pod-klucz`, `3-wzornik`, `4-wlacz-swiatlo` |
-| `/demo-nieoficjalne-RenowacjaMebliZajac` | Renowacja mebli zabytkowych, Marcin Zając, Tarnów (prawdziwa firma) | `1-ogolna`, `2-napraw-komode`, `3-cztery-warstwy`, `4-szkatulka` |
+| `/demo-nieoficjalne-RenowacjaMebliZajac` | Renowacja mebli zabytkowych, Marcin Zając, Tarnów (prawdziwa firma) | `1-ogolna`, `2-politura`, `3-karta-mebla`, `4-wystawa` |
 | `/demo-nieoficjalne-Drewalt` | Drewalt, Tarnów (prawdziwa firma) | `1-ogolna`, `2-belka-po-belce`, `3-plan-dzialki`, `4-kazda-pogoda` |
 | `/demo-nieoficjalne-Meblarnia` | Meblarnia, Niedomice (prawdziwa firma) | `1-ogolna`, `2-scianka`, `3-jedna-linia`, `4-na-wymiar` |
 | `/demo-nieoficjalne-MasazUBialeckiego` | Masaż u Bialeckiego, Tarnów (prawdziwy gabinet) | `1-ogolna`, `2-spokojna-zielen`, `3-cieply-wieczor`, `4-kobalt` |
@@ -93,10 +93,11 @@ Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.
 
 ## Renowacja mebli zabytkowych, Marcin Zając
 
-- Dane: `src/firmy/zajac.js`, rysunki mebli i słojów: `src/firmy/zajac-meble.js`
-- `2-napraw-komode`: przyciski dokładają klasy `po-…`, a `style.css` mówi, co wtedy widać
-- `3-cztery-warstwy`: faktury warstw są w `FAKTURA`, te same w rzucie z góry i w przekroju
-- `4-szkatulka`: przegródki są w tablicy `W`, wieko otwiera klasa `zamknieta`
+- Dane: `src/firmy/zajac.js`. Zdjęcia mebli są z profilu pracowni, poglądowe (forniry, rzeźba, dłuta, szelak) mają to w podpisie
+- `bok-przed` i `bok-po` to ten sam kadr co do słoja, więc nie przycinaj ich osobno
+- `2-politura`: zdjęcie obok listy usług zmienia się razem z grupą, bez JS każda grupa ma swoje
+- `3-karta-mebla`: miejsca znaczników są w HTML (`--x`, `--y`), linie do opisów liczy `linie()`. Karta na dole składa tylko treść maila, nic nie wysyła
+- `4-wystawa`: ramy to klasy `czarna`, `drewno` i `cienka`, a kolor ściany zmienna `--sciana`
 
 ## Coś Słodkiego
 

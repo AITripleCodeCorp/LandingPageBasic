@@ -61,10 +61,6 @@ main { padding: 0 var(--bok) 64px; }
 .p1 { --t: #b9dcf0; --th: #a6cfe6; --c: #16233b; --c2: #2b3d5c; --f: Rubik, sans-serif; } .p1 h2, .p1 .nr { font-weight: 800; }
 .p2 { --t: #8f1d33; --th: #7d172b; --c: #f0c25a; --c2: #ffe3d2; --f: Fraunces, serif; }
 .p3 { --t: #f2c230; --th: #e6b622; --c: #1d3b33; --c2: #3a4a2f; --f: Lexend, sans-serif; }
-.z0 { --t: #e6dbc9; --th: #dbcdb6; --c: #4a2911; --c2: #5e4936; --f: 'Bricolage Grotesque', sans-serif; }
-.z1 { --t: #8fc9c0; --th: #7dbab0; --c: #221208; --c2: #33271e; --f: Bitter, serif; } .z1 h2, .z1 .nr { font-weight: 800; }
-.z2 { --t: #d3dba0; --th: #c5ce8c; --c: #22260e; --c2: #3b4120; --f: Archivo, sans-serif; } .z2 h2, .z2 .nr { font-weight: 700; }
-.z3 { --t: #35256b; --th: #2b1d5a; --c: #f0c25a; --c2: #e6dcf5; --f: Alegreya, serif; }
 .c0 { --t: #fbd9ca; --th: #f5c9b7; --c: #0a4a4c; --c2: #365a5b; --f: 'Bricolage Grotesque', sans-serif; }
 .c1 { --t: #ff9cc6; --th: #fb87b7; --c: #41062b; --c2: #5e1240; --f: Unbounded, sans-serif; } .c1 h2, .c1 .nr { font-weight: 700; }
 .c2 { --t: #c92616; --th: #b51f10; --c: #ffffff; --c2: #ffe9e5; --f: 'Bodoni Moda', serif; }
@@ -113,14 +109,6 @@ main { padding: 0 var(--bok) 64px; }
 .o1 { --t: #ffcb3d; --th: #f7be22; --c: #14241b; --c2: #3a3a22; --f: Lexend, sans-serif; } .o1 h2, .o1 .nr { font-weight: 600; }
 .o2 { --t: #1f4a38; --th: #285a45; --c: #f3d36b; --c2: #ffffff; --f: 'Brygada 1918', serif; }
 .o3 { --t: #a9e070; --th: #9bd45f; --c: #12290f; --c2: #2c4a25; --f: 'Sofia Sans Condensed', sans-serif; } .o3 h2, .o3 .nr { font-weight: 800; }
-.u0 { --t: #d6e3eb; --th: #c5d6e0; --c: #a63f1f; --c2: #55606a; --f: 'Bricolage Grotesque', sans-serif; }
-.u1 { --t: #ffc53a; --th: #f7b91f; --c: #191a1c; --c2: #3b3525; --f: Saira, sans-serif; } .u1 h2, .u1 .nr { font-weight: 700; }
-.u2 { --t: #1546a0; --th: #1b52b8; --c: #ffffff; --c2: #ffffff; --f: Overpass, sans-serif; } .u2 h2, .u2 .nr { font-weight: 800; }
-.u3 { --t: #a8421f; --th: #943818; --c: #ffffff; --c2: #ffffff; --f: 'Big Shoulders Display', sans-serif; } .u3 h2, .u3 .nr { font-weight: 800; }
-.f0 { --t: #dfe9ee; --th: #cfdde4; --c: #1d5fa8; --c2: #52616c; --f: 'Bricolage Grotesque', sans-serif; }
-.f1 { --t: #bfe3ea; --th: #abd6df; --c: #13282a; --c2: #33484a; --f: Rubik, sans-serif; } .f1 h2, .f1 .nr { font-weight: 700; }
-.f2 { --t: #d79a78; --th: #cd8c67; --c: #18242a; --c2: #34302c; --f: 'Albert Sans', sans-serif; } .f2 h2, .f2 .nr { font-weight: 700; }
-.f3 { --t: #ffd23f; --th: #f7c625; --c: #161b1a; --c2: #3a3520; --f: Archivo, sans-serif; } .f3 h2, .f3 .nr { font-weight: 800; }
 @media (max-width: 1200px) { .kafelki { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 1000px) {
   .salony a, .salon { grid-template-columns: 1fr; grid-template-rows: none; }
