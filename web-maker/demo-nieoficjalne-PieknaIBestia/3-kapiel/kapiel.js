@@ -315,8 +315,9 @@ export function kapiel(canvas, o) {
   }
   // Para: ślad jest czysty i powoli zachodzi, na jego brzegu zbierają się krople
   function liczPare(dt) {
-    prowadz(dt); const m = moc(), Rp = R * (auto ? 1.35 : 1), wolno = dt / 12
-    for (let y = 0; y < OH; y++) for (let x = 0; x < OW; x++) { const i = y * OW + x; Od[i] = Math.max(0, Od[i] - wolno); if (m > 0) { const d = Math.hypot(x * 12 + 6 - wsk.x, y * 12 + 6 - wsk.y) / Rp; if (d < 1) Od[i] = Math.min(1, Od[i] + (1 - d * d) * m * dt * 14) } }
+    // Automat jest szybszy niż klatki, więc wyciera cały odcinek od poprzedniego miejsca
+    const px = wsk.x, py = wsk.y, sam = !!auto; prowadz(dt); const m = moc(), Rp = R * (sam ? 1.35 : 1), wolno = dt / 12, ex = wsk.x - px, ey = wsk.y - py, e2 = ex * ex + ey * ey || 1
+    for (let y = 0; y < OH; y++) for (let x = 0; x < OW; x++) { const i = y * OW + x; Od[i] = Math.max(0, Od[i] - wolno); if (m > 0) { const X = x * 12 + 6, Y = y * 12 + 6, q = sam ? ogr(((X - px) * ex + (Y - py) * ey) / e2, 0, 1) : 1, d = Math.hypot(X - px - ex * q, Y - py - ey * q) / Rp; if (d < 1) Od[i] = sam ? Math.max(Od[i], Math.min(1, (1 - d * d) * 3)) : Math.min(1, Od[i] + (1 - d * d) * m * dt * 14) } }
     const v = Math.hypot(wsk.vx, wsk.vy); if (m > 0 && v > 60 && krople.length < (tel ? 70 : 150) && Math.random() < dt * (auto ? 30 : 16)) { const s = Math.random() < 0.5 ? -1 : 1; kropla(wsk.x - wsk.vy / v * Rp * 0.85 * s, wsk.y + wsk.vx / v * Rp * 0.85 * s + 6, (tel ? 0.75 : 1) * los(7.5, 2.4)) }
     ruchKropli(dt, 0); for (const k of krople) if (k.r > 3) { const i = (k.y / 12 | 0) * OW + (k.x / 12 | 0); if (i >= 0 && i < Od.length) Od[i] = Math.max(Od[i], 0.7) }
   }
