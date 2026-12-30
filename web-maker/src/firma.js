@@ -12,12 +12,16 @@ export const link = (t, href, k = '') => {
 }
 export const mapa = (adres) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(adres)}`
 
+/** Autorzy zdjęć na licencjach, które wymagają podpisu: [co widać, autor, adres zdjęcia, licencja, adres licencji] */
+export const autorzy = (lista) => `Autorzy zdjęć poglądowych: ${lista.map(([co, kto, adres, lic, licAdres]) => `${co}, <a href="${adres}" target="_blank" rel="noopener">${kto}</a>, <a href="${licAdres}" target="_blank" rel="noopener">${lic.replace(/ /g, '\u00a0').replace('-', '\u2060-\u2060')}</a>`).join('; ')}. Zmieniono kadr i\u00a0format.`
+
 /**
  * Wypełnia puste miejsca w HTML wersji 2, 3 i 4:
  * [data-cta] przycisk, [data-kontakt] adres, telefon i profile, [data-stopka] dopisek o propozycji.
  * Pola, których firma nie ma (telefon, godziny, adres), po prostu się nie pokazują.
+ * pasek: false pomija przycisk na dole ekranu telefonu, gdy numer jest już w nagłówku.
  */
-export function wspolne(f) {
+export function wspolne(f, { pasek = true } = {}) {
   const wstaw = (gdzie, html) => document.querySelectorAll(gdzie).forEach((el) => { el.innerHTML = html(el) })
   wstaw('[data-cta]', (el) => link(el.dataset.cta === 'krotko' ? f.cta.krotko : f.cta.tekst, f.cta.href, 'btn'))
   const rezerwacja = f.profile.filter(([, h]) => REZERWACJA.test(h))
@@ -28,8 +32,8 @@ export function wspolne(f) {
     ${f.uwaga ? `<p class="k-uwaga">${bezSierot(f.uwaga)}</p>` : ''}
     ${rezerwacja.length ? `<p class="k-przyciski">${rezerwacja.map(([t, h]) => link(t, h)).join('')}</p>` : ''}
     <ul class="k-linki">${[...(f.mapa ? [['Pokaż na mapie', f.mapa]] : []), ...f.profile.filter((p) => !rezerwacja.includes(p))].map(([t, h]) => `<li>${link(t, h)}</li>`).join('')}</ul>`)
-  wstaw('[data-stopka]', () => `<p>${bezSierot(f.stopka)}</p><a href="${f.strona}">Porównaj wersje strony</a>`)
-  document.body.insertAdjacentHTML('beforeend', `<div class="pasek-dol">${link(f.cta.tekst, f.cta.href, 'btn')}</div>`)
+  wstaw('[data-stopka]', () => `<p>${bezSierot(f.stopka)}</p><a href="${f.strona}">Porównaj wersje strony</a>${f.autorzy ? `<p class="autorzy">${autorzy(f.autorzy)}</p>` : ''}`)
+  if (pasek) document.body.insertAdjacentHTML('beforeend', `<div class="pasek-dol">${link(f.cta.tekst, f.cta.href, 'btn')}</div>`)
 }
 
 /** Kopiuje tekst i na chwilę zmienia napis na przycisku */

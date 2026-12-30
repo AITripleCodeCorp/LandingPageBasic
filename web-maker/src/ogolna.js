@@ -5,7 +5,7 @@
 import './ogolna.css'
 import './opinie.css'
 import { pasekOpinii } from './pasek-opinii.js'
-import { bezSierot, link } from './firma.js'
+import { autorzy, bezSierot, link } from './firma.js'
 
 const foto = (f, reszta = 'loading="lazy"') => f?.img ? `<img src="${import.meta.env.BASE_URL}img/${f.img}" alt="${f.alt}" ${reszta}>`
   : f?.svg ? `<div class="rysunek"${f.alt ? ` role="img" aria-label="${f.alt}"` : ' aria-hidden="true"'}>${f.svg}</div>` : ''
@@ -57,7 +57,7 @@ export function ogolna(s) {
       <div>${s.kontakt.godziny ? `<dl class="godziny">${lista(s.kontakt.godziny)}</dl>` : ''}${s.kontakt.uwaga ? `<p>${bezSierot(s.kontakt.uwaga)}</p>` : ''}</div>
     </section>
   </main>
-  <footer class="stopka"><p>${bezSierot(s.stopka)}</p><a href="${s.salon}">Porównaj wersje strony</a></footer>
+  <footer class="stopka"><p>${bezSierot(s.stopka)}</p><a href="${s.salon}">Porównaj wersje strony</a>${s.autorzy ? `<p class="autorzy">${autorzy(s.autorzy)}</p>` : ''}</footer>
   <div class="pasek">${cta}</div>`
   if (s.opinie) pasekOpinii(document.querySelector('#opinie'), s.opinie.lista)
 }

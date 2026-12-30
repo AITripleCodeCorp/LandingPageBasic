@@ -11,7 +11,7 @@ z wyborem wersji wyglądu, bez linków do innych salonów.
 | `/demo-nieoficjalne-Gardens` | Gardens, Dąbrowa Tarnowska (prawdziwa firma) | `1-klasyczna`, `2-realizacje`, `3-przed-i-po`, `4-ogolna` |
 | `/demo-nieoficjalne-RemArt` | Rem-Art, Tarnów (prawdziwa firma) | `1-ogolna`, `2-plytki`, `3-caly-dom`, `4-natrysk` |
 | `/demo-nieoficjalne-MKOgrody` | M.K Ogrody, Tarnów (prawdziwa firma) | `1-ogolna`, `2-od-switu`, `3-zielnik`, `4-kosimy` |
-| `/demo-nieoficjalne-DekarzZachara` | Usługi Dekarskie Michał Zachara, Mokrzyska (prawdziwa firma) | `1-ogolna`, `2-wybierz-dach`, `3-warstwy`, `4-dachowka` |
+| `/demo-nieoficjalne-DekarzZachara` | Usługi Dekarskie Michał Zachara, Mokrzyska (prawdziwa firma) | `1-ogolna`, `2-kalenica`, `3-z-gory-na-dol`, `4-ulica` |
 | `/demo-nieoficjalne-FilBud` | FilBud, Koszyce Małe (prawdziwa firma) | `1-ogolna`, `2-male-i-duze`, `3-kliknij-sciane`, `4-od-betonu` |
 | `/demo-nieoficjalne-RenowacjaMebliZajac` | Renowacja mebli zabytkowych, Marcin Zając, Tarnów (prawdziwa firma) | `1-ogolna`, `2-napraw-komode`, `3-cztery-warstwy`, `4-szkatulka` |
 | `/demo-nieoficjalne-Drewalt` | Drewalt, Tarnów (prawdziwa firma) | `1-ogolna`, `2-belka-po-belce`, `3-plan-dzialki`, `4-kazda-pogoda` |
@@ -55,6 +55,14 @@ stronie. Zamiast zdjęcia (`img`) można dać rysunek w polu `svg`. Zamiast ceny
 - folder wersji: tylko to, co jest wyjątkowe dla tej wersji
 
 Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.12.2026. Brakujących danych nie zgadujemy.
+
+## Firmy ze zdjęciami
+
+- `src/wybor.js` i `src/wybor.css`: strona wyboru z opisem, mocną stroną, kolorami i podglądem z komputera i telefonu. Firma podaje dane w `main.js` obok swojego `index.html`
+- Miniatury: `public/img/<firma>/podglad-N.webp` (1440x900) i `podglad-N-tel.webp` (390x844)
+- `src/strona.js` i `src/strona.css`: nagłówek z menu na telefonie, powiększanie zdjęć (`data-duze="podpis"`), twarde spacje w całym HTML (`typografia()`)
+- `autorzy` w danych firmy: podpisy zdjęć na licencjach CC, pokazują się w stopce
+- Zdjęcia poglądowe zawsze mają podpis, a sekcja z realizacjami ma tylko zdjęcia firmy
 
 ## Masaż u Bialeckiego
 
@@ -135,7 +143,7 @@ Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.
 ## Wersje z animacją
 
 - `src/ruch.js`: pętla animacji. Działa tylko, gdy scenę widać, ma przycisk zatrzymania i nie rusza się przy ograniczonym ruchu w systemie
-- Wersja 4 każdej firmy poniżej (od Thai Organic do FilBudu) opiera się na animacji
+- Wersje 4 firm Thai Organic, Greentar, Awin, Rem-Art i M.K Ogrody opierają się na animacji
 - `src/bryly-dodatki.js`: kule, plamy i elipsy do modeli 3D z `src/bryly.js`
 
 ## Thai Organic
@@ -173,8 +181,10 @@ Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.
 
 ## Usługi Dekarskie Michał Zachara
 
-- Dane: `src/firmy/zachara.js`, dom z dachem w 3D: `src/firmy/zachara-dom.js` (kształty, pokrycia i kolory w `KSZTALTY`, `POKRYCIA`, `KOLORY`)
-- `3-warstwy`: opisy warstw są w `WARSTWY`
+- Dane, usługi i autorzy zdjęć: `src/firmy/zachara.js`
+- `2-kalenica`: zdjęcia przy usługach są w `FOTO`
+- `3-z-gory-na-dol`: sekcje z `data-czesc` to przystanki paska części dachu, w tej samej kolejności co linki w `.czesci`
+- `4-ulica`: domy i teksty spraw są w `SPRAWY`
 
 ## FilBud
 

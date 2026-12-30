@@ -1,0 +1,34 @@
+/* Baza dla wersji ze zdjęciami (strona.js). Wszystko w warstwie, więc style wersji zawsze wygrywają.
+   Zmienne: --gora (wysokość nagłówka), --kont (szerokość treści), --menu-tlo i --menu-tusz (menu na telefonie). */
+@layer firma, strona;
+@layer strona {
+:root { --gora: 84px; --kont: 1240px; --bok: max(clamp(20px, 4vw, 48px), calc((100vw - var(--kont)) / 2)); --menu-tlo: var(--tlo); --menu-tusz: var(--tusz); }
+html { scroll-padding-top: calc(var(--gora) + 12px); }
+.gora { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 28px; height: var(--gora); padding-inline: var(--bok); }
+.znak { margin-right: auto; line-height: 1.15; text-decoration: none; }
+.menu { display: flex; gap: clamp(18px, 2vw, 32px); } .menu a { padding: 10px 0; font-size: 17px; text-decoration: none; } .menu a:hover { text-decoration: underline; }
+.menu-dol, .menu-p { display: none; }
+.tel { min-height: 48px; padding: 0 20px; gap: 10px; white-space: nowrap; } .tel svg { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; }
+.nr { white-space: nowrap; }
+.podpis { margin-top: 10px; font-size: 14px; line-height: 1.4; }
+img { background: color-mix(in srgb, currentColor 8%, transparent); }
+.autorzy { flex-basis: 100%; max-width: none !important; font-size: 13px; line-height: 1.6; }
+[data-duze] { display: block; width: 100%; cursor: zoom-in; } [data-duze] img { width: 100%; }
+
+.duze { width: 100vw; height: 100dvh; max-width: none; max-height: none; padding: 20px; border: 0; background: #111314f2; color: #fff; }
+.duze[open] { display: grid; grid-template: minmax(0, 1fr) auto / 1fr auto auto auto; gap: 16px 24px; align-items: center; } .duze::backdrop { background: none; }
+.duze figure { grid-column: 1 / -1; height: 100%; display: grid; grid-template-rows: minmax(0, 1fr) auto; gap: 12px; justify-items: center; pointer-events: none; } .duze img { width: 100%; height: 100%; object-fit: contain; background: none; }
+.duze figcaption { font-size: 17px; } .duze button { min-height: 48px; padding: 0 6px; text-decoration: underline; text-underline-offset: 5px; }
+
+@media (max-width: 900px) {
+  :root { --gora: 68px; }
+  .gora { gap: 10px; } .tel { width: 48px; padding: 0; } .tel span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .menu-p { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; min-width: 88px; padding: 0 14px; border: 1px solid currentColor; font-weight: 600; }
+  .menu { position: fixed; inset: 0; z-index: -1; flex-direction: column; gap: 0; padding: calc(var(--gora) + 20px) 20px 28px; overflow-y: auto; background: var(--menu-tlo); color: var(--menu-tusz); visibility: hidden; opacity: 0; transition: opacity .18s, visibility .18s; }
+  .menu > a { padding: 13px 0; font-size: 28px; line-height: 1.2; border-bottom: 1px solid var(--linia); }
+  .menu-dol { display: block; margin-top: auto; padding-top: 28px; } .menu-dol a { display: inline-block; font-size: 30px; font-weight: 600; }
+  .menu-otwarte .menu { visibility: visible; opacity: 1; } .menu-otwarte body { overflow: hidden; }
+  .duze[open] { grid-template-columns: 1fr 1fr 1fr; } .duze p { grid-column: 1 / -1; text-align: center; }
+}
+@media (prefers-reduced-motion: reduce) { .menu { transition: none; } }
+}

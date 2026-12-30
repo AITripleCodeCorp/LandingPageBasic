@@ -49,8 +49,8 @@ Bez zdjęć. Meble i pokój to własne rysunki i modele 3D, a obrazki w `img/meb
 ## Zielony Serwis
 Bez zdjęć. Ogród, rośliny i planeta to własne rysunki SVG i canvas, nie realizacje firmy. Fonty Caveat, Albert Sans, Baloo 2 i Syne: Google Fonts, licencja OFL.
 
-## Thai Organic, Greentar, Awin, Rem-Art, M.K Ogrody, Michał Zachara, FilBud
-Bez zdjęć. Wszystkie ilustracje i animacje to własne rysunki SVG, canvas i modele 3D, a obrazki w `img/greentar` i `img/zachara` są z nich wygenerowane. To nie są realizacje firm. Fonty (te same pliki co u innych firm): Google Fonts i Vercel, licencja OFL.
+## Thai Organic, Greentar, Awin, Rem-Art, M.K Ogrody, FilBud
+Bez zdjęć. Wszystkie ilustracje i animacje to własne rysunki SVG, canvas i modele 3D, a obrazki w `img/greentar` są z nich wygenerowane. To nie są realizacje firm. Fonty (te same pliki co u innych firm): Google Fonts i Vercel, licencja OFL.
 
 ## Gardens
 Zdjęcia w `public/img/gardens/foto` pobrane 29.12.2026 z ogrody-gardens.pl, a miniatury `film-*` z filmów firmy na YouTube (zmieniono rozmiar, kadr i format, pary `-przed` i `-po` są dopasowane do siebie). Użyte tylko w propozycji dla tej firmy. Przed wdrożeniem potrzebna jest zgoda, potwierdzenie praw i oryginały w większej rozdzielczości.
@@ -62,6 +62,22 @@ Bez zdjęć. Psy, grzebień i drobiazgi to własne rysunki SVG. Font Rubik: Goog
 ## Zdjęcie w `public/img/tryba`
 `dominika`: zdjęcie profilowe Dominiki Tryby-Doroż, użyte tylko w propozycji dla tego gabinetu (zmieniono format). Przed wdrożeniem potrzebne potwierdzenie praw.
 Narzędzia i kręgosłup w wersjach 2 i 3 to własne rysunki SVG.
+
+## Michał Zachara, dekarz
+Zdjęcia w `public/img/zachara`, pobrane 30.12.2026 (zmieniono kadr i format). Zdjęcia firmy użyte są tylko w tej propozycji i przed wdrożeniem potrzebna jest zgoda. Kadry ze zdjęć CC BY-SA zostają na tej samej licencji. Fonty Newsreader, Figtree, Sofia Sans, Zilla Slab i IBM Plex Sans: Google Fonts, licencja OFL.
+- `blacha-z-gory`: Michał Zachara, zdjęcie firmy, https://www.daibau.pl/wykonawca/uslugi_dekarskie_michal_zachara
+- `kalenica-i-komin`: Michał Zachara, zdjęcie firmy, https://www.daibau.pl/wykonawca/uslugi_dekarskie_michal_zachara
+- `wycinek`: Michał Zachara, zdjęcie firmy, https://www.daibau.pl/wykonawca/uslugi_dekarskie_michal_zachara
+- `lukarna`, `komin`: Michał Zachara, zdjęcie firmy, https://www.daibau.pl/wykonawca/uslugi_dekarskie_michal_zachara
+- `dekarz`, `dekarz-kwadrat`: Gerd Eichmann, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Kutn%C3%A1_Hora-58-Dachdecker-2012-gje.jpg
+- `swit`, `swit-tel`: Rowan Heuvel insolitus, CC0, https://commons.wikimedia.org/wiki/File:Brown_house_blue_roof_(Unsplash).jpg
+- `dwa-dachy`: Dietmar Rabich, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Bredevoort_(NL),_Koppelstraat_--_2018_--_1789.jpg
+- `laty`: Friedrich Haag, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Unfertige_Dinge_003_2022_10_26.jpg
+- `okna`: Masur, Public domain, https://commons.wikimedia.org/wiki/File:Roof_windows-modern.jpg
+- `plaski`: Dmitri Popov dmpop, CC0, https://commons.wikimedia.org/wiki/File:Straight_roof_edges_(Unsplash).jpg
+- `polamane`: W.carter, CC0, https://commons.wikimedia.org/wiki/File:Broken_red_roof_tiles_3.jpg
+- `rynna-okap`, `rynna-gora`: Friedrich Haag, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ruppertsberg_Obergasse_02_(zu)_054_2021_04_22.jpg
+- `wiezba`: Johannes Reimer, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Braunschweig_St._Aegidien_Dachstuhl_S%C3%BCdschiff.jpg
 
 ## Modele 3D
 - calathea_orbifolia_01, anthurium_botany_01, fern_02: Poly Haven, CC0, https://polyhaven.com
