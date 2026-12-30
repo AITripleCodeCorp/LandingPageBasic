@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>M.K Ogrody, napisz SMS-a o swoim ogrodzie</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Zaznacz, co zrobić w ogrodzie, i wyślij nam gotowego SMS-a. Ogrody w Tarnowie, 7 dni w tygodniu.">
+  <meta name="theme-color" content="#d8ec7c">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="stylesheet" href="/fonts/lexend.css">
+  <link rel="stylesheet" href="../../src/firma.css">
+  <link rel="stylesheet" href="../../src/strona.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="gora">
+    <a class="znak" href="#start"><b>M.K Ogrody</b> <small>Tarnów</small></a>
+    <nav class="menu" id="menu" aria-label="Główne">
+      <a href="#start">Napisz SMS-a</a><a href="#zdjecia">Nasze ogrody</a><a href="#opinie">Opinie</a><a href="#kontakt">Kontakt</a>
+      <div class="menu-dol"><a href="tel:+48535051119">535 051 119</a><p>Chłopska 26, Tarnów</p></div>
+    </nav>
+    <a class="btn tel" href="tel:+48535051119"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 2.8h2.6l1.9 4.3-2 1.9c1 2.3 2.7 4 5 5l1.9-2 4.3 1.9v2.7c0 1.2-1 2.1-2.2 2C9.4 18 4 12.6 3 5c-.1-1.2.8-2.2 2-2.2z"/></svg><span>535 051 119</span></a>
+    <button class="menu-p" type="button" data-menu aria-controls="menu" aria-expanded="false">Menu</button>
+  </header>
+  <main id="tresc">
+    <section class="start" id="start"><form><h1>Co zrobić w&nbsp;Twoim ogrodzie?</h1><p class="czynne" aria-live="polite"></p><fieldset class="co"><legend>Zaznacz jedno lub kilka</legend></fieldset><div class="dwa"><fieldset class="ile"><legend>Jak duży teren?</legend></fieldset><label class="gdzie">Gdzie?<input type="text" name="gdzie" maxlength="60" autocomplete="off" placeholder="np. Tarnów, Mościce"></label></div></form>
+      <div class="telefon"><img class="tlo" src="/img/mk/foto/brzozy.webp" alt="" width="1500" height="1125" fetchpriority="high"><p class="do">Do: M.K Ogrody, 535 051 119</p><p class="dymek" aria-live="polite"></p><p class="wyslij"><a class="btn" data-sms>Otwórz w&nbsp;SMS-ach</a><button type="button" data-kopiuj>Skopiuj treść</button></p><p class="info">Strona niczego nie wysyła. Wiadomość wyjdzie dopiero z&nbsp;Twojego telefonu.</p></div></section>
+    <section class="sekcja" id="zdjecia"><h2>Tak to wychodzi</h2><div class="siatka"></div></section>
+    <section class="opinie" id="opinie"><p class="ocena"><b>5,0</b>68 opinii w&nbsp;Google</p><div class="cytaty"></div></section>
+    <section class="kontakt" id="kontakt"><h2>Wolisz zadzwonić?</h2><div data-kontakt></div></section>
+  </main>
+  <footer class="stopka" data-stopka></footer>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

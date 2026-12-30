@@ -9,7 +9,7 @@ export const firma = {
   cta: { tekst: 'Zadzwoń do nas', krotko: '695 790 839', href: 'tel:+48695790839' },
   profile: [['ogrody.gardens@gmail.com', 'mailto:ogrody.gardens@gmail.com'], ['Instagram', 'https://www.instagram.com/gardens744/'], ['Facebook', 'https://www.facebook.com/Gardens-332119163501180/'], ['TikTok', 'https://www.tiktok.com/@gardens592']],
   uwaga: 'Pracujemy w Małopolsce i województwach sąsiednich. Przyjeżdżamy też do małych prac.',
-  stopka: 'Propozycja wyglądu strony, nie oficjalna strona firmy Gardens. Dane z ogrody-gardens.pl i Map Google, stan na 29.12.2026. Ogrody na stronie są narysowane, to nie są realizacje firmy.',
+  stopka: 'Propozycja wyglądu strony, nie oficjalna strona firmy Gardens. Teksty i zdjęcia z ogrody-gardens.pl, ocena z Map Google, stan na 29.12.2026.',
 }
 export const uslugi = {
   projekt: ['Projekt ogrodu', 'Koncepcję i kosztorys możesz zmieniać, aż będą pasować.'],

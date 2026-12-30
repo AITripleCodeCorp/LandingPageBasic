@@ -18,11 +18,10 @@ if (!bezRuchu) {
   s.style.setProperty('--x', '88%'); setTimeout(() => requestAnimationFrame(ruch), 500)
 }
 
-const MIES = { października: 'paź', czerwca: 'cze', kwietnia: 'kwi' }
-// Kadry z jednej kamery, daty odczytane ze zdjęć
-const KADRY = [[1, '29 października 2022', 'Pusta łąka przy nowym domu.'], [2, '23 czerwca 2023', 'Ciężki sprzęt i wylana płyta pod taras.'], [4, '1 kwietnia 2025', 'Taras gotowy, ziemia czeka.'], [3, '17 kwietnia 2025', 'Wyrównujemy teren.'], [5, '4 czerwca 2025', 'Trawnik rośnie pod okryciem.'], [6, '5 czerwca 2025', 'Okrycie zdjęte, trawa jest zielona.']]
+// Kadry z jednej kamery: numer zdjęcia, etap, opis. Równanie terenu to 17.04.2025, gotowy trawnik 5.06.2025, stąd siedem tygodni w tekście.
+const KADRY = [[1, 'Pusta łąka', 'Tak wyglądała działka przy nowym domu.'], [2, 'Podbudowa tarasu', 'Ciężki sprzęt i płyta, na której stanie taras.'], [4, 'Gotowy taras', 'Taras i ścieżka z płyt są już na miejscu.'], [3, 'Równanie ziemi', 'Przygotowujemy teren pod trawnik.'], [5, 'Trawnik pod osłoną', 'Trawa rośnie pod okryciem.'], [6, 'Zielony trawnik', 'Okrycie zdjęte, można wyjść na trawę.']]
 $('.kam-f').innerHTML = KADRY.map(([n, d, t]) => `<img src="${src('kamera-' + n)}" alt="${d}: ${t}" width="1500" height="714">`).join('')
-$('.kam-s ol').innerHTML = KADRY.map(([, d], i) => `<li><button data-k="${i}"><span>${d.split(' ')[0]} ${MIES[d.split(' ')[1]]} ${d.split(' ')[2]}</span></button></li>`).join('')
+$('.kam-s ol').innerHTML = KADRY.map(([, d], i) => `<li><button data-k="${i}" aria-label="${d}"><span>${d}</span></button></li>`).join('')
 let k = 0, zegar
 const kadr = (i) => {
   k = i

@@ -8,7 +8,7 @@ export const firma = {
   cta: { tekst: 'Zadzwoń do nas', krotko: '505 687 459', href: 'tel:+48505687459' },
   profile: [['greentar.biuro@gmail.com', 'mailto:greentar.biuro@gmail.com'], ['Facebook', 'https://www.facebook.com/ogrodygreentar']],
   uwaga: 'Pracujemy dla osób prywatnych, firm i instytucji.',
-  stopka: 'Propozycja wyglądu strony, nie oficjalna strona firmy Greentar. Dane z greentar.pl i Map Google, stan na 29.12.2026. Ogrody na stronie są narysowane, to nie są realizacje firmy.',
+  stopka: 'Propozycja wyglądu strony, nie oficjalna strona firmy Greentar. Dane z greentar.pl i Map Google, stan na 29.12.2026.',
 }
 export const uslugi = {
   projekt: ['Projektowanie ogrodów', 'Koncepcja rysowana odręcznie, dobór roślin, nawierzchni, oświetlenia i wody.'],

@@ -5,12 +5,12 @@ z wyborem wersji wyglądu, bez linków do innych salonów.
 
 | Adres | Salon | Wersje |
 | --- | --- | --- |
-| `/demo-nieoficjalne-ThaiOrganic` | Thai Organic, Tarnów (prawdziwa firma) | `1-ogolna`, `2-jak-mocno`, `3-cztery-kobido`, `4-fala` |
-| `/demo-nieoficjalne-Greentar` | Greentar Ogrody, Koszyce Wielkie (prawdziwa firma) | `1-ogolna`, `2-abonament`, `3-krok-po-kroku`, `4-podlewanie` |
-| `/demo-nieoficjalne-Awin` | Awin, Tarnów (prawdziwa firma) | `1-ogolna`, `2-wybierz-front`, `3-dobry-uklad`, `4-montaz` |
+| `/demo-nieoficjalne-ThaiOrganic` | Thai Organic, Tarnów (prawdziwa firma) | `1-klasyczna`, `2-zajrzyj-do-srodka`, `3-kobido`, `4-uloz-wizyte` |
+| `/demo-nieoficjalne-Greentar` | Greentar Ogrody, Koszyce Wielkie (prawdziwa firma) | `1-klasyczna`, `2-przed-i-po`, `3-deska-projektowa`, `4-caly-rok` |
+| `/demo-nieoficjalne-Awin` | Awin, Tarnów (prawdziwa firma) | `1-klasyczna`, `2-album-kuchni`, `3-zajrzyj-do-szafek`, `4-dobierz-kuchnie` |
 | `/demo-nieoficjalne-Gardens` | Gardens, Dąbrowa Tarnowska (prawdziwa firma) | `1-klasyczna`, `2-realizacje`, `3-przed-i-po`, `4-ogolna` |
-| `/demo-nieoficjalne-RemArt` | Rem-Art, Tarnów (prawdziwa firma) | `1-ogolna`, `2-plytki`, `3-caly-dom`, `4-natrysk` |
-| `/demo-nieoficjalne-MKOgrody` | M.K Ogrody, Tarnów (prawdziwa firma) | `1-ogolna`, `2-od-switu`, `3-zielnik`, `4-kosimy` |
+| `/demo-nieoficjalne-RemArt` | Rem-Art, Tarnów (prawdziwa firma) | `1-klasyczna`, `2-jedna-lazienka`, `3-trzy-lazienki`, `4-z-bliska` |
+| `/demo-nieoficjalne-MKOgrody` | M.K Ogrody, Tarnów (prawdziwa firma) | `1-klasyczna`, `2-od-ziemi-do-trawy`, `3-piec-na-piec`, `4-napisz-smsa` |
 | `/demo-nieoficjalne-DekarzZachara` | Usługi Dekarskie Michał Zachara, Mokrzyska (prawdziwa firma) | `1-ogolna`, `2-kalenica`, `3-z-gory-na-dol`, `4-ulica` |
 | `/demo-nieoficjalne-FilBud` | FilBud, Koszyce Małe (prawdziwa firma) | `1-ogolna`, `2-pod-klucz`, `3-wzornik`, `4-wlacz-swiatlo` |
 | `/demo-nieoficjalne-RenowacjaMebliZajac` | Renowacja mebli zabytkowych, Marcin Zając, Tarnów (prawdziwa firma) | `1-ogolna`, `2-politura`, `3-karta-mebla`, `4-wystawa` |
@@ -144,41 +144,37 @@ Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.
 ## Wersje z animacją
 
 - `src/ruch.js`: pętla animacji. Działa tylko, gdy scenę widać, ma przycisk zatrzymania i nie rusza się przy ograniczonym ruchu w systemie
-- Wersje 4 firm Thai Organic, Greentar, Awin, Rem-Art i M.K Ogrody opierają się na animacji
-- `src/bryly-dodatki.js`: kule, plamy i elipsy do modeli 3D z `src/bryly.js`
 
 ## Thai Organic
 
-- Dane i cennik: `src/firmy/thai.js`. Ceny są regularne, bez chwilowych promocji z Booksy
-- Rysunki: `src/firmy/thai-rysunki.js`
+- Zabiegi, ceny i godziny: `src/thai/dane.js`, nagłówek i stopka: `src/thai/wspolne.js`, twarz do kobido: `src/thai/twarz.js`
 
 ## Greentar
 
-- Dane, etapy i pakiety: `src/firmy/greentar.js`, ogród w 3D: `src/firmy/greentar-ogrod.js`, rysunki: `src/firmy/greentar-rysunki.js`
-- `3-krok-po-kroku`: elementy ogrodu mają `kolej`, czyli numer etapu, w którym się pojawiają
+- Wersje: ogrody, projekty i podpisy w `src/greentar/dane.js`, zdjęcia w `public/img/greentar/foto`
+- `4-caly-rok`: miesiące, kolory i zdjęcia pakietów są w `SEZON`
 
 ## Awin
 
-- Dane, fronty i marki: `src/firmy/awin.js`, kuchnia w SVG: `src/firmy/awin-kuchnia.js`, w 3D: `src/firmy/awin-kuchnia3d.js`
-- `4-montaz`: przewijanie steruje etapem montażu
+- Wersje: kuchnie, kolory frontów i blatów oraz wnętrza szafek w `src/awin/dane.js`. Nazwa zdjęcia to `k<galeria na awin.pl>-<numer>`
 
 ## Gardens
 
-- Wyjątek: wspólny szablon jest tu czwarty (`4-ogolna`). Jego dane są w `src/firmy/gardens.js`, a rysunek w `src/firmy/gardens-przekroj.js`
+- Wspólny szablon jest tu czwarty (`4-ogolna`). Jego dane są w `src/firmy/gardens.js`, a zdjęcia w tym samym folderze co w wersjach 1, 2 i 3
 - Wersje 1, 2 i 3: teksty w `src/gardens/dane.js`, albumy w `src/gardens/albumy.js`, galeria, suwak, kontakt i stopka w `src/gardens/wspolne.js`
 - Zdjęcia: `public/img/gardens/foto`, nazwa to `<id albumu>-<numer>`. Pary do suwaków kończą się na `-przed` i `-po`
 - Formularz niczego nie wysyła
 
 ## Rem-Art
 
-- Dane: `src/firmy/remart.js`, łazienka z płytkami i dom w przekroju: `src/firmy/remart-rysunki.js`
-- `4-natrysk`: kolory farby są w `FARBY`
+- Wersje: realizacje i podpisy w `src/remart/dane.js`
+- `4-z-bliska`: punkty na zdjęciach są w `ZDJ` w procentach, po zmianie kadru trzeba je poprawić
 
 ## M.K Ogrody
 
+- Wersje: prace, zdjęcia i cytaty z opinii w `src/mk/dane.js`
+- `4-napisz-smsa`: strona tylko otwiera gotowego SMS-a, niczego nie wysyła
 - Dane i godziny (`OTWARTE`, w minutach): `src/firmy/mk.js`. Firma nie ma strony, zakres prac pochodzi z opinii klientów, więc trzeba go z nią potwierdzić
-- Rośliny i ogród: `src/firmy/mk-rysunki.js`
-- `2-od-switu`: kolory nieba i ziemi są w `PORY`, a suwak startuje od aktualnej godziny w Polsce
 
 ## Usługi Dekarskie Michał Zachara
 

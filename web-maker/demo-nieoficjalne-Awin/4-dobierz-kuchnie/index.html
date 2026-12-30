@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Awin, dobierz kuchnię</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Wybierz kolor frontów i blat, a pokażemy kuchnie, które już tak zrobiliśmy. Tarnów.">
+  <meta name="theme-color" content="#2f2350">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="stylesheet" href="/fonts/familjen.css">
+  <link rel="stylesheet" href="../../src/firma.css">
+  <link rel="stylesheet" href="../../src/strona.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="gora">
+    <a class="znak" href="#start"><b>AWIN</b><i class="kropki" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></i></a>
+    <nav class="menu" id="menu" aria-label="Główne">
+      <a href="#start">Dobierz</a><a href="#wybor">Fronty i blaty</a><a href="#oferta">Oferta</a><a href="#kontakt">Kontakt</a>
+      <div class="menu-dol"><a href="tel:+48500194406">500 194 406</a><p>Starodąbrowska 39, Tarnów</p></div>
+    </nav>
+    <a class="btn tel" href="tel:+48500194406"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 2.8h2.6l1.9 4.3-2 1.9c1 2.3 2.7 4 5 5l1.9-2 4.3 1.9v2.7c0 1.2-1 2.1-2.2 2C9.4 18 4 12.6 3 5c-.1-1.2.8-2.2 2-2.2z"/></svg><span>500 194 406</span></a>
+    <button class="menu-p" type="button" data-menu aria-controls="menu" aria-expanded="false">Menu</button>
+  </header>
+  <main id="tresc">
+    <section class="start" id="start"><form class="ster"><h1>Jaka ma być Twoja kuchnia?</h1><fieldset class="fronty"><legend>Fronty</legend></fieldset><fieldset class="blaty"><legend>Blat</legend></fieldset><p class="wynik" aria-live="polite"></p></form><div class="podglad"></div></section>
+    <section class="sekcja wybor" id="wybor"><h2>To dopiero początek wyboru</h2><div><h3>Rodzaje frontów</h3><ul class="l-fronty"></ul></div><div><h3>Blaty</h3><ul class="l-blaty"></ul></div><div><h3>Marki sprzętu AGD</h3><ul class="l-marki"></ul></div></section>
+    <section class="sekcja oferta" id="oferta"><h2>Od pomiaru do montażu</h2><ol></ol></section>
+    <section class="kontakt" id="kontakt"><h2>Porozmawiajmy o tej kuchni</h2><div data-kontakt></div></section>
+  </main>
+  <footer class="stopka" data-stopka></footer>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

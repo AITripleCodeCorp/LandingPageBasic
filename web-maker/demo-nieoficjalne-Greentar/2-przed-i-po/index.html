@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Greentar Ogrody, zobacz, jak powstaje ogród</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Przesuń suwak i zobacz pięć ogrodów od starego trawnika do gotowej zieleni. Tarnów i okolice.">
+  <meta name="theme-color" content="#12261a">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="stylesheet" href="/fonts/schibsted.css">
+  <link rel="stylesheet" href="../../src/firma.css">
+  <link rel="stylesheet" href="../../src/strona.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="gora">
+    <a class="znak" href="#start"><b>Greentar</b> <small>Ogrody Rafał Wieczorek</small></a>
+    <nav class="menu" id="menu" aria-label="Główne">
+      <a href="#start">Ogrody</a><a href="#oferta">Oferta</a><a href="#etapy">Etapy</a><a href="#kontakt">Kontakt</a>
+      <div class="menu-dol"><a href="tel:+48505687459">505 687 459</a><p>Koszyce Wielkie koło Tarnowa</p></div>
+    </nav>
+    <a class="btn tel" href="tel:+48505687459"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 2.8h2.6l1.9 4.3-2 1.9c1 2.3 2.7 4 5 5l1.9-2 4.3 1.9v2.7c0 1.2-1 2.1-2.2 2C9.4 18 4 12.6 3 5c-.1-1.2.8-2.2 2-2.2z"/></svg><span>505 687 459</span></a>
+    <button class="menu-p" type="button" data-menu aria-controls="menu" aria-expanded="false">Menu</button>
+  </header>
+  <main id="tresc">
+    <section class="start" id="start"><div class="naglowek"><h1>Przesuń i&nbsp;zobacz, jak rośnie ogród</h1><div class="ktory" role="group" aria-label="Wybierz ogród"></div></div>
+      <div class="ekran"><div class="klatki"></div><p class="etap" aria-live="polite"><b></b><span></span></p></div>
+      <div class="suwak"><input type="range" min="0" value="0" step="1" aria-label="Etap prac"><div class="tasma"></div></div><p class="opis"></p></section>
+    <section class="sekcja jasna" id="oferta"><h2>Co możemy zrobić u&nbsp;Ciebie</h2><div class="karty"></div></section>
+    <section class="sekcja jasna etapy" id="etapy"><h2>Jak wygląda praca</h2><ol></ol></section>
+    <section class="kontakt" id="kontakt"><h2>Pokaż nam swój teren</h2><div data-kontakt></div></section>
+  </main>
+  <footer class="stopka" data-stopka></footer>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

@@ -1,9 +1,0 @@
-:root { --tlo: #fff; --tusz: #10281a; --akcent: #ffcf33; --na-akcencie: #10281a; --promien: 10px; }
-body { font-family: Epilogue, sans-serif; } h1, h2, h3 { font-weight: 800; line-height: .96; letter-spacing: -.05em; }
-.trawnik { position: relative; height: 100svh; min-height: 600px; overflow: hidden; background: #7d7434; color: #fff; } canvas { position: absolute; inset: 0; width: 100%; height: 100%; cursor: crosshair; }
-.napis { position: relative; width: min(46%, 760px); padding: 26px 0 0 var(--bok); pointer-events: none; } h1 { margin: clamp(28px, 9vh, 110px) 0 22px; font-size: clamp(58px, 7.4vw, 128px); } .napis p:last-child { font-size: 22px; font-weight: 600; max-width: 24ch; line-height: 1.35; }
-.ruch { position: absolute; left: var(--bok); bottom: 24px; padding: 10px 18px; border-radius: 10px; background: #10281a; color: #fff; font-weight: 600; }
-.system { display: grid; grid-template-columns: 1.3fr 1fr; gap: 24px clamp(32px, 6vw, 96px); align-items: end; padding: clamp(64px, 9vw, 136px) var(--bok); background: #ffcf33; } h2 { font-size: clamp(44px, 5.8vw, 96px); } .system p { font-size: 22px; line-height: 1.45; }
-.uslugi { padding: clamp(64px, 8vw, 120px) var(--bok); } .uslugi ul { margin-top: 40px; } .uslugi li { display: grid; grid-template-columns: 1fr 1fr; gap: 6px clamp(32px, 6vw, 96px); align-items: baseline; padding: 20px 0; border-top: 1px solid var(--linia); } .uslugi h3 { font-size: 28px; line-height: 1.1; letter-spacing: -.035em; }
-.kontakt { background: #227a36; color: #fff; }
-@media (max-width: 800px) { .trawnik { height: calc(100svh - 75px); min-height: 520px; } .napis { width: auto; padding: 18px 20px 0; } h1 { margin: 16px 0 14px; font-size: 15.4vw; } .napis p:last-child { font-size: 19px; } .ruch { bottom: 14px; } .system, .uslugi li { grid-template-columns: 1fr; } }

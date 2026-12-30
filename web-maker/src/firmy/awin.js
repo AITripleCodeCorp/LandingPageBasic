@@ -8,7 +8,7 @@ export const firma = {
   godziny: [['Poniedziałek do piątku', '9:00–17:00'], ['Sobota', '10:00–13:00']],
   cta: { tekst: 'Zadzwoń do nas', krotko: '500 194 406', href: 'tel:+48500194406' },
   profile: [['14 627 00 58', 'tel:+48146270058'], ['awin@awin.pl', 'mailto:awin@awin.pl'], ['Sklep z AGD', 'http://www.sklep.awin.pl']],
-  stopka: 'Propozycja wyglądu strony, nie oficjalna strona firmy Awin. Dane z awin.pl i Map Google, stan na 29.12.2026. Kuchnie na stronie są narysowane, to nie są realizacje firmy.',
+  stopka: 'Propozycja wyglądu strony, nie oficjalna strona firmy Awin. Dane z awin.pl i Map Google, stan na 29.12.2026.',
 }
 export const uslugi = {
   awin: ['Kuchnie Awin', 'Meble na wymiar, od pomiaru po montaż.'],

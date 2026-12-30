@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Greentar Ogrody, opieka przez cały rok</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Pięć pakietów pielęgnacji ogrodu, od wiosennych porządków po zimowe okrycia. Tarnów i okolice.">
+  <meta name="theme-color" content="#f7d154">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="stylesheet" href="/fonts/gabarito.css">
+  <link rel="stylesheet" href="../../src/firma.css">
+  <link rel="stylesheet" href="../../src/strona.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="gora">
+    <a class="znak" href="#start"><b>Greentar</b> <small>Ogrody Rafał Wieczorek</small></a>
+    <nav class="menu" id="menu" aria-label="Główne">
+      <a href="#kalendarz">Kalendarz</a><a href="#wiosna">Pakiety</a><a href="#uslugi">Poza abonamentem</a><a href="#kontakt">Kontakt</a>
+      <div class="menu-dol"><a href="tel:+48505687459">505 687 459</a><p>Koszyce Wielkie koło Tarnowa</p></div>
+    </nav>
+    <a class="btn tel" href="tel:+48505687459"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 2.8h2.6l1.9 4.3-2 1.9c1 2.3 2.7 4 5 5l1.9-2 4.3 1.9v2.7c0 1.2-1 2.1-2.2 2C9.4 18 4 12.6 3 5c-.1-1.2.8-2.2 2-2.2z"/></svg><span>505 687 459</span></a>
+    <button class="menu-p" type="button" data-menu aria-controls="menu" aria-expanded="false">Menu</button>
+  </header>
+  <main id="tresc">
+    <section class="start" id="start"><div><h1>Twój ogród w&nbsp;dobrych rękach cały rok</h1><p>Ogrodnik przyjeżdża na umówione wizyty, a&nbsp;Ty wybierasz pakiety, których potrzebujesz.</p></div><img src="/img/greentar/foto/opieka-10.webp" alt="Ogrodnik kosi równy trawnik" width="1083" height="650" fetchpriority="high"></section>
+    <section class="kalendarz" id="kalendarz" aria-label="Kalendarz pakietów"><div class="miesiace" aria-hidden="true"></div><div class="paski"></div><p>Miesiące są orientacyjne, bo decyduje pogoda.</p></section>
+    <div id="pakiety"></div>
+    <section class="sekcja" id="uslugi"><h2>Poza abonamentem</h2><div class="karty"></div></section>
+    <section class="kontakt" id="kontakt"><h2>Umów pierwszą wizytę</h2><div data-kontakt></div></section>
+  </main>
+  <footer class="stopka" data-stopka></footer>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

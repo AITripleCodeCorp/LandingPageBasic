@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Awin, zajrzyj do szafek</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Otwórz fronty i zobacz, co jest w środku naszych kuchni. Kuchnie na wymiar w Tarnowie.">
+  <meta name="theme-color" content="#dfe8ea">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="stylesheet" href="/fonts/wixmade.css">
+  <link rel="stylesheet" href="../../src/firma.css">
+  <link rel="stylesheet" href="../../src/strona.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="gora">
+    <a class="znak" href="#start"><b>AWIN</b><i class="kropki" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></i></a>
+    <nav class="menu" id="menu" aria-label="Główne">
+      <a href="#start">Szafki</a><a href="#kuchnie">Kuchnie</a><a href="#oferta">Oferta</a><a href="#kontakt">Kontakt</a>
+      <div class="menu-dol"><a href="tel:+48500194406">500 194 406</a><p>Starodąbrowska 39, Tarnów</p></div>
+    </nav>
+    <a class="btn tel" href="tel:+48500194406"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 2.8h2.6l1.9 4.3-2 1.9c1 2.3 2.7 4 5 5l1.9-2 4.3 1.9v2.7c0 1.2-1 2.1-2.2 2C9.4 18 4 12.6 3 5c-.1-1.2.8-2.2 2-2.2z"/></svg><span>500 194 406</span></a>
+    <button class="menu-p" type="button" data-menu aria-controls="menu" aria-expanded="false">Menu</button>
+  </header>
+  <main id="tresc">
+    <section class="start" id="start"><div class="naglowek"><h1>Zajrzyj do naszych szafek</h1><div class="ster"><fieldset><legend>Kolor frontów</legend></fieldset><button type="button" class="wszystkie" aria-pressed="false">Otwórz wszystkie</button></div></div><div class="zabudowa"></div></section>
+    <section class="sekcja" id="kuchnie"><h2>A&nbsp;tak wyglądają zamknięte</h2><div class="siatka"></div></section>
+    <section class="sekcja oferta" id="oferta"><h2>Kuchnia ze wszystkim</h2><ul></ul></section>
+    <section class="kontakt" id="kontakt"><h2>Zaprojektujmy Twoją</h2><div data-kontakt></div></section>
+  </main>
+  <footer class="stopka" data-stopka></footer>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

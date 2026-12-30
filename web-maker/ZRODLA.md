@@ -36,12 +36,17 @@ Bez zdjęć. Kwiaty, alejka i sklep to własne rysunki SVG, nie prace ani wyglą
 ## Zielony Serwis
 Bez zdjęć. Ogród, rośliny i planeta to własne rysunki SVG i canvas, nie realizacje firmy. Fonty Caveat, Albert Sans, Baloo 2 i Syne: Google Fonts, licencja OFL.
 
-## Thai Organic, Greentar, Awin, Rem-Art, M.K Ogrody
-Bez zdjęć. Wszystkie ilustracje i animacje to własne rysunki SVG, canvas i modele 3D, a obrazki w `img/greentar` są z nich wygenerowane. To nie są realizacje firm. Fonty (te same pliki co u innych firm): Google Fonts i Vercel, licencja OFL.
+## Thai Organic, Rem-Art, Awin, Greentar, M.K Ogrody
+Zdjęcia pobrane 30.12.2026, zmieniono rozmiar, kadr i format. Użyte tylko w propozycjach dla tych firm, przed wdrożeniem potrzebna jest zgoda i potwierdzenie praw. Fonty: Google Fonts, licencja OFL.
+- `public/img/thai/foto`: profil salonu na Booksy i thaiorganic.pl. Twarz w wersji `3-kobido` to własny rysunek SVG
+- `public/img/remart/foto`: profil firmy na Oferteo
+- `public/img/awin/foto`: galerie kuchni z awin.pl
+- `public/img/greentar/foto`: galerie i projekty z greentar.pl
+- `public/img/mk/foto`: profil firmy w Mapach Google. Cytaty to krótkie fragmenty publicznych opinii z Google, przed wdrożeniem zapytać o zgodę
 
 ## Gardens
 Zdjęcia w `public/img/gardens/foto` pobrane 29.12.2026 z ogrody-gardens.pl, a miniatury `film-*` z filmów firmy na YouTube (zmieniono rozmiar, kadr i format, pary `-przed` i `-po` są dopasowane do siebie). Użyte tylko w propozycji dla tej firmy. Przed wdrożeniem potrzebna jest zgoda, potwierdzenie praw i oryginały w większej rozdzielczości.
-Ogród w `4-ogolna` to własny rysunek SVG. Fonty: Google Fonts, licencja OFL.
+Fonty: Google Fonts, licencja OFL.
 
 ## Zdjęcia w `public/img/piekna`
 Pobrane 30.12.2026 z publicznych profili salonu, zmieniono kadr, rozmiar i format. Z krawędzi stołu i jednej smyczy usunięto napisy producentów, zwierząt nie zmieniano. Zdjęć z banków nie ma. Przed wdrożeniem potrzebna jest zgoda salonu. Fonty Marcellus, Red Hat Text, Hedvig Letters Serif, Wix Madefor Text, Titan One i Host Grotesk: Google Fonts, licencja OFL.

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rem-Art, trzy łazienki do wyboru</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Która łazienka jest w Twoim stylu? Remonty i wykończenia wnętrz, Tarnów i Małopolska.">
+  <meta name="theme-color" content="#ece7de">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="stylesheet" href="/fonts/epilogue.css">
+  <link rel="stylesheet" href="../../src/firma.css">
+  <link rel="stylesheet" href="../../src/strona.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="gora">
+    <a class="znak" href="#start"><b>Rem-Art</b> <small>Tomasz Przybysz</small></a>
+    <nav class="menu" id="menu" aria-label="Główne">
+      <a href="#szczegoly">Realizacja</a><a href="#uslugi">Usługi</a><a href="#inne">Inne wnętrza</a><a href="#kontakt">Kontakt</a>
+      <div class="menu-dol"><a href="tel:+48508562748">508 562 748</a><p>Tarnów i Małopolska</p></div>
+    </nav>
+    <a class="btn tel" href="tel:+48508562748"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 2.8h2.6l1.9 4.3-2 1.9c1 2.3 2.7 4 5 5l1.9-2 4.3 1.9v2.7c0 1.2-1 2.1-2.2 2C9.4 18 4 12.6 3 5c-.1-1.2.8-2.2 2-2.2z"/></svg><span>508 562 748</span></a>
+    <button class="menu-p" type="button" data-menu aria-controls="menu" aria-expanded="false">Menu</button>
+  </header>
+  <main id="tresc">
+    <section class="start" id="start"><h1>Która jest w&nbsp;Twoim stylu?</h1><div class="drzwi" role="group" aria-label="Wybierz łazienkę"></div></section>
+    <section class="szczegoly" id="szczegoly" aria-live="polite"></section>
+    <section class="sekcja uslugi" id="uslugi"><h2>Zrobimy taką albo zupełnie inną</h2><ul></ul></section>
+    <section class="sekcja" id="inne"><h2>Nie tylko łazienki</h2><div class="inne"></div></section>
+    <section class="kontakt" id="kontakt"><h2>Opowiedz o swojej</h2><div data-kontakt></div></section>
+  </main>
+  <footer class="stopka" data-stopka></footer>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
