@@ -7,9 +7,9 @@ h2 { font-size: clamp(56px, 8.6vw, 132px); line-height: .86; } .duzy { max-width
 .czesci a { display: block; padding: 6px 0; font-size: 16px; line-height: 1.25; text-decoration: none; } .czesci a:hover { text-decoration: underline; } .czesci [aria-current] { font-weight: 700; color: #a93715; }
 .czesci i { position: absolute; left: 14px; top: -10px; width: 14px; height: 20px; background: var(--akcent); clip-path: path('M7 0C9 5 14 9 14 13.4A7 6.6 0 0 1 0 13.4C0 9 5 5 7 0Z'); }
 
-.start { position: relative; display: flex; flex-direction: column; align-items: center; height: calc(100svh - var(--gora)); min-height: 700px; max-height: 960px; padding: clamp(16px, 3.5vh, 48px) 20px 0; overflow: hidden; text-align: center; }
+.start { position: relative; display: flex; flex-direction: column; align-items: center; height: calc(100svh - var(--gora)); min-height: 700px; max-height: 1100px; padding: clamp(16px, 3.5vh, 48px) 20px 0; overflow: hidden; text-align: center; }
 h1 { font-size: clamp(68px, 12vw, 176px); line-height: .84; } .start > p { max-width: 46ch; margin-top: 22px; font-size: 21px; line-height: 1.4; } .akcje { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; } .btn { font-size: 19px; } .obrys { background: none; color: var(--tusz); box-shadow: inset 0 0 0 2px var(--tusz); } .obrys:hover { background: var(--tusz); color: #fff; }
-.dach { display: flex; flex: 1; align-self: center; justify-content: center; margin-top: 26px; } .dach img { flex: none; width: 960px; height: 590px; margin-inline: -1px; background: none; } .dach img:nth-child(odd) { transform: scaleX(-1); }
+.dach { flex: 1; align-self: stretch; margin: 26px -20px 0; } .dach img { width: 100%; height: auto; background: none; }
 
 .zjazd { transition: translate .7s cubic-bezier(.2, .7, .2, 1); translate: 0 -24px; } .zjazd.widac { translate: 0; }
 .czesc { position: relative; padding: clamp(80px, 9vw, 140px) var(--bok); } .czesc img { width: 100%; }
@@ -35,7 +35,7 @@ h1 { font-size: clamp(68px, 12vw, 176px); line-height: .84; } .start > p { max-w
   .komin, .okno { gap: 40px; } .kalenica figure { right: 20px; width: 260px; } .przy-rurze { padding-left: 96px; } .rura { left: 40px; } .rynna figure { width: 340px; } .rynna > div { padding-right: 20px; } .naprawa { grid-template-columns: 1fr; } .naprawa figure { max-width: 320px; }
 }
 @media (max-width: 800px) {
-  body { font-size: 18px; } .start { min-height: 620px; padding-top: 28px; } .start > p { font-size: 19px; } .akcje .btn { padding: 0 20px; } .dach { margin-top: 20px; } .dach img { width: 520px; height: 320px; }
+  body { font-size: 18px; } .start { min-height: 620px; padding-top: 28px; } .start > p { font-size: 19px; } .akcje .btn { padding: 0 20px; } .dach { margin-top: 20px; } .dach img { width: 700px; max-width: none; margin-left: calc(50% - 345px); }
   .komin, .okno { grid-template-columns: 1fr; } .komin div { order: -1; } .okno figure { padding: 0; perspective: none; } .okno img { transform: none; border-width: 8px; }
   .kalenica { padding-bottom: 0; } .kalenica .szeroki { height: auto; aspect-ratio: 4 / 5; object-position: 34% 50%; } .kalenica > div { position: static; padding: 32px 20px 0; } .kalenica .duzy, .kalenica .usluga { max-width: 28ch; } .kalenica figure { position: static; width: auto; margin: 32px 20px 0 76px; } .kalenica > .podpis { padding: 0 20px 0 76px; }
   .pasy { display: block; height: auto; margin: 28px -20px 0; --skos: 0px; } .pasy button { display: block; width: 100%; height: 264px; margin: 0 0 -30px; clip-path: polygon(0 34px, 100% 0, 100% calc(100% - 34px), 0 100%); } .pasy span { left: 20px; bottom: 38px; width: auto; height: auto; right: 20px; } .pasy + .podpis { margin-top: 44px; }
