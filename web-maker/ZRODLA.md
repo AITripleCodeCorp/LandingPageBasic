@@ -37,9 +37,6 @@ Bez zdjęć i nagrań. Skrzypce i drewno to własne rysunki SVG, dźwięk strun 
 ## Kwiatowa Alejka
 Bez zdjęć. Kwiaty, alejka i sklep to własne rysunki SVG, nie prace ani wygląd kwiaciarni. Fonty Figtree, Shrikhand i Gloock: Google Fonts, licencja OFL.
 
-## Meblarnia
-Bez zdjęć. Meble i pokój to własne rysunki i modele 3D, a obrazki w `img/meblarnia` są z nich wygenerowane, to nie realizacje firmy. Fonty Schibsted Grotesk, Saira i Instrument Sans: Google Fonts, licencja OFL.
-
 ## Zielony Serwis
 Bez zdjęć. Ogród, rośliny i planeta to własne rysunki SVG i canvas, nie realizacje firmy. Fonty Caveat, Albert Sans, Baloo 2 i Syne: Google Fonts, licencja OFL.
 
@@ -126,6 +123,25 @@ Zdjęcia w `public/img/drewalt`, pobrane 30.12.2026 z profili firmy na Facebooku
 - `front`: Drewalt, zdjęcie firmy, https://www.facebook.com/p/Drewalt-Tarn%C3%B3w-100040190322532/
 - `w-zieleni`: Drewalt, zdjęcie firmy, https://www.instagram.com/drewalt.tarnow/
 - `bialy-dom`, `bialy-dom-kwadrat`: Drewalt, zdjęcie firmy, https://www.facebook.com/p/Drewalt-Tarn%C3%B3w-100040190322532/
+
+## Meblarnia
+Zdjęcia w `public/img/meblarnia`, pobrane 30.12.2026 z profili firmy na Facebooku i Instagramie (zmieniono kadr i format). Użyte tylko w tej propozycji, przed wdrożeniem potrzebna jest zgoda. Zdjęć poglądowych nie ma. Fonty Tenor Sans, Inter Tight, Gloock, Hanken Grotesk, Big Shoulders Display i Overpass: Google Fonts, licencja OFL.
+- `czarne-drzwi`: Meblarnia, zdjęcie firmy, https://www.instagram.com/meblarnia_tarnow/
+- `hokery`: Meblarnia, zdjęcie firmy, https://www.instagram.com/meblarnia_tarnow/
+- `logo`: Meblarnia, zdjęcie firmy, https://www.facebook.com/Meblarnia.Tarnow/
+- `nogi`: Meblarnia, zdjęcie firmy, https://www.instagram.com/meblarnia_tarnow/
+- `przeszklenie`: Meblarnia, zdjęcie firmy, https://www.instagram.com/meblarnia_tarnow/
+- `rama`: Meblarnia, zdjęcie firmy, https://www.instagram.com/meblarnia_tarnow/
+- `regal`: Meblarnia, zdjęcie firmy, https://www.instagram.com/meblarnia_tarnow/
+- `stelaz`: Meblarnia, zdjęcie firmy, https://www.instagram.com/meblarnia_tarnow/
+- `stol`: Meblarnia, zdjęcie firmy, https://www.instagram.com/meblarnia_tarnow/
+- `stolik-okragly`: Meblarnia, zdjęcie firmy, https://www.instagram.com/meblarnia_tarnow/
+- `szachownica`: Meblarnia, zdjęcie firmy, https://www.instagram.com/meblarnia_tarnow/
+- `zlote-salon`: Meblarnia, zdjęcie firmy, https://www.facebook.com/Meblarnia.Tarnow/
+- `zlote-otwarte`: Meblarnia, zdjęcie firmy, https://www.facebook.com/Meblarnia.Tarnow/
+- `zlote-uchwyt`: Meblarnia, zdjęcie firmy, https://www.facebook.com/Meblarnia.Tarnow/
+- `zlote-wieczor`: Meblarnia, zdjęcie firmy, https://www.facebook.com/Meblarnia.Tarnow/
+- `zlote-zamkniete`: Meblarnia, zdjęcie firmy, https://www.facebook.com/Meblarnia.Tarnow/
 
 ## Modele 3D
 - calathea_orbifolia_01, anthurium_botany_01, fern_02: Poly Haven, CC0, https://polyhaven.com

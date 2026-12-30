@@ -15,7 +15,7 @@ z wyborem wersji wyglądu, bez linków do innych salonów.
 | `/demo-nieoficjalne-FilBud` | FilBud, Koszyce Małe (prawdziwa firma) | `1-ogolna`, `2-pod-klucz`, `3-wzornik`, `4-wlacz-swiatlo` |
 | `/demo-nieoficjalne-RenowacjaMebliZajac` | Renowacja mebli zabytkowych, Marcin Zając, Tarnów (prawdziwa firma) | `1-ogolna`, `2-politura`, `3-karta-mebla`, `4-wystawa` |
 | `/demo-nieoficjalne-Drewalt` | Drewalt, Tarnów (prawdziwa firma) | `1-ogolna`, `2-cien`, `3-lamele`, `4-dookola-domu` |
-| `/demo-nieoficjalne-Meblarnia` | Meblarnia, Niedomice (prawdziwa firma) | `1-ogolna`, `2-scianka`, `3-jedna-linia`, `4-na-wymiar` |
+| `/demo-nieoficjalne-Meblarnia` | Meblarnia, Niedomice (prawdziwa firma) | `1-ogolna`, `2-profil`, `3-amfilada`, `4-na-magnes` |
 | `/demo-nieoficjalne-MasazUBialeckiego` | Masaż u Bialeckiego, Tarnów (prawdziwy gabinet) | `1-ogolna`, `2-spokojna-zielen`, `3-cieply-wieczor`, `4-kobalt` |
 | `/demo-nieoficjalne-JakW7Niebie` | Masaże Jak w 7 Niebie, Tarnów (prawdziwy gabinet) | `1-ogolna`, `2-siedem-nieb`, `3-szklo-i-swiatlo`, `4-voucher` |
 | `/demo-nieoficjalne-NataliaRostek` | Fizjoterapia Natalia Rostek, Tarnów (prawdziwa firma) | `1-ogolna`, `2-duzi-i-mali`, `3-pierwsza-wizyta`, `4-gdzie-boli` |
@@ -129,10 +129,9 @@ Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.
 
 ## Meblarnia
 
-- Dane: `src/firmy/meblarnia.js`, modele mebli: `src/firmy/meblarnia-modele.js`, rysownik 3D: `src/bryly.js`
-- `2-scianka`: rodzaj szkła jest w `data-szklo` każdej szyby, pokój za ścianką w `POKOJ`
-- `3-jedna-linia`: punkty linii są w `SZEROKO` (komputer) i `WASKO` (telefon)
-- `4-na-wymiar`: zakresy suwaków są w `SUWAKI`, strona niczego sama nie wysyła
+- Dane, kroki i opisy zdjęć (`RZECZY`): `src/firmy/meblarnia.js`. Wszystkie zdjęcia są firmowe, duże są tylko złote drzwi
+- `3-amfilada`: zdjęcia drzwi zamkniętych i otwartych są dopasowane w `.gra .otwarte` (przesunięcie i skala). Po zmianie zdjęć trzeba to zmierzyć od nowa
+- `4-na-magnes`: przypięte zdjęcia są w `localStorage` pod `meblarnia-tablica`, strona niczego nie wysyła
 
 ## Zielony Serwis
 
