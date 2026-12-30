@@ -12,7 +12,7 @@ z wyborem wersji wyglądu, bez linków do innych salonów.
 | `/demo-nieoficjalne-RemArt` | Rem-Art, Tarnów (prawdziwa firma) | `1-ogolna`, `2-plytki`, `3-caly-dom`, `4-natrysk` |
 | `/demo-nieoficjalne-MKOgrody` | M.K Ogrody, Tarnów (prawdziwa firma) | `1-ogolna`, `2-od-switu`, `3-zielnik`, `4-kosimy` |
 | `/demo-nieoficjalne-DekarzZachara` | Usługi Dekarskie Michał Zachara, Mokrzyska (prawdziwa firma) | `1-ogolna`, `2-kalenica`, `3-z-gory-na-dol`, `4-ulica` |
-| `/demo-nieoficjalne-FilBud` | FilBud, Koszyce Małe (prawdziwa firma) | `1-ogolna`, `2-male-i-duze`, `3-kliknij-sciane`, `4-od-betonu` |
+| `/demo-nieoficjalne-FilBud` | FilBud, Koszyce Małe (prawdziwa firma) | `1-ogolna`, `2-pod-klucz`, `3-wzornik`, `4-wlacz-swiatlo` |
 | `/demo-nieoficjalne-RenowacjaMebliZajac` | Renowacja mebli zabytkowych, Marcin Zając, Tarnów (prawdziwa firma) | `1-ogolna`, `2-napraw-komode`, `3-cztery-warstwy`, `4-szkatulka` |
 | `/demo-nieoficjalne-Drewalt` | Drewalt, Tarnów (prawdziwa firma) | `1-ogolna`, `2-belka-po-belce`, `3-plan-dzialki`, `4-kazda-pogoda` |
 | `/demo-nieoficjalne-Meblarnia` | Meblarnia, Niedomice (prawdziwa firma) | `1-ogolna`, `2-scianka`, `3-jedna-linia`, `4-na-wymiar` |
@@ -188,9 +188,9 @@ Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.
 
 ## FilBud
 
-- Dane: `src/firmy/filbud.js`, pokój w perspektywie i dom od kranu po dach: `src/firmy/filbud-pokoj.js`
-- `2-male-i-duze`: przystanki suwaka są w `P`
-- `4-od-betonu`: etapy remontu są w `ETAPY`, czas trwania w `CZAS`
+- Dane: `src/firmy/filbud.js`. Wszystkie zdjęcia pochodzą z profilu firmy na Facebooku, poglądowych nie ma
+- `3-wzornik`: próbki, ich kolory i kadry są w `PROBKI`. Wybrana ustawia zmienne `--probka` i `--na-probce` dla całej strony
+- `4-wlacz-swiatlo`: `.lampa` nakłada zdjęcie na jego przygaszoną kopię, a `--sx` i `--sy` to miejsce, z którego rozchodzi się światło
 
 ## Fizjo-Warsztat
 

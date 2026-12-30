@@ -49,7 +49,7 @@ Bez zdjęć. Meble i pokój to własne rysunki i modele 3D, a obrazki w `img/meb
 ## Zielony Serwis
 Bez zdjęć. Ogród, rośliny i planeta to własne rysunki SVG i canvas, nie realizacje firmy. Fonty Caveat, Albert Sans, Baloo 2 i Syne: Google Fonts, licencja OFL.
 
-## Thai Organic, Greentar, Awin, Rem-Art, M.K Ogrody, FilBud
+## Thai Organic, Greentar, Awin, Rem-Art, M.K Ogrody
 Bez zdjęć. Wszystkie ilustracje i animacje to własne rysunki SVG, canvas i modele 3D, a obrazki w `img/greentar` są z nich wygenerowane. To nie są realizacje firm. Fonty (te same pliki co u innych firm): Google Fonts i Vercel, licencja OFL.
 
 ## Gardens
@@ -78,6 +78,21 @@ Zdjęcia w `public/img/zachara`, pobrane 30.12.2026 (zmieniono kadr i format). Z
 - `polamane`: W.carter, CC0, https://commons.wikimedia.org/wiki/File:Broken_red_roof_tiles_3.jpg
 - `rynna-okap`, `rynna-gora`: Friedrich Haag, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Ruppertsberg_Obergasse_02_(zu)_054_2021_04_22.jpg
 - `wiezba`: Johannes Reimer, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Braunschweig_St._Aegidien_Dachstuhl_S%C3%BCdschiff.jpg
+
+## FilBud
+Zdjęcia w `public/img/filbud`, pobrane 30.12.2026 z profilu firmy na Facebooku (zmieniono kadr i format). Użyte tylko w tej propozycji, przed wdrożeniem potrzebna jest zgoda. Zdjęć poglądowych nie ma. Fonty Manrope, Familjen Grotesk, Spline Sans Mono, Gabarito i Instrument Sans: Google Fonts, licencja OFL.
+- `drzwi-przesuwne`: FilBud, zdjęcie firmy, https://www.facebook.com/p/FilBud-Wyko%C5%84czenia-wn%C4%99trz-100039501086019/
+- `fototapeta-las`: FilBud, zdjęcie firmy, https://www.facebook.com/p/FilBud-Wyko%C5%84czenia-wn%C4%99trz-100039501086019/
+- `lamele`: FilBud, zdjęcie firmy, https://www.facebook.com/p/FilBud-Wyko%C5%84czenia-wn%C4%99trz-100039501086019/
+- `bezowa`, `bezowa-szafka`: FilBud, zdjęcie firmy, https://www.facebook.com/p/FilBud-Wyko%C5%84czenia-wn%C4%99trz-100039501086019/
+- `okno`, `okno-kwadrat`, `okno-start`, `okno-armatura`: FilBud, zdjęcie firmy, https://www.facebook.com/p/FilBud-Wyko%C5%84czenia-wn%C4%99trz-100039501086019/
+- `pokoj-gory`: FilBud, zdjęcie firmy, https://www.facebook.com/p/FilBud-Wyko%C5%84czenia-wn%C4%99trz-100039501086019/
+- `turkus`, `turkus-maly`: FilBud, zdjęcie firmy, https://www.facebook.com/p/FilBud-Wyko%C5%84czenia-wn%C4%99trz-100039501086019/
+- `marmur`: FilBud, zdjęcie firmy, https://www.facebook.com/p/FilBud-Wyko%C5%84czenia-wn%C4%99trz-100039501086019/
+- `salon-oczka-panele`: FilBud, zdjęcie firmy, https://www.facebook.com/p/FilBud-Wyko%C5%84czenia-wn%C4%99trz-100039501086019/
+- `pasy`, `pasy-szeroko`: FilBud, zdjęcie firmy, https://www.facebook.com/p/FilBud-Wyko%C5%84czenia-wn%C4%99trz-100039501086019/
+- `kamien`, `kamien-tel`: FilBud, zdjęcie firmy, https://www.facebook.com/p/FilBud-Wyko%C5%84czenia-wn%C4%99trz-100039501086019/
+- `krata`, `krata-sciana`, `jodelka`: FilBud, zdjęcie firmy, https://www.facebook.com/p/FilBud-Wyko%C5%84czenia-wn%C4%99trz-100039501086019/
 
 ## Modele 3D
 - calathea_orbifolia_01, anthurium_botany_01, fern_02: Poly Haven, CC0, https://polyhaven.com

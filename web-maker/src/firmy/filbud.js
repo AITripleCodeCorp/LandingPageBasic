@@ -1,4 +1,4 @@
-// FilBud, Sebastian Kmiotek, Koszyce Małe. Dane z Map Google, Facebooka i ogłoszenia na Lento, stan na 29.12.2026.
+// FilBud, Sebastian Kmiotek, Koszyce Małe. Dane z Map Google, Facebooka i ogłoszenia na Lento, stan na 30.12.2026.
 export const firma = {
   strona: '/demo-nieoficjalne-FilBud',
   nazwa: 'FilBud',
@@ -8,7 +8,7 @@ export const firma = {
   cta: { tekst: 'Zadzwoń do nas', krotko: '888 901 181', href: 'tel:+48888901181' },
   profile: [['filbud-sebastiankmiotek@wp.pl', 'mailto:filbud-sebastiankmiotek@wp.pl'], ['Facebook', 'https://www.facebook.com/p/FilBud-Wyko%C5%84czenia-wn%C4%99trz-100039501086019/']],
   uwaga: 'Remontujemy mieszkania, domy i biura w Tarnowie i okolicy.',
-  stopka: 'Propozycja wyglądu strony, nie oficjalna strona firmy FilBud. Dane z Map Google, Facebooka i Lento, stan na 29.12.2026. Wnętrza na stronie są narysowane, to nie są realizacje firmy.',
+  stopka: 'Propozycja wyglądu strony, nie oficjalna strona firmy FilBud. Dane z Map Google, Facebooka i Lento, stan na 30.12.2026. Wszystkie zdjęcia wnętrz pochodzą z profilu FilBud na Facebooku.',
 }
 export const uslugi = {
   malowanie: ['Malowanie', 'Ściany i sufity w mieszkaniach, domach i biurach.'],

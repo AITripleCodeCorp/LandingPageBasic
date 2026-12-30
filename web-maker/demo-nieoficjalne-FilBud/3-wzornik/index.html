@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FilBud, wzornik z naszych wnętrz, Tarnów i okolica</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Wybierz kolor z naszych realizacji. Malowanie, tapety, podłogi, łazienki i całe remonty w Tarnowie i okolicy.">
+  <meta name="theme-color" content="#f2f2f0">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="stylesheet" href="/fonts/familjen.css">
+  <link rel="stylesheet" href="/fonts/splinemono.css">
+  <link rel="stylesheet" href="../../src/firma.css">
+  <link rel="stylesheet" href="../../src/strona.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="gora">
+    <a class="znak" href="#start">FilBud</a>
+    <nav class="menu" id="menu" aria-label="Główne">
+      <a href="#probki">Próbki</a><a href="#uslugi">Usługi</a><a href="#zestawy">Realizacje</a><a href="#o-nas">O nas</a><a href="#kontakt">Kontakt</a>
+      <div class="menu-dol"><a href="tel:+48888901181">888 901 181</a><p>Tarnów i okolica</p></div>
+    </nav>
+    <a class="btn tel" href="tel:+48888901181"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 2.8h2.6l1.9 4.3-2 1.9c1 2.3 2.7 4 5 5l1.9-2 4.3 1.9v2.7c0 1.2-1 2.1-2.2 2C9.4 18 4 12.6 3 5c-.1-1.2.8-2.2 2-2.2z"/></svg><span>888 901 181</span></a>
+    <button class="menu-p" type="button" data-menu aria-controls="menu" aria-expanded="false">Menu</button>
+  </header>
+  <main id="tresc">
+    <section class="start" id="start">
+      <h1>Wybierz ścianę, zrobimy resztę</h1>
+      <div><p>Wykańczamy wnętrza w Tarnowie i okolicy. Te kolory pochodzą z naszych realizacji.</p><p class="akcje"><a class="btn" href="tel:+48888901181">Zadzwoń: 888 901 181</a><a class="btn obrys" href="#uslugi">Zobacz usługi</a></p></div>
+    </section>
+    <section class="probki" id="probki" aria-label="Wzornik">
+      <div class="duza" aria-hidden="true" data-duza></div>
+      <div class="wzornik" role="group" aria-label="Próbki" data-wzornik></div>
+      <div class="opis" aria-live="polite" data-opis></div>
+    </section>
+
+    <section class="uslugi sekcja" id="uslugi"><h2>Co robimy</h2><ul data-uslugi></ul></section>
+
+    <section class="zestawy" id="zestawy"><h2>Zestawy z naszych realizacji</h2><div data-zestawy></div></section>
+
+    <section class="drobne">
+      <h2>Kilka mniejszych kadrów</h2>
+      <ul tabindex="0" aria-label="Małe zdjęcia realizacji">
+        <li><img src="/img/filbud/lamele.webp" alt="Drewniane lamele na ścianie" width="381" height="338" loading="lazy"><p>Lamele na ścianie</p></li>
+        <li><img src="/img/filbud/drzwi-przesuwne.webp" alt="Ciemne drewniane drzwi przesuwne i panele" width="358" height="379" loading="lazy"><p>Drzwi przesuwne</p></li>
+        <li><img src="/img/filbud/salon-oczka-panele.webp" alt="Biały pokój z oczkami w suficie i panelami" width="401" height="473" loading="lazy"><p>Oczka w suficie, panele</p></li>
+        <li><img src="/img/filbud/pokoj-gory.webp" alt="Pokój dziecka z górami na ścianie" width="285" height="565" loading="lazy"><p>Góry w pokoju dziecka</p></li>
+      </ul>
+    </section>
+
+    <section class="onas sekcja" id="o-nas"><h2>O nas</h2><div><p>Jesteśmy z Koszyc Małych pod Tarnowem. FilBud prowadzi Sebastian Kmiotek. Robimy remonty duże i małe, w mieszkaniach, domach i biurach.</p><p class="ocena">4,7 z 5 w Google, 26 opinii</p></div></section>
+
+    <section class="pytania"><h2>Pytania</h2><div>
+      <details open><summary>Robicie jedną ścianę?</summary><p>Tak, robimy też małe remonty.</p></details>
+      <details><summary>Zrobicie całą łazienkę?</summary><p>Tak, od wymiany baterii po cały remont.</p></details>
+      <details><summary>Gdzie pracujecie?</summary><p>W Tarnowie i okolicy.</p></details>
+    </div></section>
+
+    <section class="kontakt" id="kontakt"><div><h2>Twoja próbka: <span data-nazwa></span></h2><p>Zadzwoń i powiedz, że chcesz podobnie.</p></div><div data-kontakt></div></section>
+  </main>
+  <footer class="stopka" data-stopka></footer>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

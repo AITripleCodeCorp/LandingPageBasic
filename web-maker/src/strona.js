@@ -47,8 +47,10 @@ export function powieksz() {
   okno.addEventListener('touchend', (e) => { const d = e.changedTouches[0].clientX - x; if (Math.abs(d) > 50) pokaz(i - Math.sign(d)) })
 }
 
-/** Dodaje klasę .widac, gdy element pierwszy raz wejdzie na ekran */
+/** Dodaje klasę .widac, gdy element pierwszy raz wejdzie na ekran. Stan początkowy pisz pod .ruch, żeby bez JS treść była widoczna.
+    Nie dawaj clip-path na obserwowany element, tylko na jego dziecko, bo przycięty do zera nigdy nie „wejdzie”. */
 export function wejscia(sel, prog = 0.2) {
+  document.documentElement.classList.add('ruch')
   const o = new IntersectionObserver((w) => w.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('widac'); o.unobserve(e.target) } }), { threshold: prog })
   $$(sel).forEach((e) => o.observe(e))
 }
