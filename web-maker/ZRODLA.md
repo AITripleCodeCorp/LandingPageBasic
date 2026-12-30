@@ -37,9 +37,6 @@ Bez zdjęć i nagrań. Skrzypce i drewno to własne rysunki SVG, dźwięk strun 
 ## Kwiatowa Alejka
 Bez zdjęć. Kwiaty, alejka i sklep to własne rysunki SVG, nie prace ani wygląd kwiaciarni. Fonty Figtree, Shrikhand i Gloock: Google Fonts, licencja OFL.
 
-## Drewalt
-Bez zdjęć. Konstrukcje to własne modele 3D, a obrazki w `img/drewalt` są z nich wygenerowane, to nie realizacje firmy. Fonty Red Hat Display, Overpass i Outfit: Google Fonts, licencja OFL.
-
 ## Meblarnia
 Bez zdjęć. Meble i pokój to własne rysunki i modele 3D, a obrazki w `img/meblarnia` są z nich wygenerowane, to nie realizacje firmy. Fonty Schibsted Grotesk, Saira i Instrument Sans: Google Fonts, licencja OFL.
 
@@ -110,6 +107,25 @@ Zdjęcia w `public/img/zajac`, pobrane 30.12.2026 (zmieniono kadr i format). Zdj
 - `forniry`: 總統府, CC BY 2.0, https://commons.wikimedia.org/wiki/File:10.30_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C%E5%8F%B0%E5%8C%97%E5%B8%82%E5%AE%A4%E5%85%A7%E8%A8%AD%E8%A8%88%E8%A3%9D%E4%BF%AE%E5%95%86%E6%A5%AD%E5%90%8C%E6%A5%AD%E5%85%AC%E6%9C%8350%E5%91%A8%E5%B9%B4%E6%9C%83%E6%85%B6%E3%80%8D_(48984264238).jpg
 - `rzezba`, `rzezba-dlonie`: Etan J. Tal, CC BY 3.0, https://commons.wikimedia.org/wiki/File:FurnitureConservation2.jpg
 - `szelak`: Nuberger13 at en.wikipedia, Public domain, https://commons.wikimedia.org/wiki/File:Shellac_flakes_closeup.JPG
+
+## Drewalt
+Zdjęcia w `public/img/drewalt`, pobrane 30.12.2026 z profili firmy na Facebooku i Instagramie (zmieniono kadr i format). Użyte tylko w tej propozycji, przed wdrożeniem potrzebna jest zgoda. Zdjęć poglądowych nie ma. Fonty Spectral, Work Sans, Sora, Albert Sans, Fraunces i Nunito Sans: Google Fonts, licencja OFL.
+- `altana`: Drewalt, zdjęcie firmy, https://www.instagram.com/drewalt.tarnow/
+- `belki`: Drewalt, zdjęcie firmy, https://www.instagram.com/drewalt.tarnow/
+- `donice`: Drewalt, zdjęcie firmy, https://www.instagram.com/drewalt.tarnow/
+- `duza-wiata`: Drewalt, zdjęcie firmy, https://www.facebook.com/p/Drewalt-Tarn%C3%B3w-100040190322532/
+- `ganek`: Drewalt, zdjęcie firmy, https://www.facebook.com/p/Drewalt-Tarn%C3%B3w-100040190322532/
+- `lamele-otwarte`, `lamele-otwarte-tel`, `bok-otwarte`: Drewalt, zdjęcie firmy, https://www.facebook.com/p/Drewalt-Tarn%C3%B3w-100040190322532/
+- `lamele-zamkniete`, `lamele-zamkniete-tel`, `bok-zamkniete`: Drewalt, zdjęcie firmy, https://www.facebook.com/p/Drewalt-Tarn%C3%B3w-100040190322532/
+- `logo`: Drewalt, zdjęcie firmy, https://www.facebook.com/p/Drewalt-Tarn%C3%B3w-100040190322532/
+- `taras`: Drewalt, zdjęcie firmy, https://www.instagram.com/drewalt.tarnow/
+- `podjazd`: Drewalt, zdjęcie firmy, https://www.facebook.com/p/Drewalt-Tarn%C3%B3w-100040190322532/
+- `ogrod`: Drewalt, zdjęcie firmy, https://www.facebook.com/p/Drewalt-Tarn%C3%B3w-100040190322532/
+- `pod-dachem`: Drewalt, zdjęcie firmy, https://www.facebook.com/p/Drewalt-Tarn%C3%B3w-100040190322532/
+- `jasne-lamele`: Drewalt, zdjęcie firmy, https://www.facebook.com/p/Drewalt-Tarn%C3%B3w-100040190322532/
+- `front`: Drewalt, zdjęcie firmy, https://www.facebook.com/p/Drewalt-Tarn%C3%B3w-100040190322532/
+- `w-zieleni`: Drewalt, zdjęcie firmy, https://www.instagram.com/drewalt.tarnow/
+- `bialy-dom`, `bialy-dom-kwadrat`: Drewalt, zdjęcie firmy, https://www.facebook.com/p/Drewalt-Tarn%C3%B3w-100040190322532/
 
 ## Modele 3D
 - calathea_orbifolia_01, anthurium_botany_01, fern_02: Poly Haven, CC0, https://polyhaven.com

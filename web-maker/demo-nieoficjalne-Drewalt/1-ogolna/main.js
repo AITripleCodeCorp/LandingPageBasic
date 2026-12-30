@@ -10,12 +10,12 @@ ogolna({
   tytul: 'Wiaty, altany i tarasy z drewna',
   opis: 'Robimy z drewna to, co stoi na zewnątrz. Każdą konstrukcję ustalamy z Tobą i wykonujemy na indywidualne życzenie.',
   cta: firma.cta,
-  zdjecie: obraz('wiata', 'Rysunek drewnianej wiaty ze stołem i ławkami'),
+  zdjecie: obraz('bialy-dom-kwadrat', 'Drewniane zadaszenie tarasu z lamelami przy białym domu, nasza realizacja'),
   fakty: [['Telefon', firma.telefon], ['E-mail', firma.email], ['Działamy w', 'Tarnowie'], ['Na Facebooku', '100% poleca, 5 opinii']],
   karty: [
-    { grupa: 'dach', ...obraz('altana', 'Rysunek sześciokątnej altany'), opis: 'Altany, wiaty i zadaszenia.' },
-    { grupa: 'taras', ...obraz('taras', 'Rysunek tarasu ze stołem'), opis: 'Tarasy i meble ogrodowe.' },
-    { grupa: 'inne', ...obraz('zadaszenie', 'Rysunek zadaszenia przy domu'), opis: 'Coś innego z drewna, czego potrzebujesz.' },
+    { grupa: 'dach', ...obraz('altana', 'Altana z ciemnym dachem w ogrodzie'), opis: 'Altany, wiaty i zadaszenia.' },
+    { grupa: 'taras', ...obraz('taras', 'Drewniany taras ze schodami do ogrodu'), opis: 'Tarasy i meble ogrodowe.' },
+    { grupa: 'inne', ...obraz('donice', 'Drewniane donice na trawie'), opis: 'Coś innego z drewna, czego potrzebujesz.' },
   ],
   cennikOpis: 'O cenę zapytaj przez telefon, zależy od konstrukcji.',
   cennik: [

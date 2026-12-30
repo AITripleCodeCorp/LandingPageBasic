@@ -14,7 +14,7 @@ z wyborem wersji wyglądu, bez linków do innych salonów.
 | `/demo-nieoficjalne-DekarzZachara` | Usługi Dekarskie Michał Zachara, Mokrzyska (prawdziwa firma) | `1-ogolna`, `2-kalenica`, `3-z-gory-na-dol`, `4-ulica` |
 | `/demo-nieoficjalne-FilBud` | FilBud, Koszyce Małe (prawdziwa firma) | `1-ogolna`, `2-pod-klucz`, `3-wzornik`, `4-wlacz-swiatlo` |
 | `/demo-nieoficjalne-RenowacjaMebliZajac` | Renowacja mebli zabytkowych, Marcin Zając, Tarnów (prawdziwa firma) | `1-ogolna`, `2-politura`, `3-karta-mebla`, `4-wystawa` |
-| `/demo-nieoficjalne-Drewalt` | Drewalt, Tarnów (prawdziwa firma) | `1-ogolna`, `2-belka-po-belce`, `3-plan-dzialki`, `4-kazda-pogoda` |
+| `/demo-nieoficjalne-Drewalt` | Drewalt, Tarnów (prawdziwa firma) | `1-ogolna`, `2-cien`, `3-lamele`, `4-dookola-domu` |
 | `/demo-nieoficjalne-Meblarnia` | Meblarnia, Niedomice (prawdziwa firma) | `1-ogolna`, `2-scianka`, `3-jedna-linia`, `4-na-wymiar` |
 | `/demo-nieoficjalne-MasazUBialeckiego` | Masaż u Bialeckiego, Tarnów (prawdziwy gabinet) | `1-ogolna`, `2-spokojna-zielen`, `3-cieply-wieczor`, `4-kobalt` |
 | `/demo-nieoficjalne-JakW7Niebie` | Masaże Jak w 7 Niebie, Tarnów (prawdziwy gabinet) | `1-ogolna`, `2-siedem-nieb`, `3-szklo-i-swiatlo`, `4-voucher` |
@@ -122,10 +122,10 @@ Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.
 
 ## Drewalt
 
-- Dane: `src/firmy/drewalt.js`, konstrukcje w 3D: `src/firmy/drewalt-bryly.js` i wspólny rysownik `src/bryly.js` (jednostka to metr)
-- `2-belka-po-belce`: każda belka ma `kolej`, czyli numer etapu, w którym się pojawia
-- `3-plan-dzialki`: wymiary i miejsca startowe są w `RZECZY`, 100 jednostek to metr
-- `4-kazda-pogoda`: kolory i światło są w `POGODA`, krople omijają dach dzięki mapie cienia
+- Dane i sześć rodzajów konstrukcji: `src/firmy/drewalt.js`. Wszystkie zdjęcia są firmowe
+- `lamele-zamkniete` i `lamele-otwarte` to ten sam kadr, więc przycinaj je zawsze razem
+- `3-lamele`: `lamele()` kroi zdjęcie na poziome pasy. Na starcie warstwa zamknięta to prawdziwe zdjęcie, dalej gładkie deski
+- `4-dookola-domu`: przystanki to sekcje z `data-przystanek`, a ich miejsca na planie są w `PLAN`
 
 ## Meblarnia
 

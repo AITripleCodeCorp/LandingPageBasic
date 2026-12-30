@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Drewalt, obejdźmy Twój dom dookoła, Tarnów</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Robimy z drewna to, co stoi na zewnątrz: wiaty, altany, zadaszenia, tarasy i meble ogrodowe. Tarnów.">
+  <meta name="theme-color" content="#fffdf5">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="stylesheet" href="/fonts/fraunces.css">
+  <link rel="stylesheet" href="/fonts/nunitosans.css">
+  <link rel="stylesheet" href="../../src/firma.css">
+  <link rel="stylesheet" href="../../src/strona.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="gora">
+    <a class="znak" href="#start"><img src="/img/drewalt/logo.webp" alt="Drewalt" width="480" height="273"></a>
+    <nav class="menu" id="menu" aria-label="Główne">
+      <a href="#podjazd">Spacer</a><a href="#co-robimy">Co robimy</a><a href="#o-nas">O nas</a><a href="#kontakt">Kontakt</a>
+      <div class="menu-dol"><a href="tel:+48531783355">531 783 355</a><p>Tarnów</p></div>
+    </nav>
+    <a class="btn tel" href="tel:+48531783355"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 2.8h2.6l1.9 4.3-2 1.9c1 2.3 2.7 4 5 5l1.9-2 4.3 1.9v2.7c0 1.2-1 2.1-2.2 2C9.4 18 4 12.6 3 5c-.1-1.2.8-2.2 2-2.2z"/></svg><span>531 783 355</span></a>
+    <button class="menu-p" type="button" data-menu aria-controls="menu" aria-expanded="false">Menu</button>
+  </header>
+  <main id="tresc">
+    <section class="szeroka start" id="start">
+      <img src="/img/drewalt/front.webp" alt="Drewniana zabudowa tarasu z lamelami przy domu" width="1920" height="1440" fetchpriority="high">
+      <div class="tablica"><h1>Obejdźmy Twój dom dookoła</h1><p>Robimy z drewna to, co stoi na zewnątrz: wiaty, altany, zadaszenia, tarasy i meble ogrodowe. Tarnów.</p><p class="akcje"><a class="btn" href="tel:+48531783355">Zadzwoń: 531 783 355</a><a class="dalej" href="#podjazd">Zacznij od podjazdu</a></p></div>
+    </section>
+
+    <div class="spacer" data-spacer>
+      <section class="szeroka podjazd" id="podjazd" data-przystanek="Podjazd"><img src="/img/drewalt/podjazd.webp" alt="Drewniana wiata nad podjazdem, dookoła śnieg" width="1920" height="1440" loading="lazy"><div class="tablica"><p class="gdzie">Podjazd</p><h2>Wiata</h2><p>Zimą nie odśnieżasz auta, latem nie parzy kierownica.</p></div></section>
+      <section class="pol" id="wejscie" data-przystanek="Wejście"><img src="/img/drewalt/ganek.webp" alt="Ganek z dachem i balustradą przy białym domu" width="1400" height="1867" loading="lazy"><div><p class="gdzie">Wejście</p><h2>Ganek i zadaszenie</h2><p>Dach nad drzwiami, balustrada i miejsce, żeby otrzepać buty.</p></div></section>
+      <section class="szeroka tarasowa" id="taras" data-przystanek="Taras"><img src="/img/drewalt/bialy-dom.webp" alt="Zadaszenie tarasu z lamelami przy białym domu" width="1920" height="1440" loading="lazy"><div class="tablica"><p class="gdzie">Taras</p><h2>Zadaszenie z lamelami</h2><p>Cień w południe i spokój od strony sąsiada.</p></div></section>
+      <section class="schody" id="schody" data-przystanek="Schody"><img src="/img/drewalt/taras.webp" alt="Drewniany taras ze schodami" width="640" height="640" loading="lazy"><div><p class="gdzie">Schody</p><h2>Taras z desek</h2><p>Schodzisz z salonu prosto na trawę.</p></div></section>
+      <section class="ogrod" id="ogrod" data-przystanek="Ogród"><div><p class="gdzie">Ogród</p><h2>Altana i donice</h2><p>Dach na środku trawnika i skrzynie na zioła albo kwiaty.</p></div><img src="/img/drewalt/altana.webp" alt="Altana z ciemnym dachem na środku trawnika" width="640" height="640" loading="lazy"><img src="/img/drewalt/donice.webp" alt="Drewniane donice na trawie" width="640" height="640" loading="lazy"></section>
+      <section class="szeroka podworko" id="podworko" data-przystanek="Podwórko"><img src="/img/drewalt/duza-wiata.webp" alt="Duża wiata z jasnymi panelami i stołem w środku" width="1700" height="1188" loading="lazy"><div class="tablica"><p class="gdzie">Podwórko</p><h2>Duża wiata</h2><p>Zmieści się stół, grill i cała rodzina.</p></div></section>
+    </div>
+
+    <section class="wybor" id="co-robimy"><h2>Co jest u Ciebie?</h2><p>Zaznacz miejsca, w których czegoś brakuje.</p><div class="miejsca" role="group" aria-label="Miejsca wokół domu" data-miejsca></div><p class="zdanie" aria-live="polite" data-zdanie>Chcę porozmawiać o wiacie, altanie albo tarasie.</p><p class="akcje"><a class="btn" href="tel:+48531783355">Zadzwoń</a><a class="btn obrys" href="mailto:drewalt.tarnow@gmail.com" data-mail>Napisz maila</a></p></section>
+
+    <section class="onas" id="o-nas"><figure><img src="/img/drewalt/belki.webp" alt="Belki zadaszenia przy domu, obok drabiny" width="563" height="640" loading="lazy"><figcaption>W trakcie prac</figcaption></figure><div><h2>Młody i doświadczony zespół</h2><p>Drewalt to młody i doświadczony zespół z Tarnowa. Zajmujemy się stolarką, głównie tym, co stoi na zewnątrz.</p><blockquote><p>Solidna firma godna polecenia!</p><footer>Paweł, Facebook, 2020</footer></blockquote><p>100% poleca, 5 opinii na Facebooku</p></div></section>
+
+    <section class="kontakt" id="kontakt"><div><h2>Wróciliśmy pod drzwi</h2><div data-kontakt></div></div><img src="/img/drewalt/ogrod.webp" alt="Widok na ogród ze środka zabudowy" width="1800" height="1350" loading="lazy"></section>
+  </main>
+  <footer class="stopka" data-stopka></footer>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
