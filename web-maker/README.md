@@ -20,7 +20,7 @@ z wyborem wersji wyglądu, bez linków do innych salonów.
 | `/demo-nieoficjalne-JakW7Niebie` | Masaże Jak w 7 Niebie, Tarnów (prawdziwy gabinet) | `1-ogolna`, `2-siedem-nieb`, `3-szklo-i-swiatlo`, `4-voucher` |
 | `/demo-nieoficjalne-NataliaRostek` | Fizjoterapia Natalia Rostek, Tarnów (prawdziwa firma) | `1-ogolna`, `2-duzi-i-mali`, `3-pierwsza-wizyta`, `4-gdzie-boli` |
 | `/demo-nieoficjalne-FizjoWarsztat` | Fizjo-Warsztat, Tarnów (prawdziwa firma) | `1-ogolna`, `2-warsztat`, `3-od-szyi-w-dol`, `4-lata-nauki` |
-| `/demo-nieoficjalne-PieknaIBestia` | Piękna i Bestia, Tarnów (prawdziwa firma) | `1-ogolna`, `2-bez-pospiechu`, `3-czyja-to-siersc`, `4-wszyscy-patrza` |
+| `/demo-nieoficjalne-PieknaIBestia` | Piękna i Bestia, Tarnów (prawdziwa firma) | `1-ogolna`, `2-bez-pospiechu`, `3-kapiel`, `4-futro` |
 | `/demo-nieoficjalne-CosSlodkiego` | Coś Słodkiego, Tarnów (prawdziwa firma) | `1-ogolna`, `2-uloz-tort`, `3-kalendarz-slubny`, `4-sto-kilometrow` |
 | `/demo-nieoficjalne-LutnictwoGancarek` | Pracownia Lutnicza Justyna Gancarek, Gromnik (prawdziwa firma) | `1-ogolna`, `2-rozebrane-skrzypce`, `3-czas-drewna`, `4-cztery-struny` |
 | `/demo-nieoficjalne-KwiatowaAlejka` | Kwiatowa Alejka, Tarnów (prawdziwa firma) | `1-ogolna`, `2-alejka`, `3-od-1974`, `4-co-chcesz-powiedziec` |
@@ -89,8 +89,8 @@ Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.
 
 - Dane i cennik według wagi: `src/firmy/piekna.js` (przepisane z Booksy, sprawdzone 30.12.2026). Godziny świąteczne znikają same po 8.01.2027
 - Wspólne dla wersji 2–4 (najniższe ceny, pasek na telefonie): `src/firmy/piekna-strona.js`
-- `3-czyja-to-siersc`: przewijanie oddala zdjęcie od sierści do psa, pytania zgadywanki i wycinki zdjęć są w `PYTANIA`
-- `4-wszyscy-patrza`: który portret pokazać przy kursorze z lewej, na wprost i z prawej, jest w `POLA`. Wszystkie pliki `oczy-*` mają oczy na 35% wysokości
+- `3-kapiel`: piana, para, krople i kłaczki to jedna scena WebGL2 w `kapiel.js`. Teksty kroków są w `SLOWA`, kształt piany między sekcjami w `BRZEGI`. Przy ograniczonym ruchu i bez WebGL zostają zwykłe zdjęcia
+- `4-futro`: słowa z futra rysuje `futro.js` (WebGL2) z fontu Titan One. Bez WebGL zostają zwykłe litery
 
 ## Renowacja mebli zabytkowych, Marcin Zając
 

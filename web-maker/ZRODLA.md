@@ -44,15 +44,14 @@ Zdjęcia w `public/img/gardens/foto` pobrane 29.12.2026 z ogrody-gardens.pl, a m
 Ogród w `4-ogolna` to własny rysunek SVG. Fonty: Google Fonts, licencja OFL.
 
 ## Zdjęcia w `public/img/piekna`
-Pobrane 30.12.2026 z publicznych profili salonu, zmieniono kadr, rozmiar i format. Z krawędzi stołu i jednej smyczy usunięto napisy producentów, zwierząt nie zmieniano. Zdjęć z banków nie ma. Przed wdrożeniem potrzebna jest zgoda salonu. Fonty Marcellus, Red Hat Text, Bricolage Grotesque, Onest, Yeseva One i Alegreya Sans: Google Fonts, licencja OFL.
-- `husky-i-siersc`, `karta-husky`, `sama-siersc`, `oczy-wprost-husky`: Piękna i Bestia, zdjęcie firmy, potrzebna zgoda, https://www.facebook.com/profile.php?id=61575599619734
-- `kot-i-siersc`, `karta-kot`, `wybor-szary-kot`: Piękna i Bestia, zdjęcie firmy, potrzebna zgoda, https://www.facebook.com/profile.php?id=61575599619734
-- `bialy-pies-przed`, `bialy-pies-kapiel`, `bialy-pies-po`, `bialy-pies-kwadrat`, `oczy-prawo-bialy-pies`: Piękna i Bestia, zdjęcie firmy, potrzebna zgoda, https://www.facebook.com/profile.php?id=61575599619734
+Pobrane 30.12.2026 z publicznych profili salonu, zmieniono kadr, rozmiar i format. Z krawędzi stołu i jednej smyczy usunięto napisy producentów, zwierząt nie zmieniano. Zdjęć z banków nie ma. Przed wdrożeniem potrzebna jest zgoda salonu. Fonty Marcellus, Red Hat Text, Hedvig Letters Serif, Wix Madefor Text, Titan One i Host Grotesk: Google Fonts, licencja OFL.
+- `husky-i-siersc`, `karta-husky`: Piękna i Bestia, zdjęcie firmy, potrzebna zgoda, https://www.facebook.com/profile.php?id=61575599619734
+- `kot-i-siersc`, `karta-kot`: Piękna i Bestia, zdjęcie firmy, potrzebna zgoda, https://www.facebook.com/profile.php?id=61575599619734
+- `bialy-pies-przed`, `bialy-pies-kapiel`, `bialy-pies-po`, `wanna`, `po-czesaniu`, `bialy-pies-kwadrat`: Piękna i Bestia, zdjęcie firmy, potrzebna zgoda, https://www.facebook.com/profile.php?id=61575599619734
 - `aleksandra`, `logo`: Piękna i Bestia, okładka i zdjęcie profilowe, potrzebna zgoda, https://www.facebook.com/profile.php?id=61575599619734
-- `szczeniak-na-fotelu`, `poczekalnia`, `oczy-prawo-owczarek`: Piękna i Bestia, zdjęcie firmy, potrzebna zgoda, https://www.instagram.com/piekna_i_bestia_tarnow/
-- `bernenczyk-i-siersc`, `dlugowlosy-kot-i-siersc`, `szary-kot-i-siersc`, `wybor-duzy-pies`, `wybor-dlugowlosy-kot`, `wybor-maly-pies`: Piękna i Bestia, zdjęcie firmy, potrzebna zgoda, https://booksy.com/pl-pl/346359_piekna-i-bestia-salon-groomerski-groomer_zwierzaki_10272_tarnow
-- `buldozek-na-fotelu`, `pies-na-fotelu`, `szpic-na-fotelu`, `foksterier`, `maltanczyk`, `york`, `czarny-spaniel`, `brazowy-spaniel`, `bialy-pies-z-kokardka`, `beagle`, `samojed-w-drzwiach`, `samojed-przy-oknie`, `czarny-pies-przy-oknie`: Piękna i Bestia, zdjęcie firmy, potrzebna zgoda, https://booksy.com/pl-pl/346359_piekna-i-bestia-salon-groomerski-groomer_zwierzaki_10272_tarnow
-- `oczy-lewo-buldozek`, `oczy-lewo-samojed-drzwi`, `oczy-lewo-samojed-okno`, `oczy-prawo-foksterier`, `oczy-wprost-czarny-spaniel`, `oczy-wprost-maltanczyk`, `oczy-wprost-pies-fotel`, `oczy-wprost-york`: Piękna i Bestia, zdjęcie firmy, potrzebna zgoda, https://booksy.com/pl-pl/346359_piekna-i-bestia-salon-groomerski-groomer_zwierzaki_10272_tarnow
+- `szczeniak-na-fotelu`, `poczekalnia`: Piękna i Bestia, zdjęcie firmy, potrzebna zgoda, https://www.instagram.com/piekna_i_bestia_tarnow/
+- `dlugowlosy-kot-i-siersc`: Piękna i Bestia, zdjęcie firmy, potrzebna zgoda, https://booksy.com/pl-pl/346359_piekna-i-bestia-salon-groomerski-groomer_zwierzaki_10272_tarnow
+- `buldozek-na-fotelu`, `pies-na-fotelu`, `foksterier`, `maltanczyk`, `york`, `czarny-spaniel`, `brazowy-spaniel`, `bialy-pies-z-kokardka`, `beagle`, `samojed-w-drzwiach`, `samojed-przy-oknie`, `czarny-pies-przy-oknie`: Piękna i Bestia, zdjęcie firmy, potrzebna zgoda, https://booksy.com/pl-pl/346359_piekna-i-bestia-salon-groomerski-groomer_zwierzaki_10272_tarnow
 
 ## Zdjęcie w `public/img/tryba`
 `dominika`: zdjęcie profilowe Dominiki Tryby-Doroż, użyte tylko w propozycji dla tego gabinetu (zmieniono format). Przed wdrożeniem potrzebne potwierdzenie praw.
