@@ -13,7 +13,7 @@ export function wybor({ strona, nazwa, branza, img, profil, wersje, stopka }) {
     <p>${bezSierot(branza)}</p>
     <h1>${bezSierot(nazwa)}</h1>
     <div><p>${LICZBY[wersje.length]} wyglądu strony. Wszędzie są te same usługi i&nbsp;dane, a&nbsp;każda działa na komputerze i&nbsp;telefonie.</p>
-    ${profil ? `<a href="${profil[1]}" target="_blank" rel="noopener">${bezSierot(profil[0])}</a>` : ''}</div>
+    ${profil ? `<a${/booksy\.com|znanylekarz\.pl/.test(profil[1]) ? ' class="otworz puls"' : ''} href="${profil[1]}" target="_blank" rel="noopener">${bezSierot(profil[0])}</a>` : ''}</div>
   </header>
   <main id="propozycje"><ol>${wersje.map((w, i) => {
     const adres = `${strona}/${w.folder}`, lazy = i ? ' loading="lazy"' : ' fetchpriority="high"'

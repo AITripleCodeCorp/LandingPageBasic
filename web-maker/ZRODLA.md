@@ -16,10 +16,6 @@
 
 Zdjęcia CC BY i CC BY-SA wymagają podania autora także na stronie klienta. Przed sprzedażą najlepiej podmienić wszystkie na zdjęcia z gabinetu.
 
-## Zdjęcia w `public/img/bialecki`
-Pobrane 29.12.2026 z profilu Masaż u Bialeckiego, https://booksy.com/pl-pl/343534_masaz-u-bialeckiego_masaz_10272_tarnow (zmieniono kadr i format).
-Użyte tylko w propozycji dla tego gabinetu. `kark`, `stopa` i `dlon` wyglądają na zdjęcia stockowe, więc trzeba zapytać właściciela o licencję.
-
 ## Zdjęcia w `public/img/niebo`
 Pobrane 29.12.2026 z profilu Masaże Jak w 7 Niebie, https://booksy.com/pl-pl/292199_masaze-jak-w-7-niebie_spa-i-wellness_10272_tarnow (zmieniono kadr i format).
 Użyte tylko w propozycji dla tego gabinetu. `kobido` i `kamienie` to wycinki z grafik reklamowych, możliwe że wygenerowanych, więc lepiej podmienić je na własne zdjęcia.
@@ -142,6 +138,18 @@ Zdjęcia w `public/img/meblarnia`, pobrane 30.12.2026 z profili firmy na Faceboo
 - `zlote-uchwyt`: Meblarnia, zdjęcie firmy, https://www.facebook.com/Meblarnia.Tarnow/
 - `zlote-wieczor`: Meblarnia, zdjęcie firmy, https://www.facebook.com/Meblarnia.Tarnow/
 - `zlote-zamkniete`: Meblarnia, zdjęcie firmy, https://www.facebook.com/Meblarnia.Tarnow/
+
+## Zdjęcia w `public/img/bialecki`
+Pobrane 29 i 30.12.2026 (zmieniono kadr i format). Zdjęcia gabinetu i Denisa pochodzą z profilu na Booksy, przed wdrożeniem potrzebna jest zgoda. Zdjęcia dłoni na karku, dłoni i stopie też są z tego profilu, ale podpisujemy je jako poglądowe, bo nie pokazują gabinetu. Fonty Gilda Display, Lato, Outfit, Karla, Young Serif i Schibsted Grotesk: Google Fonts, licencja OFL.
+- `denis`: Masaż u Bialeckiego, zdjęcie firmy, https://booksy.com/pl-pl/343534_masaz-u-bialeckiego_masaz_10272_tarnow
+- `dlon`: Masaż u Bialeckiego, zdjęcie poglądowe z profilu, https://booksy.com/pl-pl/343534_masaz-u-bialeckiego_masaz_10272_tarnow
+- `gabinet-reczniki`, `gabinet-kwadrat`: Masaż u Bialeckiego, zdjęcie firmy, https://booksy.com/pl-pl/343534_masaz-u-bialeckiego_masaz_10272_tarnow
+- `gabinet`: Masaż u Bialeckiego, zdjęcie firmy, https://booksy.com/pl-pl/343534_masaz-u-bialeckiego_masaz_10272_tarnow
+- `kark`: Masaż u Bialeckiego, zdjęcie poglądowe z profilu, https://booksy.com/pl-pl/343534_masaz-u-bialeckiego_masaz_10272_tarnow
+- `stopa`: Masaż u Bialeckiego, zdjęcie poglądowe z profilu, https://booksy.com/pl-pl/343534_masaz-u-bialeckiego_masaz_10272_tarnow
+- `kamienie`: Daniela, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Massage_at_Witches_Falls_Cottages_(cropped).jpg
+- `olejek`: formulatehealth, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Taking_rosemary_oil_from_a_bottle.jpg
+- `recznik`: City Foodsters, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Menu_and_Hot_Towel_(16643863897).jpg
 
 ## Modele 3D
 - calathea_orbifolia_01, anthurium_botany_01, fern_02: Poly Haven, CC0, https://polyhaven.com

@@ -63,3 +63,45 @@ export const opinie = [
 
 export const masaze = (n) => `${n} ${n < 5 ? 'masaże' : 'masaży'}`
 export const pierwsza = (cena) => Math.round(cena * 0.8)
+
+export const BOOKSY = 'https://booksy.com/pl-pl/343534_masaz-u-bialeckiego_masaz_10272_tarnow'
+export const OCENA = '5,0 na Booksy, 59 opinii'
+
+// Dane gabinetu dla wersji ze zdjęciami. Telefon i mail są z Facebooka.
+export const firma = {
+  strona: '/demo-nieoficjalne-MasazUBialeckiego',
+  nazwa: 'Masaż u Bialeckiego',
+  telefon: '575 821 876',
+  cta: { tekst: 'Umów na Booksy', krotko: 'Umów na Booksy', href: BOOKSY },
+  adres: ['Targowa 9/3', '33-100 Tarnów'],
+  godziny: [['Codziennie', '8:00–21:00']],
+  uwaga: 'Przyjmuję tylko po wcześniejszej rezerwacji.',
+  mapa: 'https://www.google.com/maps/search/?api=1&query=Targowa%209%2F3%2C%2033-100%20Tarn%C3%B3w',
+  profile: [['Umów na Booksy', BOOKSY], ['denisbialecki97@gmail.com', 'mailto:denisbialecki97@gmail.com'], ['Facebook', 'https://www.facebook.com/share/17UJBha9uZ/']],
+  stopka: 'Propozycja wyglądu strony, nie oficjalna strona gabinetu. Ceny i opinie z Booksy, stan na 29.12.2026. Zdjęcia gabinetu pochodzą z profilu na Booksy. Zdjęcia podpisane jako poglądowe nie pokazują gabinetu ani klientów.',
+  autorzy: [
+    ['olejek', 'formulatehealth', 'https://commons.wikimedia.org/wiki/File:Taking_rosemary_oil_from_a_bottle.jpg', 'CC BY 2.0', 'https://creativecommons.org/licenses/by/2.0/'],
+    ['kamienie', 'Daniela', 'https://commons.wikimedia.org/wiki/File:Massage_at_Witches_Falls_Cottages_(cropped).jpg', 'CC BY 2.0', 'https://creativecommons.org/licenses/by/2.0/'],
+    ['ręcznik', 'City Foodsters', 'https://commons.wikimedia.org/wiki/File:Menu_and_Hot_Towel_(16643863897).jpg', 'CC BY 2.0', 'https://creativecommons.org/licenses/by/2.0/'],
+  ],
+}
+
+// Zdjęcia: [alt, szerokość, wysokość, czy poglądowe]. Poglądowe zawsze mają o tym podpis.
+export const ZDJECIA = {
+  kark: ['Dłonie masażysty na karku', 853, 853, true],
+  dlon: ['Masaż dłoni', 853, 853, true],
+  stopa: ['Masaż stopy', 854, 854, true],
+  olejek: ['Dłoń z zakraplaczem nad butelką olejku, obok gałązka rozmarynu', 1600, 1067, true],
+  kamienie: ['Gorące kamienie na plecach', 660, 370, true],
+  recznik: ['Zwinięty biały ręcznik na drewnianej desce', 700, 948, true],
+  gabinet: ['Łóżko do masażu, lampka i regał w moim gabinecie', 650, 900, false],
+  'gabinet-reczniki': ['Łóżko do masażu i ręczniki w moim gabinecie', 660, 1100, false],
+  denis: ['Denis Bialecki w białej koszulce', 880, 1024, false],
+}
+
+export const KROKI = [
+  ['Rezerwujesz', 'Wybierasz zabieg i godzinę na Booksy.'],
+  ['Przychodzisz', 'Kapcie i świeże prześcieradło już czekają.'],
+  ['Mówisz, co jest spięte', 'Dopasuję siłę nacisku.'],
+  ['Odpoczywasz', 'Resztą zajmuję się ja.'],
+]

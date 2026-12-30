@@ -1,3 +1,4 @@
+@import './puls.css';
 /* Strona wyboru wersji dla firm ze zdjęciami. Neutralne tło, żeby kolory propozycji było widać takie, jakie są. */
 :root { --tlo: #17191a; --tekst: #f3f2ee; --cichy: #a9aca9; --linia: #343839; --bok: clamp(20px, 5.5vw, 96px); }
 *, *::before, *::after { box-sizing: border-box; margin: 0; }
@@ -18,7 +19,7 @@ main > ol > li { display: grid; grid-template-columns: minmax(270px, .62fr) 1.38
 h2 { margin: 4px 0 14px; font-size: clamp(34px, 3.7vw, 56px); font-weight: 500; line-height: 1.04; letter-spacing: -.03em; text-wrap: balance; }
 .zdanie { max-width: 36ch; font-size: 19px; line-height: 1.45; text-wrap: pretty; } dl { margin-top: 20px; } dd { max-width: 38ch; margin: 0; text-wrap: pretty; }
 .kolory { display: flex; margin: 22px 0 26px; } .kolory li { width: 34px; height: 34px; border-radius: 50%; box-shadow: 0 0 0 2px var(--tlo), 0 0 0 3px #575c5d; margin-right: 10px; } .kolory span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.otworz { display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 8px; background: var(--tekst); color: #17191a; font-weight: 600; text-decoration: none; transition: background-color .16s; } .otworz:hover { background: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.otworz { display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 8px; background: var(--tekst); color: #17191a; font-weight: 600; text-decoration: none; transition: background-color .16s; } header .otworz { margin-top: 14px; } .otworz:hover { background: #fff; text-decoration: underline; text-underline-offset: 4px; }
 .ekrany { position: relative; display: block; padding: 0 7% 5% 0; }
 .komputer { width: 100%; border-radius: 10px; outline: 1px solid #ffffff1f; outline-offset: -1px; }
 .telefon { position: absolute; right: 0; bottom: 0; width: 21.5%; border: 5px solid #0c0d0e; border-radius: clamp(12px, 1.7vw, 26px); outline: 1px solid #4a4f50; box-shadow: 0 18px 40px #0009; transition: translate .35s cubic-bezier(.2, .8, .2, 1); }

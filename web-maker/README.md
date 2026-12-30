@@ -16,7 +16,7 @@ z wyborem wersji wyglądu, bez linków do innych salonów.
 | `/demo-nieoficjalne-RenowacjaMebliZajac` | Renowacja mebli zabytkowych, Marcin Zając, Tarnów (prawdziwa firma) | `1-ogolna`, `2-politura`, `3-karta-mebla`, `4-wystawa` |
 | `/demo-nieoficjalne-Drewalt` | Drewalt, Tarnów (prawdziwa firma) | `1-ogolna`, `2-cien`, `3-lamele`, `4-dookola-domu` |
 | `/demo-nieoficjalne-Meblarnia` | Meblarnia, Niedomice (prawdziwa firma) | `1-ogolna`, `2-profil`, `3-amfilada`, `4-na-magnes` |
-| `/demo-nieoficjalne-MasazUBialeckiego` | Masaż u Bialeckiego, Tarnów (prawdziwy gabinet) | `1-ogolna`, `2-spokojna-zielen`, `3-cieply-wieczor`, `4-kobalt` |
+| `/demo-nieoficjalne-MasazUBialeckiego` | Masaż u Bialeckiego, Tarnów (prawdziwy gabinet) | `1-ogolna`, `2-targowa-9`, `3-na-brzuchu-na-plecach`, `4-film` |
 | `/demo-nieoficjalne-JakW7Niebie` | Masaże Jak w 7 Niebie, Tarnów (prawdziwy gabinet) | `1-ogolna`, `2-siedem-nieb`, `3-szklo-i-swiatlo`, `4-voucher` |
 | `/demo-nieoficjalne-NataliaRostek` | Fizjoterapia Natalia Rostek, Tarnów (prawdziwa firma) | `1-ogolna`, `2-duzi-i-mali`, `3-pierwsza-wizyta`, `4-gdzie-boli` |
 | `/demo-nieoficjalne-FizjoWarsztat` | Fizjo-Warsztat, Tarnów (prawdziwa firma) | `1-ogolna`, `2-warsztat`, `3-od-szyi-w-dol`, `4-lata-nauki` |
@@ -66,9 +66,10 @@ Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.
 
 ## Masaż u Bialeckiego
 
-- Usługi, ceny i pakiety dla wszystkich wersji: `src/bialecki.js` (przepisane z Booksy 29.12.2026)
-- Fragmenty opinii do paska: też `src/bialecki.js`, tylko z oceną 5/5
-- Liczba opinii, godziny i linki są wpisane w `index.html` każdej wersji
+- Usługi, ceny, pakiety, opinie, dane gabinetu i opisy zdjęć dla wszystkich wersji: `src/bialecki.js` (przepisane z Booksy 29.12.2026). Opinie tylko z oceną 5/5
+- `3-na-brzuchu-na-plecach`: podział masaży na ułożenia jest w `ULOZENIA`, wybór zapisuje się w adresie
+- `4-film`: ujęcia i cytaty na starcie są w `UJECIA`
+- Liczba opinii i linki do Booksy są też wpisane w `index.html` każdej wersji
 - To propozycja dla gabinetu, a nie jego oficjalna strona. Zdjęcia pochodzą z jego profilu na Booksy, więc przed wdrożeniem potrzebna jest zgoda i potwierdzenie praw do zdjęć
 
 ## Jak w 7 Niebie
