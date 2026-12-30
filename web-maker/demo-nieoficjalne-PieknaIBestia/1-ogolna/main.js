@@ -1,10 +1,6 @@
 import { bezSierot } from '../../src/firma.js'
 import { firma, rozmiary, pakiety, szczeniak, koty, booksy } from '../../src/firmy/piekna.js'
-import { pies, psy, szczenie, rzad } from '../../src/firmy/piekna-psy.js'
 import { ogolna } from '../../src/ogolna.js'
-
-const STYL = '<style>.pies{color:#8a2f5a}.pies .cien{color:#6d2246;fill:#6d2246;stroke:#6d2246}.pies .oko,.pies .nos{fill:#2b1722}</style>'
-const karta = (p, w) => `<svg viewBox="${w}">${STYL}${pies(p)}</svg>`
 
 ogolna({
   salon: firma.strona,
@@ -12,12 +8,12 @@ ogolna({
   tytul: 'Salon groomerski dla psów i kotów w Tarnowie',
   opis: 'Strzygę, trymuję i wyczesuję przy ulicy Klikowskiej. Najważniejsze jest dla mnie samopoczucie psa, a nie tempo pracy.',
   cta: firma.cta,
-  zdjecie: { alt: 'Rysunek dwóch psów, małego i dużego', svg: `<svg viewBox="-70 -330 470 470">${STYL}<g transform="translate(130 60)">${pies(psy.duzy)}</g><g transform="translate(-10 60)">${pies(psy.mini)}</g><path d="M-70 62h470v90h-470z" fill="#ecd3da"/></svg>` },
+  zdjecie: { img: 'piekna/bialy-pies-kwadrat.webp', alt: 'Biały pies z czarną łatą na stole w moim salonie, po czesaniu' },
   fakty: [['Adres', 'Klikowska 4/1, Tarnów'], ['Ocena na Booksy', '5,0 z 24 opinii'], ['Telefon', firma.telefon], ['Na miejscu', 'Parking i wentylacja']],
   karty: [
-    { grupa: 'mini', svg: karta(psy.mini, '-60 -150 230 184'), opis: 'Maltańczyk, chihuahua, shih tzu, york, pomeranian.' },
-    { grupa: 'szczeniak', svg: karta(szczenie, '-62 -166 230 184'), opis: 'Spokojnie oswajam z salonem, od 8. tygodnia życia.' },
-    { grupa: 'duzy', svg: karta(psy.duzy, '-90 -290 400 320'), opis: 'Samoyed, owczarek niemiecki, husky, berneńczyk.' },
+    { grupa: 'mini', img: 'piekna/york.webp', alt: 'Mały brązowy pies ze spinką na stole', opis: 'Maltańczyk, chihuahua, shih tzu, york, pomeranian.' },
+    { grupa: 'duzy', img: 'piekna/karta-husky.webp', alt: 'Duży rudo-biały pies na stole w moim salonie', opis: 'Samoyed, owczarek niemiecki, husky, berneńczyk.' },
+    { grupa: 'koty', img: 'piekna/karta-kot.webp', alt: 'Szary kot leży spokojnie na stole po wyczesywaniu', opis: 'Krótkowłose i długowłose.' },
   ],
   cenyOd: true,
   cennikOpis: `Cena końcowa zależy od stanu sierści. Standard: ${pakiety.Standard[0].toLowerCase()}${pakiety.Standard.slice(1)} Premium: ${pakiety.Premium[0].toLowerCase()}${pakiety.Premium.slice(1)}`,
@@ -29,6 +25,7 @@ ogolna({
   onas: {
     menu: 'O mnie',
     tytul: 'Nazywam się Aleksandra Rzepecka',
+    img: 'piekna/aleksandra.webp', alt: 'To ja, Aleksandra Rzepecka, z psem',
     tekst: ['Przyjmuję psy wszystkich ras oraz koty. Pracuję bez pośpiechu, a kosmetyki i sprzęt dobieram do konkretnego psa.'],
     lista: ['Dezynfekcja stanowiska po każdej wizycie', 'Wentylacja', 'Parking'],
   },
