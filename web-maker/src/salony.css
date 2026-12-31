@@ -13,17 +13,23 @@ main { padding: 0 var(--bok) 64px; }
 
 /* Lista salonów */
 .start { display: flex; flex-direction: column; }
-.start main { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; padding-top: 64px; }
-.start h1 { font-size: 20px; letter-spacing: 0; color: var(--tusz2); font-weight: 400; margin-bottom: 24px; }
+.start main { flex: 1; display: flex; flex-direction: column; padding-top: 32px; }
+.start h1 { font-size: 20px; letter-spacing: 0; color: var(--tusz2); font-weight: 400; margin-bottom: 16px; }
+.filtry { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+.filtry[hidden] { display: none; }
+.filtry button { min-height: 44px; padding: 0 16px; border: 1px solid var(--linia); border-radius: 10px; background: #fff; color: var(--tusz); font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; transition: background-color var(--ruch), color var(--ruch); }
+.filtry button:hover { background: #e6e8ea; }
+.filtry button span { margin-left: .3em; color: var(--tusz2); font-variant-numeric: tabular-nums; }
+.filtry button[aria-pressed='true'] { background: var(--tusz); border-color: var(--tusz); color: #fff; }
+.filtry button[aria-pressed='true'] span { color: #c9cdd2; }
 .salony { list-style: none; padding: 0; border-bottom: 1px solid var(--linia); }
 .salony li { border-top: 1px solid var(--linia); }
-.salony a { display: grid; grid-template-columns: minmax(0, 1fr) 400px; grid-template-rows: 1fr auto; gap: 16px 48px; align-items: end; padding: 28px 0; text-decoration: none; }
-.nazwa { font-size: clamp(44px, 6.6vw, 108px); line-height: .94; grid-row: span 2; align-self: center; text-decoration: underline transparent; text-decoration-thickness: .05em; text-underline-offset: .12em; transition: text-decoration-color var(--ruch); }
+.salony a { display: grid; grid-template-columns: minmax(0, 1fr) 280px 300px; gap: 8px 32px; align-items: center; padding: 14px 0; text-decoration: none; }
+.nazwa { font-size: clamp(26px, 2.6vw, 38px); line-height: 1.1; text-decoration: underline transparent; text-decoration-thickness: .05em; text-underline-offset: .12em; transition: text-decoration-color var(--ruch); }
 .salony a:hover .nazwa { text-decoration-color: currentColor; }
-.salony .opis { color: var(--tusz2); }
-.miniatury { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; order: -1; }
+.salony .opis { color: var(--tusz2); font-size: 16px; line-height: 1.4; }
+.miniatury { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
 .miniatury img { width: 100%; height: auto; display: block; border-radius: 4px; }
-.salony .nazwa { order: -2; }
 
 /* Wybór wersji */
 .salon { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 32px 48px; align-items: end; padding: clamp(40px, 7vh, 88px) 0 48px; }
@@ -40,7 +46,7 @@ main { padding: 0 var(--bok) 64px; }
 .kafelki p { margin: 12px 0 32px; line-height: 1.45; max-width: 34ch; color: var(--c2); }
 .kafelki img { width: calc(100% + 24px); max-width: none; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 0 0; margin-top: auto; border-radius: 8px 0 0 0; display: block; }
 /* Firmy, nad którymi trwają prace */
-.etykieta { display: inline-block; margin-left: .25em; padding: .3em .7em; border-radius: 8px; background: #ffd23f; color: #16181a; font-size: clamp(16px, .27em, 26px); font-weight: 600; line-height: 1.2; letter-spacing: -.01em; vertical-align: middle; white-space: nowrap; }
+.etykieta { display: inline-block; padding: .3em .7em; border-radius: 8px; background: #ffd23f; color: #16181a; font-size: 15px; font-weight: 600; line-height: 1.2; letter-spacing: -.01em; vertical-align: middle; white-space: nowrap; }
 .etykieta.wyslano { background: #197a42; color: #fff; }
 .n0 { --t: #d3e2f2; --th: #c5d8ec; --c: #214a82; --c2: #415a7a; --f: 'Bricolage Grotesque', sans-serif; }
 .n1 { --t: #235387; --th: #1c4673; --c: #fff; --c2: #d4e2f0; --f: 'Lexend', sans-serif; } .n1 h2, .n1 .nr { font-weight: 300; }
@@ -96,10 +102,8 @@ main { padding: 0 var(--bok) 64px; }
 .o3 { --t: #a9e070; --th: #9bd45f; --c: #12290f; --c2: #2c4a25; --f: 'Sofia Sans Condensed', sans-serif; } .o3 h2, .o3 .nr { font-weight: 800; }
 @media (max-width: 1200px) { .kafelki { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 1000px) {
-  .salony a, .salon { grid-template-columns: 1fr; grid-template-rows: none; }
-  .nazwa { grid-row: auto; }
-  .miniatury { order: 0; max-width: 400px; }
-  .salony .opis { order: -1; }
+  .salony a, .salon { grid-template-columns: 1fr; }
+  .miniatury { max-width: 300px; }
   .nr { padding-bottom: 24px; }
 }
 /* Dopisek, że to propozycja */
