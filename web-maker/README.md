@@ -10,7 +10,7 @@ z wyborem wersji wyglądu, bez linków do innych salonów.
 | `/demo-nieoficjalne-Awin` | Awin, Tarnów (prawdziwa firma) | `1-klasyczna`, `2-album-kuchni`, `3-zajrzyj-do-szafek`, `4-dobierz-kuchnie` |
 | `/demo-nieoficjalne-Gardens` | Gardens, Dąbrowa Tarnowska (prawdziwa firma) | `1-klasyczna`, `2-realizacje`, `3-przed-i-po`, `4-ogolna` |
 | `/demo-nieoficjalne-RemArt` | Rem-Art, Tarnów (prawdziwa firma) | `1-trzy-lazienki`, `2-kafelki`, `3-klasyczna`, `4-duzy-format` |
-| `/demo-nieoficjalne-MKOgrody` | M.K Ogrody, Tarnów (prawdziwa firma) | `1-klasyczna`, `2-od-ziemi-do-trawy`, `3-piec-na-piec`, `4-napisz-smsa` |
+| `/demo-nieoficjalne-MKOgrody` | M.K Ogrody, Tarnów (prawdziwa firma) | `1-klasyczna`, `2-rosnie`, `3-co-zrobic`, `4-realizacje` |
 | `/demo-nieoficjalne-DekarzZachara` | Usługi Dekarskie Michał Zachara, Mokrzyska (prawdziwa firma) | `1-ogolna`, `2-kalenica`, `3-z-gory-na-dol`, `4-ulica` |
 | `/demo-nieoficjalne-FilBud` | FilBud, Koszyce Małe (prawdziwa firma) | `1-ogolna`, `2-pod-klucz`, `3-wzornik`, `4-wlacz-swiatlo` |
 | `/demo-nieoficjalne-RenowacjaMebliZajac` | Renowacja mebli zabytkowych, Marcin Zając, Tarnów (prawdziwa firma) | `1-ogolna`, `2-politura`, `3-karta-mebla`, `4-wystawa` |
@@ -173,7 +173,9 @@ Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.
 ## M.K Ogrody
 
 - Wersje: prace, zdjęcia i cytaty z opinii w `src/mk/dane.js`
-- `4-napisz-smsa`: strona tylko otwiera gotowego SMS-a, niczego nie wysyła
+- `3-co-zrobic`: podpowiedzi do rozmowy są w `PYTANIA`, w kolejności `PRACE`
+- Opinie klientów są w `1-klasyczna`, `3-co-zrobic` i `4-realizacje`, zawsze jako mała sekcja przed kontaktem. W `2-rosnie` ich nie ma
+- `2-rosnie`: trawa to `trawa.js`, kolory są w `data-kolory`, od najdalszej do najbliższej
 - Dane i godziny (`OTWARTE`, w minutach): `src/firmy/mk.js`. Firma nie ma strony, zakres prac pochodzi z opinii klientów, więc trzeba go z nią potwierdzić
 
 ## Usługi Dekarskie Michał Zachara

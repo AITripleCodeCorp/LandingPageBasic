@@ -8,7 +8,7 @@ export const firma = {
   mapa: 'https://www.google.com/maps/search/?api=1&query=Firma+ogrodnicza+M.K+ogrody+Tarn%C3%B3w',
   godziny: [['Poniedziałek', '6:30–19:00'], ['Wtorek', '6:30–21:30'], ['Środa do soboty', '6:30–21:00'], ['Niedziela', '10:30–16:30']],
   cta: { tekst: 'Zadzwoń do nas', krotko: '535 051 119', href: 'tel:+48535051119' },
-  profile: [['Opinie w Google', 'https://www.google.com/maps/search/?api=1&query=Firma+ogrodnicza+M.K+ogrody+Tarn%C3%B3w']],
+  profile: [['Profil w Google', 'https://www.google.com/maps/search/?api=1&query=Firma+ogrodnicza+M.K+ogrody+Tarn%C3%B3w']],
   stopka: 'Propozycja wyglądu strony, nie oficjalna strona firmy M.K Ogrody. Dane z Map Google, stan na 29.12.2026.',
 }
 /** Godziny otwarcia od niedzieli (0) do soboty (6), w minutach od północy */
