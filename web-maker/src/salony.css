@@ -41,6 +41,7 @@ main { padding: 0 var(--bok) 64px; }
 .kafelki img { width: calc(100% + 24px); max-width: none; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 0 0; margin-top: auto; border-radius: 8px 0 0 0; display: block; }
 /* Firmy, nad którymi trwają prace */
 .etykieta { display: inline-block; margin-left: .25em; padding: .3em .7em; border-radius: 8px; background: #ffd23f; color: #16181a; font-size: clamp(16px, .27em, 26px); font-weight: 600; line-height: 1.2; letter-spacing: -.01em; vertical-align: middle; white-space: nowrap; }
+.etykieta.wyslano { background: #197a42; color: #fff; }
 .n0 { --t: #d3e2f2; --th: #c5d8ec; --c: #214a82; --c2: #415a7a; --f: 'Bricolage Grotesque', sans-serif; }
 .n1 { --t: #235387; --th: #1c4673; --c: #fff; --c2: #d4e2f0; --f: 'Lexend', sans-serif; } .n1 h2, .n1 .nr { font-weight: 300; }
 .n2 { --t: #dccccf; --th: #d2bfc3; --c: #26161c; --c2: #5a434a; --f: 'Geist', sans-serif; }
