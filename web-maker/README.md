@@ -9,7 +9,7 @@ z wyborem wersji wyglądu, bez linków do innych salonów.
 | `/demo-nieoficjalne-Greentar` | Greentar Ogrody, Koszyce Wielkie (prawdziwa firma) | `1-klasyczna`, `2-przed-i-po`, `3-deska-projektowa`, `4-caly-rok` |
 | `/demo-nieoficjalne-Awin` | Awin, Tarnów (prawdziwa firma) | `1-klasyczna`, `2-album-kuchni`, `3-zajrzyj-do-szafek`, `4-dobierz-kuchnie` |
 | `/demo-nieoficjalne-Gardens` | Gardens, Dąbrowa Tarnowska (prawdziwa firma) | `1-klasyczna`, `2-realizacje`, `3-przed-i-po`, `4-ogolna` |
-| `/demo-nieoficjalne-RemArt` | Rem-Art, Tarnów (prawdziwa firma) | `1-klasyczna`, `2-jedna-lazienka`, `3-trzy-lazienki`, `4-z-bliska` |
+| `/demo-nieoficjalne-RemArt` | Rem-Art, Tarnów (prawdziwa firma) | `1-trzy-lazienki`, `2-kafelki`, `3-klasyczna`, `4-duzy-format` |
 | `/demo-nieoficjalne-MKOgrody` | M.K Ogrody, Tarnów (prawdziwa firma) | `1-klasyczna`, `2-od-ziemi-do-trawy`, `3-piec-na-piec`, `4-napisz-smsa` |
 | `/demo-nieoficjalne-DekarzZachara` | Usługi Dekarskie Michał Zachara, Mokrzyska (prawdziwa firma) | `1-ogolna`, `2-kalenica`, `3-z-gory-na-dol`, `4-ulica` |
 | `/demo-nieoficjalne-FilBud` | FilBud, Koszyce Małe (prawdziwa firma) | `1-ogolna`, `2-pod-klucz`, `3-wzornik`, `4-wlacz-swiatlo` |
@@ -168,7 +168,7 @@ Teksty na stronach firm opierają się na ich publicznych profilach, stan na 29.
 ## Rem-Art
 
 - Wersje: realizacje i podpisy w `src/remart/dane.js`
-- `4-z-bliska`: punkty na zdjęciach są w `ZDJ` w procentach, po zmianie kadru trzeba je poprawić
+- `2-kafelki`: zdjęcia pod przyciskami są w `GRUPY`, pierwsze w grupie jest największe
 
 ## M.K Ogrody
 

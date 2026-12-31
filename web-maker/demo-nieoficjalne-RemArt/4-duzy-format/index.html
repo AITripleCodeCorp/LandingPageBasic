@@ -3,12 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rem-Art, łazienka z bliska</title>
+  <title>Rem-Art, łazienki w dużym formacie</title>
   <meta name="robots" content="noindex">
-  <meta name="description" content="Kliknij punkt na zdjęciu i zobacz, co zrobiliśmy. Remonty i wykończenia wnętrz, Tarnów i Małopolska.">
-  <meta name="theme-color" content="#211f78">
+  <meta name="description" content="Duże zdjęcia łazienek, które przesuwasz palcem albo strzałką. Remonty i wykończenia wnętrz, Tarnów.">
+  <meta name="theme-color" content="#10231f">
   <link rel="icon" href="/img/icon.svg">
-  <link rel="stylesheet" href="/fonts/hostgrotesk.css">
+  <link rel="stylesheet" href="/fonts/sofia.css">
+  <link rel="stylesheet" href="/fonts/sofia-xcond.css">
   <link rel="stylesheet" href="../../src/firma.css">
   <link rel="stylesheet" href="../../src/strona.css">
   <link rel="stylesheet" href="./style.css">
@@ -18,20 +19,17 @@
   <header class="gora">
     <a class="znak" href="#start"><b>Rem-Art</b> <small>Tomasz Przybysz</small></a>
     <nav class="menu" id="menu" aria-label="Główne">
-      <a href="#start">Z bliska</a><a href="#uslugi">Usługi</a><a href="#zdjecia">Zdjęcia</a><a href="#kontakt">Kontakt</a>
+      <a href="#realizacje">Realizacje</a><a href="#uslugi">Usługi</a><a href="#kontakt">Kontakt</a>
       <div class="menu-dol"><a href="tel:+48508562748">508 562 748</a><p>Tarnów i Małopolska</p></div>
     </nav>
     <a class="btn tel" href="tel:+48508562748"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 2.8h2.6l1.9 4.3-2 1.9c1 2.3 2.7 4 5 5l1.9-2 4.3 1.9v2.7c0 1.2-1 2.1-2.2 2C9.4 18 4 12.6 3 5c-.1-1.2.8-2.2 2-2.2z"/></svg><span>508 562 748</span></a>
     <button class="menu-p" type="button" data-menu aria-controls="menu" aria-expanded="false">Menu</button>
   </header>
   <main id="tresc">
-    <section class="start" id="start">
-      <div class="lewa"><h1>Dobry remont widać z&nbsp;bliska</h1><p>Kliknij żółty punkt na zdjęciu.</p><div class="ktore" role="group" aria-label="Wybierz łazienkę"></div><ol class="lista"></ol></div>
-      <div class="okno"><div class="plansza"></div><div class="dymek" aria-live="polite" hidden></div></div>
-    </section>
-    <section class="sekcja uslugi" id="uslugi"><h2>Co robimy</h2><ul></ul></section>
-    <section class="sekcja" id="zdjecia"><h2>Wszystkie zdjęcia</h2><div class="mur"></div></section>
-    <section class="kontakt" id="kontakt"><h2>Umów się na oględziny</h2><div data-kontakt></div></section>
+    <section class="start" id="start"><h1>Łazienki <span>i&nbsp;wnętrza</span></h1><div class="start-f"><img src="/img/remart/foto/wanna-2.webp" alt="Wolnostojąca wanna na tle kamiennej ściany z podświetlonymi wnękami" width="1400" height="1867" fetchpriority="high"></div><p>Remontujemy łazienki i&nbsp;wykańczamy wnętrza w&nbsp;Tarnowie i&nbsp;całej Małopolsce.</p><a class="btn" href="tel:+48508562748">Zadzwoń: 508 562 748</a></section>
+    <div id="realizacje"></div>
+    <section class="uslugi" id="uslugi"><h2>Co robimy</h2><ul></ul></section>
+    <section class="kontakt" id="kontakt"><h2>Zadzwoń do&nbsp;nas</h2><div data-kontakt></div></section>
   </main>
   <footer class="stopka" data-stopka></footer>
   <script type="module" src="./main.js"></script>

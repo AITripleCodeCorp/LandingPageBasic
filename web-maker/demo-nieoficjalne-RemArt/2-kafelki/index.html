@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rem-Art, łazienki i wnętrza na jednej stronie</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Zdjęcia łazienek, zakres prac i telefon od razu na pierwszym ekranie. Tarnów i Małopolska.">
+  <meta name="theme-color" content="#e6e8ee">
+  <link rel="icon" href="/img/icon.svg">
+  <link rel="stylesheet" href="/fonts/figtree.css">
+  <link rel="stylesheet" href="../../src/firma.css">
+  <link rel="stylesheet" href="../../src/strona.css">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <a class="skip" href="#tresc">Przejdź do treści</a>
+  <header class="gora">
+    <a class="znak" href="#start"><b>Rem-Art</b> <small>Tomasz Przybysz</small></a>
+    <nav class="menu" id="menu" aria-label="Główne">
+      <a href="#realizacje">Realizacje</a><a href="#uslugi">Usługi</a><a href="#kontakt">Kontakt</a>
+      <div class="menu-dol"><a href="tel:+48508562748">508 562 748</a><p>Tarnów i Małopolska</p></div>
+    </nav>
+    <a class="btn tel" href="tel:+48508562748"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 2.8h2.6l1.9 4.3-2 1.9c1 2.3 2.7 4 5 5l1.9-2 4.3 1.9v2.7c0 1.2-1 2.1-2.2 2C9.4 18 4 12.6 3 5c-.1-1.2.8-2.2 2-2.2z"/></svg><span>508 562 748</span></a>
+    <button class="menu-p" type="button" data-menu aria-controls="menu" aria-expanded="false">Menu</button>
+  </header>
+  <main id="tresc">
+    <section class="kafle" id="start">
+      <div class="k k-tytul"><h1>Twoja nowa łazienka</h1><div><p>Remontujemy łazienki i&nbsp;wykańczamy wnętrza w&nbsp;Tarnowie i&nbsp;całej Małopolsce.</p><a class="btn" href="#realizacje">Zobacz zdjęcia</a></div></div>
+      <div class="k k-foto k-a"><img src="/img/remart/foto/wanna.webp" alt="Wolnostojąca wanna przy kamiennej ścianie z podświetlonymi wnękami" width="1400" height="1867" fetchpriority="high"></div>
+      <div class="k k-foto k-b"><img src="/img/remart/foto/bursztyn-2.webp" alt="Umywalka na tle bursztynowej ściany" width="1400" height="1400" fetchpriority="high"></div>
+      <a class="k k-tel" href="tel:+48508562748"><span>Zadzwoń</span><b>508 562 748</b><span>pon.–pt. 8:00–17:00<br>sob. 8:00–14:00</span></a>
+      <div class="k k-logo"><img src="/img/remart/foto/logo.webp" alt="Logo Rem-Art Tomasz Przybysz, remonty i wykończenia wnętrz" width="600" height="600"></div>
+    </section>
+    <section class="sekcja" id="realizacje"><div class="glowka"><h2>Czego szukasz?</h2><div class="filtry" role="group" aria-label="Pokaż zdjęcia"></div></div><div class="mozaika"></div></section>
+    <section class="sekcja" id="uslugi"><div class="glowka"><h2>Co robimy</h2></div><ul class="uslugi"></ul></section>
+    <section class="sekcja" id="kontakt"><div class="kontakt k"><h2>Porozmawiajmy o&nbsp;Twojej łazience</h2><div data-kontakt></div></div></section>
+  </main>
+  <footer class="stopka" data-stopka></footer>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

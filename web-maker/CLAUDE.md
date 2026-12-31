@@ -4,7 +4,7 @@ Cel: szukamy jednoosobowych i małych firm bez strony albo ze starą stroną, ro
 
 - Salon = folder `demo-nieoficjalne-NazwaSalonu` (to też jego adres). Dopisz go do `SALONS` w `../next.config.mjs` i do listy w `index.html`.
 - Każdy salon ma 4 wersje w podfolderach:
-  - `1-ogolna`: wspólny szablon `src/ogolna.js`, ten sam układ u wszystkich. Zmieniasz tylko dane, kolory i zdjęcia. Wyjątki: w Gardens to `4-ogolna`, a Thai Organic, Greentar, Awin, Rem-Art i M.K Ogrody mają zamiast niej własną `1-klasyczna`.
+  - `1-ogolna`: wspólny szablon `src/ogolna.js`, ten sam układ u wszystkich. Zmieniasz tylko dane, kolory i zdjęcia. Wyjątki: w Gardens to `4-ogolna`, a Thai Organic, Greentar, Awin i M.K Ogrody mają zamiast niej własną `1-klasyczna`, a Rem-Art `3-klasyczna`.
   - `2-`, `3-`, `4-`: trzy różne podejścia, każde wymyślone pod ten konkretny salon lub usługodawcę.
 - `index.html` salonu to wybór wersji. Bez linków do `/web-maker` i innych salonów.
 - Tylko prawdziwe dane salonu, `noindex` i dopisek w stopce, że to propozycja.
